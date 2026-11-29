@@ -1,20 +1,20 @@
 {
- "oi": 28,
- "bci": 28,
+ "oi": 29,
+ "bci": 29,
  "po": [
   5,
-  4
+  5
  ],
  "pb": [
   5,
-  4
+  5
  ],
  "gh": [
   9,
-  2
+  3
  ],
- "ip": 28,
- "li": 28,
+ "ip": 29,
+ "li": 29,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -108,6 +108,8 @@
   "https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/",
   "https://www.therobotreport.com/massrobotics-launching-marine-robotics-facility-on-boston-harbor/",
   "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
-  "https://robohub.org/robot-talk-episode-172-robots-that-learn-like-children-with-leticia-mara-berto/"
+  "https://robohub.org/robot-talk-episode-172-robots-that-learn-like-children-with-leticia-mara-berto/",
+  "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+  "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/"
  ]
 }
