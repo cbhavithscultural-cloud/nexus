@@ -1,0 +1,221 @@
+{
+ "v": 2,
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T07:38:02.634959+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): no new items found in the robotics feeds",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Learn how to read a scientific abstract about brain organoid research by breaking down its core sections and spotting over-hyped claims.",
+   "why_it_matters": "Abstracts are short summaries of complex scientific papers. Knowing how to read them critically stops you from falling for exaggerated news headlines and helps you understand what researchers actually proved.",
+   "prerequisites": [
+    "Basic familiarity with scientific experiments",
+    "Understanding that organoid studies look at living neural tissue in a lab"
+   ],
+   "simple_explanation": "An abstract is a brief roadmap of a research paper, usually split into four parts: the background (why the study started), the methods (how it was done), the results (what was found), and the conclusion (what it means). Reading one critically means checking if the conclusion matches the actual results, rather than the hype.",
+   "step_by_step": [
+    "Start by reading the background to understand the main question the researchers wanted to answer.",
+    "Look at the methods to see what kind of tissue or tool they used, keeping an eye out for missing control groups.",
+    "Examine the results section for specific measurements instead of vague words like significant improvement.",
+    "Compare the conclusion against the results to see if the authors stretched their claims beyond what their data shows."
+   ],
+   "technical_depth": "Scientific abstracts are constrained by word limits, which often forces authors to compress complex setups into single sentences. When reading technical terms like multielectrode array recording or calcium transient, verify whether the study measured direct physical changes or relied on indirect proxies. A robust abstract clearly states the limitations of the model, whereas a weak one generalizes narrow findings to broad concepts like thinking or consciousness.",
+   "misconceptions": [
+    "Misconception: If an abstract is published in a major journal, every claim inside it must be absolute truth. Correction: Peer review checks quality, but individual studies still have limitations and need independent replication.",
+    "Misconception: The conclusion section gives the absolute final word on a topic. Correction: Conclusions are the authors' interpretations and can sometimes stretch further than the data supports."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What are the four common parts of a research abstract?",
+     "answer": "Background, methods, results, and conclusion."
+    },
+    {
+     "question": "Why is it important to read the results section carefully before trusting the conclusion?",
+     "answer": "To ensure the actual data supports the claims made by the authors."
+    },
+    {
+     "question": "What should you watch out for in an abstract's conclusion?",
+     "answer": "Over-hyped claims that stretch beyond what the actual results demonstrate."
+    }
+   ],
+   "exercise": "Find a recent science news article about a brain organoid study, locate the original research paper's abstract online, and write down one sentence explaining the actual data found versus one sentence describing how the news article framed it.",
+   "summary": "Critical abstract reading requires breaking down background, methods, results, and conclusions to ensure that hype does not override actual experimental evidence.",
+   "next_lesson": "Day 31: Evaluating peer-review feedback and handling scientific critique.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand and prevent data leakage when training neural decoders in brain-computer interface experiments.",
+   "why_it_matters": "If future brain data accidentally leaks into the training phase of a decoding algorithm, the computer learns to cheat. This creates dangerously false confidence that the system works brilliantly, only for it to fail completely when tested on genuinely unseen brain signals.",
+   "prerequisites": [
+    "Basic familiarity with machine learning training and testing splits",
+    "Understanding that brain signals fluctuate over time"
+   ],
+   "simple_explanation": "Imagine studying for a test using a practice exam that already contains the answers to the real questions. You would score 100 percent, but you wouldn't actually know the material. In BCI research, data leakage happens when information from your test set accidentally sneaks into your training set, making your decoder look much smarter than it really is.",
+   "step_by_step": [
+    "Step 1: Collect a continuous recording of neural activity while a user performs a task.",
+    "Step 2: Split your data into a training set (to teach the decoder) and a testing set (to evaluate its performance).",
+    "Step 3: Ensure that any preprocessing steps\u2014like filtering noise or normalizing signal strength\u2014are calculated using only the training data, then applied separately to the test data.",
+    "Step 4: Keep time-based or trial-based boundaries strict so that neighboring brain signals do not cross over between sets."
+   ],
+   "technical_depth": "Data leakage in neural decoding often occurs during unsupervised preprocessing steps, such as principal component analysis (PCA) or z-scoring across an entire continuous recording before splitting. Because brain signals exhibit strong temporal autocorrelation, adjacent time points share nearly identical variance structures. If data is split randomly sample-by-sample rather than block-by-block, the training set effectively absorbs information about the test set's distribution, severely inflating decoding accuracy metrics.",
+   "misconceptions": [
+    "Misconception: As long as I evaluate my decoder on data it hasn't directly mapped, my validation is safe.",
+    "Correction: If you used the test data to calculate global scaling factors or feature selections beforehand, leakage has already occurred."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is data leakage in the context of neural decoding?",
+     "answer": "It is when information from the testing dataset accidentally influences the training of the algorithm."
+    },
+    {
+     "question": "Why are random sample splits dangerous for time-series brain data?",
+     "answer": "Adjacent time points in neural recordings are extremely similar, causing information to bleed between training and testing splits."
+    },
+    {
+     "question": "When should signal scaling or filtering parameters be calculated?",
+     "answer": "They should be calculated strictly from the training set and then applied to the test set."
+    }
+   ],
+   "exercise": "Take a mock neural dataset of 100 sequential trials. Design a proper split where you train on the first 80 trials and test on the final 20 trials, ensuring no preprocessing parameters calculated from the last 20 trials affect the first 80.",
+   "summary": "Data leakage gives a false sense of security by letting neural decoders peek at test answers. Protecting your evaluation pipeline requires strict temporal separation and computing preprocessing stats only on training subsets.",
+   "next_lesson": "Introduction to cross-validation strategies for time-series neural data",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "C programming exercise: arrays, structs and bitwise operations",
+   "explanation": "Embedded systems and robotics software frequently needs to pack multiple small status flags into a single variable to save precious RAM, organize sensor data using custom data structures (structs), and process streams of readings using arrays. Bitwise operations like shifts and masks let you manipulate individual bits inside a byte without altering others.",
+   "practical_example": "Imagine writing firmware for a robotic arm where a single 8-bit status register tracks four different motor states: Motor A running, Motor B running, Overheat warning, and Brake engaged. Instead of using four separate variables, you store them in one byte and use bitwise masks (like `& 0x04`) to check if the overheat flag is turned on.",
+   "exercise": "Write a C struct named 'SensorPacket' containing an integer ID and an array of 4 raw sensor readings. Then write a short function that takes this struct and uses a bitwise AND operation to check if the highest bit of the first reading is set.",
+   "model_answer": "struct SensorPacket { int id; uint16_t readings[4]; }; bool checkHighBit(struct SensorPacket pkt) { return (pkt.readings[0] & 0x8000) != 0; }",
+   "why_it_works": "Using a struct groups related data logically for readability, an array handles sequential sensor inputs efficiently, and the hexadecimal mask `0x8000` isolates just the 16th bit of a 16-bit integer without touching the lower bits.",
+   "improvement_tip": "Always use fixed-width types from `stdint.h` (like `uint8_t` or `uint16_t`) in embedded C so your code behavior does not change across different microcontrollers.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Write a respectful networking message asking for advice",
+   "explanation": "When reaching out to engineers or researchers in robotics, BCI, or embedded systems on LinkedIn, asking for a job directly often gets ignored. Instead, ask for brief career advice or insights based on their specific journey. This builds genuine connection without pressure.",
+   "practical_example": "Messaging an embedded systems engineer at a medical device startup in India to ask about their transition from university labs to industry firmware design, referencing a public talk or article they shared.",
+   "exercise": "Draft a 4-line connection request message to an engineer whose project or post you read, keeping it focused on advice rather than an open internship opening.",
+   "model_answer": "Hi Rahul, I read your recent post on optimizing low-power sensor networks for medical wearables. As a final-year B.Tech student building microcontroller projects in my college lab, I found your approach to power management inspiring. If you have five spare minutes sometime, I would love a quick piece of advice on transitioning from academic C programming to production-level embedded firmware. Thank you for sharing your work!",
+   "why_it_works": "It respects their busy schedule, praises specific relevant work instead of giving a generic compliment, and asks for advice rather than demanding a referral.",
+   "improvement_tip": "Never copy-paste the exact same message to twenty different people; always customize at least one technical detail to show you actually read their profile.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+   "focus": "Using tiny lab-grown human brain tissues to create a new type of biological computing and study learning and memory.",
+   "explanation": "Scientists can now grow complex, 3D brain-like tissues from human stem cells. By connecting these tissues to computers using special sensors and microchips, researchers hope to train them to process information and solve problems much like biological brains do.",
+   "limits": "This is a very new field. While the tissues can show basic cellular signs related to learning, actually making them perform reliable computing tasks is still in the early developmental stage.",
+   "check": {
+    "question_1": "What main goal does this paper propose for lab-grown brain tissues?",
+    "answer_1": "To use them for biological computing and studying learning and memory.",
+    "question_2": "What technology is mentioned to help record signals from these brain tissues?",
+    "answer_2": "3D microelectrode arrays.",
+    "question_3": "Does the paper discuss connecting these tissues to real-world devices?",
+    "answer_3": "Yes, through networked interfaces with sensors and output devices."
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "5 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Decoding brain signals from attempted speech into readable text using tiny brain implants to help paralyzed people communicate faster.",
+   "explanation": "Tiny sensors implanted in the brain record electrical signals when a person tries to speak. Advanced computer models translate these signals into words, allowing a participant with ALS to type out sentences using only their thoughts at a much faster speed and with fewer errors than previous technology.",
+   "limits": "The study involved a single participant with ALS, and the system still makes some errors, especially when choosing from a very large vocabulary of 125,000 words.",
+   "check": "The paper demonstrates that brain implants can translate attempted speech into text quickly and accurately, opening doors for better communication devices for people with severe paralysis.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "5 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "github": {
+   "day": "3 of 3",
+   "project_name": "ros-navigation/navigation2",
+   "phase": "Run it in simulation and engineering judgement",
+   "summary": "On the final day of the project investigation, the focus turns to understanding how the Nav2 framework is structured for simulation and applying engineering evaluation based on its active status, sponsors, and build metrics.",
+   "simulation_and_judgment": "Based on the available repository data, Nav2 is a C++ framework for robot navigation under the ROS ecosystem. Although we did not physically execute the code in a local simulator, the project documentation points heavily to guides, tutorials, and docker containers for testing in simulation. Professionally, the presence of active build status tables across multiple ROS distributions and corporate sponsors indicates a robust, actively maintained ecosystem suitable for production-level robotics.",
+   "small_challenge": "Review the documentation links in the README and identify which guide you would use first to set up a virtual robot in a test environment.",
+   "knowledge_check": "True or False: The Nav2 project relies solely on community volunteers with no corporate sponsorship or structured build pipelines.",
+   "knowledge_check_answer": "False. The repository lists multiple corporate sponsors and detailed continuous integration build status badges for various ROS distributions.",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-11-27T21:00:29Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+     "what": "The Robotics Summit & Expo is scheduled for June 2027 in Boston.",
+     "who": "The Robotics Summit & Expo organizers.",
+     "how": "The event will feature an expanded floor for exhibits and more comprehensive session coverage. Background (general knowledge): Industry trade shows serve as networking hubs to showcase new hardware and software advancements.",
+     "why": "To gather industry speakers and participants for the upcoming conference.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The event focuses on professional growth and industry networking in robotics.",
+     "title": "Robotics Summit 2027 opens call for speakers",
+     "published": "2026-11-24",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/",
+     "what": "Jensen Huang has returned to his role at NVIDIA following an 11-day period of absence.",
+     "who": "Jensen Huang and the NVIDIA board.",
+     "how": "The board reached this decision after talking with Huang and high-level U.S. government representatives. Background (general knowledge): NVIDIA is a major supplier of graphics processing units essential for robotics AI and machine learning tasks.",
+     "why": "The decision was influenced by pressure from investors, tech leaders, and the White House.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Corporate leadership stability at key technology firms can be influenced by government and investor stakeholders.",
+     "title": "NVIDIA reinstates Jensen Huang after 11-day absence",
+     "published": "2026-11-23",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Embedded Devices Software Solution Sales - All Roles",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-11-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/embedded-devices-software-solution-sales-all-roles-paris-299295",
+     "company": "Canonical_Managed_Posts"
+    },
+    {
+     "title": "Embedded Devices Software Solution Sales Account Manager",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-11-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/embedded-devices-software-solution-sales-account-manager-paris-193265",
+     "company": "Canonical_Managed_Posts"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
