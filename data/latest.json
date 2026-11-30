@@ -1,17 +1,17 @@
 {
  "v": 2,
  "date": "2026-11-30",
- "generated_at": "2026-11-30T07:38:02.634959+05:30",
+ "generated_at": "2026-11-30T09:04:57.657535+05:30",
  "status": {
-  "oi_lesson": "ok",
-  "bci_lesson": "ok",
-  "internship": "ok",
-  "linkedin": "ok",
-  "oi_paper": "ok",
-  "bci_paper": "ok",
-  "github": "ok",
+  "oi_lesson": "ok (reused from today's successful run)",
+  "bci_lesson": "ok (reused from today's successful run)",
+  "internship": "ok (reused from today's successful run)",
+  "linkedin": "ok (reused from today's successful run)",
+  "oi_paper": "ok (reused from today's successful run)",
+  "bci_paper": "ok (reused from today's successful run)",
+  "github": "ok (reused from today's successful run)",
   "news": "failed (kept previous): no new items found in the robotics feeds",
-  "jobs": "ok"
+  "jobs": "ok (reused from today's successful run)"
  },
  "sections": {
   "oi_lesson": {
