@@ -31,7 +31,7 @@ function academyDayLabel(){
  if(delta===0)return 'DAY −1 · ORIENTATION';
  return 'DAY '+delta+' · '+new Date(Date.parse(dayKey+'T00:00:00+05:30')).toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric',timeZone:'Asia/Kolkata'});
 }
-const STORAGE='nexus-academy-v3';let store={done:{},notes:{},saved:[],history:[]};try{const x=JSON.parse(localStorage.getItem(STORAGE)||'{}');store={...store,...obj(x)}}catch{};let data=null,current='home',toastTimer=null;
+const STORAGE='nexus-academy-v4';let store={done:{},notes:{},saved:[],history:[]};try{const x=JSON.parse(localStorage.getItem(STORAGE)||'{}');store={...store,...obj(x)}}catch{};let data=null,current='home',toastTimer=null;
 const todayIST=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const dayKey=todayIST();store.done[dayKey]=obj(store.done[dayKey]);
 function persist(){try{localStorage.setItem(STORAGE,JSON.stringify(store))}catch{showToast('Browser storage is full; export your notes before clearing data.')}}
 function showToast(message){const el=$('#toast');el.textContent=message;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,2800)}
