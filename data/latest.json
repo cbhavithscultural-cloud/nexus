@@ -1,161 +1,171 @@
 {
  "v": 2,
- "date": "2026-11-30",
- "generated_at": "2026-11-30T09:04:57.657535+05:30",
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T15:01:29.933037+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "failed (kept previous): no new items found in the robotics feeds",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "failed (kept previous): no matching recent robotics/embedded/electronics jobs found; previous listings retained"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Learn how to read a scientific abstract about brain organoid research by breaking down its core sections and spotting over-hyped claims.",
-   "why_it_matters": "Abstracts are short summaries of complex scientific papers. Knowing how to read them critically stops you from falling for exaggerated news headlines and helps you understand what researchers actually proved.",
+   "objective": "Understand what biological intelligence and engineering intelligence mean from the ground up, contrasting living adaptation with human-made computing.",
+   "why_it_matters": "Before we can build or study organoid intelligence\u2014living brain cells processing information in a lab\u2014we must clearly define what it means for any system, natural or artificial, to 'learn' and 'think'.",
    "prerequisites": [
-    "Basic familiarity with scientific experiments",
-    "Understanding that organoid studies look at living neural tissue in a lab"
+    "Basic awareness that computers process information using electricity.",
+    "Basic awareness that living things react to their environment."
    ],
-   "simple_explanation": "An abstract is a brief roadmap of a research paper, usually split into four parts: the background (why the study started), the methods (how it was done), the results (what was found), and the conclusion (what it means). Reading one critically means checking if the conclusion matches the actual results, rather than the hype.",
+   "simple_explanation": "Intelligence is the ability to solve problems and adapt to new situations. In biology, intelligence is about survival: living tissue senses changes, changes its internal connections, and responds to stay alive. In engineering, intelligence (like AI) is about computation: running math formulas on silicon chips to sort data or recognize patterns. Organoid intelligence sits at the crossroad, attempting to harness biological adaptation for problem-solving.",
    "step_by_step": [
-    "Start by reading the background to understand the main question the researchers wanted to answer.",
-    "Look at the methods to see what kind of tissue or tool they used, keeping an eye out for missing control groups.",
-    "Examine the results section for specific measurements instead of vague words like significant improvement.",
-    "Compare the conclusion against the results to see if the authors stretched their claims beyond what their data shows."
+    "Step 1: Define biological intelligence as dynamic adaptation. Living networks continuously change their physical structure (making or breaking connections) based on experience.",
+    "Step 2: Define engineering intelligence as rule-based processing. Standard computers execute fixed logic gates very quickly, keeping memory and processing separate.",
+    "Step 3: Compare how both systems handle errors. Biology adjusts its underlying wiring, whereas standard AI adjusts numerical weights in a software model while the hardware stays completely rigid.",
+    "Step 4: Introduce the concept of Organoid Intelligence (OI) as a hybrid approach, using living human brain cells grown in 3D cultures to perform computational tasks."
    ],
-   "technical_depth": "Scientific abstracts are constrained by word limits, which often forces authors to compress complex setups into single sentences. When reading technical terms like multielectrode array recording or calcium transient, verify whether the study measured direct physical changes or relied on indirect proxies. A robust abstract clearly states the limitations of the model, whereas a weak one generalizes narrow findings to broad concepts like thinking or consciousness.",
+   "technical_depth": "In biological networks, information processing and memory storage are deeply intertwined; neurons act as both the wires and the switches, driven by biochemical gradients and electrical spikes. Conversely, traditional von Neumann computer architecture separates processing (CPU) from memory (RAM), relying on synchronized clock cycles and binary states. Organoid intelligence explores whether living networks can perform adaptive computation without the explicit algorithmic programming required by silicon.",
    "misconceptions": [
-    "Misconception: If an abstract is published in a major journal, every claim inside it must be absolute truth. Correction: Peer review checks quality, but individual studies still have limitations and need independent replication.",
-    "Misconception: The conclusion section gives the absolute final word on a topic. Correction: Conclusions are the authors' interpretations and can sometimes stretch further than the data supports."
+    "Misconception: A computer learning to play chess means it thinks the same way a human does. Fact: AI calculates probabilities using math, whereas humans use emotion, memory, and biological survival instincts.",
+    "Misconception: Brain organoids currently possess consciousness. Fact: Organoids are simple clumps of cells responding to basic electrical and chemical stimuli; they do not have thoughts, feelings, or subjective experiences."
    ],
    "knowledge_check": [
     {
-     "question": "What are the four common parts of a research abstract?",
-     "answer": "Background, methods, results, and conclusion."
+     "question": "What is a main difference between how biological systems and standard computers store memory?",
+     "answer": "Biology merges processing and memory into the same neural network, while standard computers separate memory (RAM) from processing (CPU)."
     },
     {
-     "question": "Why is it important to read the results section carefully before trusting the conclusion?",
-     "answer": "To ensure the actual data supports the claims made by the authors."
+     "question": "How does biological intelligence typically respond to new environmental challenges?",
+     "answer": "By altering its physical connections and adapting its structure over time to survive and function."
     },
     {
-     "question": "What should you watch out for in an abstract's conclusion?",
-     "answer": "Over-hyped claims that stretch beyond what the actual results demonstrate."
+     "question": "Is an organoid currently considered a conscious thinking entity?",
+     "answer": "No, organoids are basic living tissue models lacking the complex sensory loops and structures required for consciousness."
     }
    ],
-   "exercise": "Find a recent science news article about a brain organoid study, locate the original research paper's abstract online, and write down one sentence explaining the actual data found versus one sentence describing how the news article framed it.",
-   "summary": "Critical abstract reading requires breaking down background, methods, results, and conclusions to ensure that hype does not override actual experimental evidence.",
-   "next_lesson": "Day 31: Evaluating peer-review feedback and handling scientific critique.",
+   "exercise": "List three everyday tasks you do that require biological intelligence (like adapting to a sudden traffic jam) and three tasks a regular computer does (like calculating a spreadsheet formula), noting the difference in how each system handles unexpected changes.",
+   "summary": "Biological intelligence centers on physical adaptation and survival through interconnected living cells, while engineering intelligence focuses on rapid mathematical computation using rigid hardware. Organoid intelligence aims to bridge these two worlds.",
+   "next_lesson": "Day 2: Basic structure and function of neurons in a dish.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand and prevent data leakage when training neural decoders in brain-computer interface experiments.",
-   "why_it_matters": "If future brain data accidentally leaks into the training phase of a decoding algorithm, the computer learns to cheat. This creates dangerously false confidence that the system works brilliantly, only for it to fail completely when tested on genuinely unseen brain signals.",
+   "objective": "Understand the fundamental definition of a brain-computer interface, distinguishing what the technology actually does from science fiction tropes.",
+   "why_it_matters": "Before building or analyzing neural tech, you must have a realistic grasp of its capabilities and limits to avoid hype and misaligned project goals.",
    "prerequisites": [
-    "Basic familiarity with machine learning training and testing splits",
-    "Understanding that brain signals fluctuate over time"
+    "Basic awareness that the human brain uses electrical and chemical signals for communication"
    ],
-   "simple_explanation": "Imagine studying for a test using a practice exam that already contains the answers to the real questions. You would score 100 percent, but you wouldn't actually know the material. In BCI research, data leakage happens when information from your test set accidentally sneaks into your training set, making your decoder look much smarter than it really is.",
+   "simple_explanation": "A brain-computer interface, or BCI, is a communication bridge that translates electrical activity from the brain into digital commands for a computer or machine, and sometimes sends signals back. Crucially, it is not mind-reading; it cannot pluck abstract thoughts, internal monologues, or memories out of a passive head.",
    "step_by_step": [
-    "Step 1: Collect a continuous recording of neural activity while a user performs a task.",
-    "Step 2: Split your data into a training set (to teach the decoder) and a testing set (to evaluate its performance).",
-    "Step 3: Ensure that any preprocessing steps\u2014like filtering noise or normalizing signal strength\u2014are calculated using only the training data, then applied separately to the test data.",
-    "Step 4: Keep time-based or trial-based boundaries strict so that neighboring brain signals do not cross over between sets."
+    "Step 1: The brain generates tiny electrical currents when neurons fire together to perform actions or process senses.",
+    "Step 2: Sensors (placed on the scalp, on the brain surface, or inside brain tissue) detect these electrical patterns.",
+    "Step 3: An amplifier cleans the raw electrical signals, removing background noise like muscle movement or eye blinks.",
+    "Step 4: A computer algorithm analyzes the cleaned patterns and matches them to a predefined digital action, like moving a cursor.",
+    "Step 5: The external device executes the command, completing the loop while the user adjusts their brain activity based on the result."
    ],
-   "technical_depth": "Data leakage in neural decoding often occurs during unsupervised preprocessing steps, such as principal component analysis (PCA) or z-scoring across an entire continuous recording before splitting. Because brain signals exhibit strong temporal autocorrelation, adjacent time points share nearly identical variance structures. If data is split randomly sample-by-sample rather than block-by-block, the training set effectively absorbs information about the test set's distribution, severely inflating decoding accuracy metrics.",
+   "technical_depth": "BCIs operate by recording neurophysiological signals\u2014such as electroencephalography (EEG) potentials or local field potentials\u2014and mapping them through mathematical decoders. The system does not interpret semantic meaning directly; instead, it correlates specific spatial-temporal patterns of electrical energy with user intent, such as motor imagery or visual attention.",
    "misconceptions": [
-    "Misconception: As long as I evaluate my decoder on data it hasn't directly mapped, my validation is safe.",
-    "Correction: If you used the test data to calculate global scaling factors or feature selections beforehand, leakage has already occurred."
+    "Misconception: BCIs can read your unexpressed thoughts and secrets.",
+    "Correction: BCIs only decode specific, trained patterns of neural activity linked to active tasks, much like a keyboard translates finger presses rather than thinking of a sentence."
    ],
    "knowledge_check": [
     {
-     "question": "What is data leakage in the context of neural decoding?",
-     "answer": "It is when information from the testing dataset accidentally influences the training of the algorithm."
+     "question": "What is the primary function of a BCI?",
+     "answer": "To translate brain signals into digital commands for external devices."
     },
     {
-     "question": "Why are random sample splits dangerous for time-series brain data?",
-     "answer": "Adjacent time points in neural recordings are extremely similar, causing information to bleed between training and testing splits."
+     "question": "Can a BCI read arbitrary thoughts or internal memories?",
+     "answer": "No, it only recognizes specific, task-related neural patterns it has been trained to detect."
     },
     {
-     "question": "When should signal scaling or filtering parameters be calculated?",
-     "answer": "They should be calculated strictly from the training set and then applied to the test set."
+     "question": "What role does the computer algorithm play in a BCI pipeline?",
+     "answer": "It analyzes cleaned neural data and matches patterns to specific output commands."
     }
    ],
-   "exercise": "Take a mock neural dataset of 100 sequential trials. Design a proper split where you train on the first 80 trials and test on the final 20 trials, ensuring no preprocessing parameters calculated from the last 20 trials affect the first 80.",
-   "summary": "Data leakage gives a false sense of security by letting neural decoders peek at test answers. Protecting your evaluation pipeline requires strict temporal separation and computing preprocessing stats only on training subsets.",
-   "next_lesson": "Introduction to cross-validation strategies for time-series neural data",
+   "exercise": "Write a short paragraph explaining the difference between how science fiction portrays mind-reading and how a real BCI measures physical electrical activity.",
+   "summary": "BCIs are physical communication systems that translate measured neural patterns into digital actions, relying on electrical signals rather than magical thought extraction.",
+   "next_lesson": "Introduction to neuroanatomy and how electrical signals are generated",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "C programming exercise: arrays, structs and bitwise operations",
-   "explanation": "Embedded systems and robotics software frequently needs to pack multiple small status flags into a single variable to save precious RAM, organize sensor data using custom data structures (structs), and process streams of readings using arrays. Bitwise operations like shifts and masks let you manipulate individual bits inside a byte without altering others.",
-   "practical_example": "Imagine writing firmware for a robotic arm where a single 8-bit status register tracks four different motor states: Motor A running, Motor B running, Overheat warning, and Brake engaged. Instead of using four separate variables, you store them in one byte and use bitwise masks (like `& 0x04`) to check if the overheat flag is turned on.",
-   "exercise": "Write a C struct named 'SensorPacket' containing an integer ID and an array of 4 raw sensor readings. Then write a short function that takes this struct and uses a bitwise AND operation to check if the highest bit of the first reading is set.",
-   "model_answer": "struct SensorPacket { int id; uint16_t readings[4]; }; bool checkHighBit(struct SensorPacket pkt) { return (pkt.readings[0] & 0x8000) != 0; }",
-   "why_it_works": "Using a struct groups related data logically for readability, an array handles sequential sensor inputs efficiently, and the hexadecimal mask `0x8000` isolates just the 16th bit of a 16-bit integer without touching the lower bits.",
-   "improvement_tip": "Always use fixed-width types from `stdint.h` (like `uint8_t` or `uint16_t`) in embedded C so your code behavior does not change across different microcontrollers.",
+   "topic": "Decoding experience requirements in an embedded-systems internship description",
+   "explanation": "Beyond technical skills, internship posts specify experience levels, such as 'familiarity with project labs' or 'proven hobbyist builds'. For Indian engineering students aiming for robotics, BCI, and embedded roles, understanding these expectations helps you map your college lab projects or personal microcontroller boards accurately without overstating your background.",
+   "practical_example": "A description states: 'Hands-on experience building custom electronics or debugging hardware.' Instead of viewing this as unattainable industry work, translate it to your college microcontroller lab where you soldered headers onto an ESP32 or debugged a loose jumper wire on a breadboard.",
+   "exercise": "Take a sample internship listing from a portal, locate the 'experience' or 'background' section, and write down one actual academic or personal project from your resume that matches each stated expectation.",
+   "model_answer": "Requirement: 'Experience testing sensor interfaces.' Matching evidence: 'College robotics lab project where I integrated an ultrasonic sensor to an Arduino and wrote basic distance-checking logic.'",
+   "why_it_works": "It directly connects the employer's phrasing to concrete actions you took in a lab or home setup, proving competence without claiming fake corporate experience.",
+   "improvement_tip": "Do not leave matching vague; name the specific microcontroller, sensor, or tool you used instead of general terms like 'hardware'.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Write a respectful networking message asking for advice",
-   "explanation": "When reaching out to engineers or researchers in robotics, BCI, or embedded systems on LinkedIn, asking for a job directly often gets ignored. Instead, ask for brief career advice or insights based on their specific journey. This builds genuine connection without pressure.",
-   "practical_example": "Messaging an embedded systems engineer at a medical device startup in India to ask about their transition from university labs to industry firmware design, referencing a public talk or article they shared.",
-   "exercise": "Draft a 4-line connection request message to an engineer whose project or post you read, keeping it focused on advice rather than an open internship opening.",
-   "model_answer": "Hi Rahul, I read your recent post on optimizing low-power sensor networks for medical wearables. As a final-year B.Tech student building microcontroller projects in my college lab, I found your approach to power management inspiring. If you have five spare minutes sometime, I would love a quick piece of advice on transitioning from academic C programming to production-level embedded firmware. Thank you for sharing your work!",
-   "why_it_works": "It respects their busy schedule, praises specific relevant work instead of giving a generic compliment, and asks for advice rather than demanding a referral.",
-   "improvement_tip": "Never copy-paste the exact same message to twenty different people; always customize at least one technical detail to show you actually read their profile.",
+   "topic": "Crafting a role-specific LinkedIn headline highlighting your target sub-field",
+   "explanation": "Your headline is the short text beneath your name. Instead of using a vague title like 'Engineering Student', a clear headline names your target domain and current focus, such as embedded firmware or mobile robotics, making it easy for recruiters in India to see what you study and what roles you want.",
+   "practical_example": "Instead of writing 'Student at XYZ University | Aspiring Innovator', use a structure like 'Electronics Engineering Student | Learning Embedded Systems & STM32 Firmware | Building College Robotics Projects'.",
+   "exercise": "Draft your own 1-line LinkedIn headline by combining your current degree, one specific hardware or software tool you use in college labs, and the exact internship role you are targeting.",
+   "model_answer": "B.Tech ECE Student | Focused on C Programming & Microcontrollers | Seeking Embedded Systems Internships",
+   "why_it_works": "It instantly tells engineering recruiters your academic background, your core technical interest, and your career goal without relying on empty buzzwords.",
+   "improvement_tip": "Keep your headline under 120 characters so it does not get cut off on mobile LinkedIn views.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
-   "focus": "Using tiny lab-grown human brain tissues to create a new type of biological computing and study learning and memory.",
-   "explanation": "Scientists can now grow complex, 3D brain-like tissues from human stem cells. By connecting these tissues to computers using special sensors and microchips, researchers hope to train them to process information and solve problems much like biological brains do.",
-   "limits": "This is a very new field. While the tissues can show basic cellular signs related to learning, actually making them perform reliable computing tasks is still in the early developmental stage.",
-   "check": {
-    "question_1": "What main goal does this paper propose for lab-grown brain tissues?",
-    "answer_1": "To use them for biological computing and studying learning and memory.",
-    "question_2": "What technology is mentioned to help record signals from these brain tissues?",
-    "answer_2": "3D microelectrode arrays.",
-    "question_3": "Does the paper discuss connecting these tissues to real-world devices?",
-    "answer_3": "Yes, through networked interfaces with sensors and output devices."
-   },
+   "paper": "Cerebral organoids model human brain development and microcephaly (Lancaster 2013)",
+   "focus": "Growing tiny, three-dimensional brain-like structures in the lab using human stem cells to study early brain growth and disorders like microcephaly.",
+   "explanation": "Scientists made this research because animal models, like mice, do not fully mimic the complex nature of human brain development. By using human stem cells, researchers can watch how brain tissues naturally form and figure out what goes wrong in conditions where the brain is abnormally small.",
+   "limits": "The abstract metadata provided was empty, so this explanation relies on general scientific knowledge about this landmark study. Confidence is medium regarding specific paper details beyond general knowledge.",
+   "check": "yes",
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.3389/fsci.2023.1017235",
-   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "5 of 5",
-   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "Decoding brain signals from attempted speech into readable text using tiny brain implants to help paralyzed people communicate faster.",
-   "explanation": "Tiny sensors implanted in the brain record electrical signals when a person tries to speak. Advanced computer models translate these signals into words, allowing a participant with ALS to type out sentences using only their thoughts at a much faster speed and with fewer errors than previous technology.",
-   "limits": "The study involved a single participant with ALS, and the system still makes some errors, especially when choosing from a very large vocabulary of 125,000 words.",
-   "check": "The paper demonstrates that brain implants can translate attempted speech into text quickly and accurately, opening doors for better communication devices for people with severe paralysis.",
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
+   "focus": "Why brain-computer interfaces (BCIs) are studied and developed to help people.",
+   "explanation": "This paper looks at how BCIs can give a new communication and control channel to people with severe motor disabilities, allowing them to interact with their environment without using their muscles.",
+   "limits": "The abstract was not provided in the metadata, so this explanation relies on general scientific knowledge of this widely known paper.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.1038/s41586-023-06377-x",
-   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "5 of 5",
-   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "day": "3 of 3",
-   "project_name": "ros-navigation/navigation2",
-   "phase": "Run it in simulation and engineering judgement",
-   "summary": "On the final day of the project investigation, the focus turns to understanding how the Nav2 framework is structured for simulation and applying engineering evaluation based on its active status, sponsors, and build metrics.",
-   "simulation_and_judgment": "Based on the available repository data, Nav2 is a C++ framework for robot navigation under the ROS ecosystem. Although we did not physically execute the code in a local simulator, the project documentation points heavily to guides, tutorials, and docker containers for testing in simulation. Professionally, the presence of active build status tables across multiple ROS distributions and corporate sponsors indicates a robust, actively maintained ecosystem suitable for production-level robotics.",
-   "small_challenge": "Review the documentation links in the README and identify which guide you would use first to set up a virtual robot in a test environment.",
-   "knowledge_check": "True or False: The Nav2 project relies solely on community volunteers with no corporate sponsorship or structured build pipelines.",
-   "knowledge_check_answer": "False. The repository lists multiple corporate sponsors and detailed continuous integration build status badges for various ROS distributions.",
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "project_name": "Navigation2 (Nav2)",
+   "repository_url": "https://github.com/ros-navigation/navigation2",
+   "primary_language": "C++",
+   "description": "A navigation framework and system designed for ROS 2 robots.",
+   "is_archived": false,
+   "project_summary": "Nav2 is an open-source software framework that helps robots move safely from one location to another. It handles tasks like mapping, planning paths, avoiding obstacles, and controlling robot movement. It is built primarily in C++ and relies on the Robot Operating System (ROS 2) ecosystem.",
+   "key_features_and_resources": [
+    "Extensive documentation covering concepts, tutorials, configuration, and setup guides.",
+    "Support for various ROS distributions (such as Humble and Jazzy).",
+    "Plugin system allowing developers to write custom navigation algorithms.",
+    "Active community support via Slack and professional backing from companies like Open Navigation."
+   ],
+   "challenge": "Explore the official documentation site linked in the project overview and locate the 'Getting Started' guide to understand the basic hardware or simulation prerequisites required to run Nav2.",
+   "knowledge_check": {
+    "question": "What primary programming language is used to build the Navigation2 project based on the repository metadata?",
+    "options": [
+     "Python",
+     "C++",
+     "Java",
+     "Rust"
+    ],
+    "answer": "C++"
+   },
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "ros-navigation/navigation2",
     "html_url": "https://github.com/ros-navigation/navigation2",
     "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-11-27T21:00:29Z",
+    "pushed_at": "2026-11-30T21:26:22Z",
     "language": "C++",
     "archived": false,
     "license": "NOASSERTION"
@@ -165,30 +175,44 @@
    "items": [
     {
      "category": "Industry view",
-     "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
-     "what": "The Robotics Summit & Expo is scheduled for June 2027 in Boston.",
-     "who": "The Robotics Summit & Expo organizers.",
-     "how": "The event will feature an expanded floor for exhibits and more comprehensive session coverage. Background (general knowledge): Industry trade shows serve as networking hubs to showcase new hardware and software advancements.",
-     "why": "To gather industry speakers and participants for the upcoming conference.",
+     "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+     "what": "An analysis suggesting humanoid robot designers adopt direct force and torque sensing instead of relying only on position feedback.",
+     "who": "Humanoid developers (reported by The Robot Report)",
+     "how": "By measuring direct physical forces and torques during operation. Background (general knowledge): Standard position sensors track where a joint is, but force and torque sensors help a machine gauge how hard it touches objects or the ground, preventing excessive pressure.",
+     "why": "To improve balance and walking, hand movement precision, user safety, and live operational control.",
      "limits": "Not stated in the source excerpt",
-     "learn": "The event focuses on professional growth and industry networking in robotics.",
-     "title": "Robotics Summit 2027 opens call for speakers",
-     "published": "2026-11-24",
+     "learn": "Not stated in the source excerpt",
+     "title": "Why humanoids need more than position feedback",
+     "published": "2026-11-30",
      "source": "The Robot Report",
      "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
-     "category": "Business",
-     "url": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/",
-     "what": "Jensen Huang has returned to his role at NVIDIA following an 11-day period of absence.",
-     "who": "Jensen Huang and the NVIDIA board.",
-     "how": "The board reached this decision after talking with Huang and high-level U.S. government representatives. Background (general knowledge): NVIDIA is a major supplier of graphics processing units essential for robotics AI and machine learning tasks.",
-     "why": "The decision was influenced by pressure from investors, tech leaders, and the White House.",
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+     "what": "A proposal to use robotics technology to accelerate the construction pace of American nuclear reactors.",
+     "who": "Everstar",
+     "how": "By introducing automation into the nuclear facility construction process. Background (general knowledge): Using robots for dangerous or repetitive tasks like heavy welding and component assembly can reduce delays in complex infrastructure projects.",
+     "why": "To help the United States narrow the construction speed gap with China, which currently builds reactors much faster.",
      "limits": "Not stated in the source excerpt",
-     "learn": "Corporate leadership stability at key technology firms can be influenced by government and investor stakeholders.",
-     "title": "NVIDIA reinstates Jensen Huang after 11-day absence",
-     "published": "2026-11-23",
+     "learn": "Not stated in the source excerpt",
+     "title": "Can robots help America build nuclear reactors faster?",
+     "published": "2026-11-30",
      "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
+     "what": "A study exploring why certain robots evoke feelings of creepiness by purposely constructing a robot to trigger and analyze those reactions.",
+     "who": "Researchers Jessica Turner, Jemma K\u00f6nig, and Nicholas Vanderschantz from the University of Waikato",
+     "how": "By designing and building a test robot named Spike. Background (general knowledge): Robotics researchers often build experimental platforms to test the 'uncanny valley,' an effect where almost-human designs make people feel uneasy.",
+     "why": "To determine the specific design elements and behaviors that make a robot seem unsettling rather than appealing or cute.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "Why do some robots feel creepy? We deliberately built one to find out",
+     "published": "2026-11-30",
+     "source": "Robohub",
      "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
    ]
