@@ -1,0 +1,231 @@
+{
+ "v": 2,
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T21:51:38.523709+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-flash-lite-latest:Extra data: line 10 column 4 (char 794); gemini-3.5-flash-lite:Extra data: line 10 column 4 (char 951); gemini-3.1-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high deman",
+  "jobs": "failed (kept previous): no matching recent robotics/embedded/electronics jobs found; previous listings retained"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how basic cellular components like the cell membrane, nucleus, and mitochondria support living brain tissue for organoid intelligence.",
+   "why_it_matters": "Before we can build or interpret computing systems made of living cells, we must understand the tiny survival machinery inside each cell that keeps it alive and ready to process signals.",
+   "prerequisites": [
+    "Basic awareness that living things are made of cells",
+    "Familiarity with the idea that brain tissue uses energy"
+   ],
+   "simple_explanation": "Think of a brain cell as a miniature, self-sustaining factory. The outer wall (membrane) controls what enters and exits, the central control room (nucleus) holds the instruction manual, and tiny power plants (mitochondria) burn fuel to keep the factory running. In organoid intelligence, keeping these microscopic factories healthy is the primary challenge because they cannot fix themselves if basic supplies fail.",
+   "step_by_step": [
+    "Examine the outer boundary: The cell membrane protects the interior and acts as a selective gatekeeper, letting nutrients in and keeping waste out.",
+    "Look at the command center: The nucleus stores the genetic blueprints that tell the cell how to build proteins and maintain its structure.",
+    "Inspect the power generators: Mitochondria take up sugars and oxygen to produce chemical energy, which powers everything the cell does.",
+    "Observe internal transport: Cells use internal pathways to move vital molecules from one part of the cell to another, ensuring distant branches stay nourished."
+   ],
+   "technical_depth": "Cellular homeostasis relies on maintaining specific ion gradients across the lipid bilayer, primarily driven by ATP produced via oxidative phosphorylation in mitochondria. In 3D organoids, cells deep within the structure rely on passive diffusion for oxygen and glucose, making internal cellular survival dependent on spatial positioning relative to the outer nutrient supply.",
+   "misconceptions": [
+    "Misconception: Brain cells act like isolated transistors in a computer chip. Reality: They are living biological units that require constant metabolic support, repair, and waste management just to stay alive.",
+    "Misconception: Organoid cells have an infinite lifespan. Reality: Without precise life-support conditions, cells quickly undergo programmed death."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the primary role of mitochondria in a cell?",
+     "answer": "To generate chemical energy to power cellular activities."
+    },
+    {
+     "question": "Why is the cell membrane important for cellular survival?",
+     "answer": "It acts as a selective barrier that controls what enters and exits the cell."
+    },
+    {
+     "question": "How do deep cells in a 3D organoid typically receive nutrients?",
+     "answer": "Through passive diffusion from the surrounding culture media."
+    }
+   ],
+   "exercise": "Draw a simple diagram of a cell and label three main parts: the membrane, the nucleus, and a mitochondrion. Write one sentence next to each explaining its job in plain language.",
+   "summary": "Living brain cells are independent metabolic units equipped with membranes, genetic archives, and energy generators. Understanding these cellular foundations is essential before attempting to harness living tissue for computing tasks.",
+   "next_lesson": "Day 3: Stem cells and how organoids grow from scratch.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Map out the specific regions of the human brain responsible for planning and executing body movements and generating speech, focusing on anatomy from first principles.",
+   "why_it_matters": "To build tools that help people move a cursor, type via a speech prosthesis, or control a robotic limb, you must know exactly where those natural physical commands originate in the brain tissue.",
+   "prerequisites": [
+    "Basic awareness that neurons communicate via electrical and chemical signals.",
+    "Understanding that the brain is divided into distinct anatomical regions with specialized jobs."
+   ],
+   "simple_explanation": "Think of the outer layer of your brain, the cortex, as a bustling city. Specific neighborhoods in this city have distinct jobs: the motor cortex acts as the command center that sends out physical execution signals to your muscles, while specialized adjacent areas plan what to say or how to reach for an object.",
+   "step_by_step": [
+    "Identify the outer layer of the brain, called the cerebral cortex, which handles high-level thinking, sensory processing, and movement execution.",
+    "Locate the frontal lobe, situated at the front of the brain, which houses the primary motor cortex right along a ridge called the central sulcus.",
+    "Understand the 'motor homograph' or homunculus map: a physical layout where neighboring body parts (like your hand and fingers) have dedicated physical real estate side-by-side along the motor strip.",
+    "Locate areas slightly forward of the primary motor cortex, such as the premotor cortex and supplementary motor area, which are responsible for planning movements before they happen.",
+    "Locate language-associated motor zones like Broca's area, which help organize the physical movements required for speech articulation."
+   ],
+   "technical_depth": "The primary motor cortex (M1) contains giant pyramidal neurons called Betz cells. Their long axons stretch all the way down the spinal cord to synapse on motor neurons that control skeletal muscles. Neighboring regions, including the premotor cortex and Broca's area, feed control signals into M1 to execute complex, multi-joint actions and phonetic sequences. While we have robust maps of these regions from clinical stimulation and imaging studies, how populations of thousands of neurons simultaneously coordinate smooth trajectories remains an active area of neuroscientific research.",
+   "misconceptions": [
+    "Misconception: A single brain cell controls a single muscle fiber all by itself. Reality: Movement control is distributed; individual neurons influence multiple muscles and muscles are controlled by populations of neurons.",
+    "Misconception: Brain regions for movement are completely isolated from thinking regions. Reality: Movement planning overlaps heavily with areas involved in intention, attention, and decision-making."
+   ],
+   "knowledge_check": [
+    {
+     "question": "Which specific strip of the cortex is primarily responsible for sending physical execution signals to the body's muscles?",
+     "answer": "The primary motor cortex, located just in front of the central sulcus."
+    },
+    {
+     "question": "What is the general function of the premotor cortex compared to the primary motor cortex?",
+     "answer": "The premotor cortex is primarily involved in planning and preparing movements, whereas the primary motor cortex executes them."
+    },
+    {
+     "question": "Why is knowing the physical location of Broca's area important for speech BCIs?",
+     "answer": "Broca's area is closely linked to the physical planning and articulation of speech, making it a prime anatomical target for decoding intended words."
+    }
+   ],
+   "exercise": "Draw a rough outline of a brain side-profile. Label the frontal lobe, the central sulcus, the primary motor cortex, and Broca's area. Write a short sentence next to each explaining what physical action it supports.",
+   "summary": "Movement and communication signals originate in specialized neighborhoods of the cerebral cortex, specifically the primary motor cortex, planning areas, and speech-related regions like Broca's area.",
+   "next_lesson": "Introduction to invasive versus non-invasive recording modalities",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Structuring a 60-Second Elevator Pitch for a Robotics or BCI Project",
+   "explanation": "When interviewers ask you to explain a project in one minute, they want to hear the problem, your specific contribution, and the real outcome without fluff. Instead of using buzzwords like 'advanced AI', focus on the exact microcontroller, sensor, or algorithm you built and tested.",
+   "practical_example": "If you built a line-following robot, do not say you built an autonomous navigation system. Instead, explain that you programmed an AVR microcontroller in Embedded C to read three infrared reflectance sensors and drive two DC motors via a PWM motor driver.",
+   "exercise": "Write a 60-second script for your own college robotics, BCI, or embedded project using a three-part structure: state the core goal, explain your specific hardware or software task, and share one honest technical result or limitation.",
+   "model_answer": "For my college project, I built a low-cost ECG signal acquisition prototype using an instrumentation amplifier and an Arduino. My role was to filter out 50Hz power line noise using a custom digital filter in C++. While the signal still had motion artifacts, it successfully displayed real-time heartbeats on a serial plotter.",
+   "why_it_works": "It clearly separates what the system is, what you personally did, and what actually happened. It avoids exaggeration, showing maturity and honesty that technical interviewers in India appreciate.",
+   "improvement_tip": "Time yourself using a stopwatch while reading your script aloud. Beginners often speak too fast; slowing down lets you emphasize technical terms like 'I2C', 'interrupts', or 'filters'.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Turn a generic About section into a chronological story using concrete engineering milestones",
+   "explanation": "Your LinkedIn About section needs to guide recruiters through your hands-on growth rather than relying on unproven adjectives. Instead of stating you are enthusiastic about brain-computer interfaces, map out your journey using actual milestones such as your first microcontroller lab, a self-built motor driver circuit, and your current focus on signal processing.",
+   "practical_example": "Instead of writing: 'Passionate and hardworking engineering student eager to build the future of robotics and BCI.'\nWrite: 'My journey into hardware began in my second university semester when I soldered my first ATmega328P circuit to read analog sensor data. Since then, I have transitioned to programming STM32 microcontrollers in C for differential drive robots and exploring EEG signal filtering using Python. Currently, I am building a custom EMG-based arm controller for my final-year lab demo.'",
+   "exercise": "Draft a three-sentence About paragraph for your LinkedIn profile. Sentence one must state when and how you built your very first hardware or coding project. Sentence two must describe a recent debugging challenge or system design you tackled. Sentence three must state what specific technical domain you are currently exploring for your upcoming internship.",
+   "model_answer": "I started exploring embedded systems by writing bare-metal C code to blink LEDs on an 8051 microcontroller during my second semester labs. Later, I designed a custom PCB layout in KiCad for an obstacle-avoiding robot, troubleshooting power regulation issues using an oscilloscope. Today, I am deepening my knowledge of real-time operating systems and neural signal acquisition for BCI applications.",
+   "why_it_works": "It replaces hollow self-descriptions with a clear timeline of practical engineering actions, showing recruiters in India exactly how your technical skills evolved from basic coursework to complex hardware-software integration.",
+   "improvement_tip": "Avoid listing software tools as a random block of text; weave them naturally into the sentence where you actually used them to solve a specific problem.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly",
+   "focus": "Research design and method",
+   "explanation": "Because the abstract was not provided in the metadata, general knowledge indicates that this study used human stem cells grown in a 3D gel system (a bioreactor) to mimic early brain development and study microcephaly.",
+   "limits": "The exact details of the research design cannot be confirmed from the abstract since it was missing, and no specific numbers or results are invented.",
+   "check": {
+    "confidence": "medium"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "2 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw 2002)",
+   "focus": "Research design and methods used to study brain-computer interfaces (BCIs).",
+   "explanation": "Because the provided metadata does not include an abstract, this relies on general knowledge of early BCI research methods. Studies in this field typically evaluate how well human subjects can control external devices using brain signals, usually recorded via electroencephalography (EEG). Researchers measure accuracy, speed, and how easily users learn to modulate their brain activity over time.",
+   "limits": "The Crossref abstract was empty, so this description uses general knowledge about BCI research methods rather than specific details from this exact paper.",
+   "check": {
+    "confidence": "medium"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "2 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "2 of 3",
+   "project_name": "ros-navigation/navigation2",
+   "investigation_focus": "How it works",
+   "explanation": "Based on the repository details and documentation links provided in the README, Nav2 is a robot navigation framework built for ROS 2. It relies heavily on C++ and uses a set of plugins, configuration guides, and tutorials to help robots map environments, plan paths, and move safely. While the exact internal code execution path is not detailed in the text excerpt, general robotics framework knowledge indicates that it processes sensor inputs to build maps, calculates safe trajectories, and sends commands to robot motors.",
+   "challenge": "Explore the official Nav2 documentation link provided in the README to find out what a navigation plugin does and how it helps a robot move.",
+   "knowledge_check": "What primary programming language is indicated for the Navigation2 repository in the metadata?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-02T06:09:50Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+     "what": "An analysis suggesting humanoid robot designers adopt direct force and torque sensing instead of relying only on position feedback.",
+     "who": "Humanoid developers (reported by The Robot Report)",
+     "how": "By measuring direct physical forces and torques during operation. Background (general knowledge): Standard position sensors track where a joint is, but force and torque sensors help a machine gauge how hard it touches objects or the ground, preventing excessive pressure.",
+     "why": "To improve balance and walking, hand movement precision, user safety, and live operational control.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "Why humanoids need more than position feedback",
+     "published": "2026-11-30",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+     "what": "A proposal to use robotics technology to accelerate the construction pace of American nuclear reactors.",
+     "who": "Everstar",
+     "how": "By introducing automation into the nuclear facility construction process. Background (general knowledge): Using robots for dangerous or repetitive tasks like heavy welding and component assembly can reduce delays in complex infrastructure projects.",
+     "why": "To help the United States narrow the construction speed gap with China, which currently builds reactors much faster.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "Can robots help America build nuclear reactors faster?",
+     "published": "2026-11-30",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
+     "what": "A study exploring why certain robots evoke feelings of creepiness by purposely constructing a robot to trigger and analyze those reactions.",
+     "who": "Researchers Jessica Turner, Jemma K\u00f6nig, and Nicholas Vanderschantz from the University of Waikato",
+     "how": "By designing and building a test robot named Spike. Background (general knowledge): Robotics researchers often build experimental platforms to test the 'uncanny valley,' an effect where almost-human designs make people feel uneasy.",
+     "why": "To determine the specific design elements and behaviors that make a robot seem unsettling rather than appealing or cute.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "Why do some robots feel creepy? We deliberately built one to find out",
+     "published": "2026-11-30",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Embedded Devices Software Solution Sales - All Roles",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-11-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/embedded-devices-software-solution-sales-all-roles-paris-299295",
+     "company": "Canonical_Managed_Posts"
+    },
+    {
+     "title": "Embedded Devices Software Solution Sales Account Manager",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-11-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/embedded-devices-software-solution-sales-account-manager-paris-193265",
+     "company": "Canonical_Managed_Posts"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

@@ -1,171 +1,157 @@
 {
  "v": 2,
- "date": "2026-12-01",
- "generated_at": "2026-12-01T16:30:06.918124+05:30",
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T21:51:38.523709+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-flash-lite-latest:Extra data: line 10 column 4 (char 794); gemini-3.5-flash-lite:Extra data: line 10 column 4 (char 951); gemini-3.1-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high deman",
   "jobs": "failed (kept previous): no matching recent robotics/embedded/electronics jobs found; previous listings retained"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand what biological intelligence and engineering intelligence mean from the ground up, contrasting living adaptation with human-made computing.",
-   "why_it_matters": "Before we can build or study organoid intelligence\u2014living brain cells processing information in a lab\u2014we must clearly define what it means for any system, natural or artificial, to 'learn' and 'think'.",
+   "objective": "Understand how basic cellular components like the cell membrane, nucleus, and mitochondria support living brain tissue for organoid intelligence.",
+   "why_it_matters": "Before we can build or interpret computing systems made of living cells, we must understand the tiny survival machinery inside each cell that keeps it alive and ready to process signals.",
    "prerequisites": [
-    "Basic awareness that computers process information using electricity.",
-    "Basic awareness that living things react to their environment."
+    "Basic awareness that living things are made of cells",
+    "Familiarity with the idea that brain tissue uses energy"
    ],
-   "simple_explanation": "Intelligence is the ability to solve problems and adapt to new situations. In biology, intelligence is about survival: living tissue senses changes, changes its internal connections, and responds to stay alive. In engineering, intelligence (like AI) is about computation: running math formulas on silicon chips to sort data or recognize patterns. Organoid intelligence sits at the crossroad, attempting to harness biological adaptation for problem-solving.",
+   "simple_explanation": "Think of a brain cell as a miniature, self-sustaining factory. The outer wall (membrane) controls what enters and exits, the central control room (nucleus) holds the instruction manual, and tiny power plants (mitochondria) burn fuel to keep the factory running. In organoid intelligence, keeping these microscopic factories healthy is the primary challenge because they cannot fix themselves if basic supplies fail.",
    "step_by_step": [
-    "Step 1: Define biological intelligence as dynamic adaptation. Living networks continuously change their physical structure (making or breaking connections) based on experience.",
-    "Step 2: Define engineering intelligence as rule-based processing. Standard computers execute fixed logic gates very quickly, keeping memory and processing separate.",
-    "Step 3: Compare how both systems handle errors. Biology adjusts its underlying wiring, whereas standard AI adjusts numerical weights in a software model while the hardware stays completely rigid.",
-    "Step 4: Introduce the concept of Organoid Intelligence (OI) as a hybrid approach, using living human brain cells grown in 3D cultures to perform computational tasks."
+    "Examine the outer boundary: The cell membrane protects the interior and acts as a selective gatekeeper, letting nutrients in and keeping waste out.",
+    "Look at the command center: The nucleus stores the genetic blueprints that tell the cell how to build proteins and maintain its structure.",
+    "Inspect the power generators: Mitochondria take up sugars and oxygen to produce chemical energy, which powers everything the cell does.",
+    "Observe internal transport: Cells use internal pathways to move vital molecules from one part of the cell to another, ensuring distant branches stay nourished."
    ],
-   "technical_depth": "In biological networks, information processing and memory storage are deeply intertwined; neurons act as both the wires and the switches, driven by biochemical gradients and electrical spikes. Conversely, traditional von Neumann computer architecture separates processing (CPU) from memory (RAM), relying on synchronized clock cycles and binary states. Organoid intelligence explores whether living networks can perform adaptive computation without the explicit algorithmic programming required by silicon.",
+   "technical_depth": "Cellular homeostasis relies on maintaining specific ion gradients across the lipid bilayer, primarily driven by ATP produced via oxidative phosphorylation in mitochondria. In 3D organoids, cells deep within the structure rely on passive diffusion for oxygen and glucose, making internal cellular survival dependent on spatial positioning relative to the outer nutrient supply.",
    "misconceptions": [
-    "Misconception: A computer learning to play chess means it thinks the same way a human does. Fact: AI calculates probabilities using math, whereas humans use emotion, memory, and biological survival instincts.",
-    "Misconception: Brain organoids currently possess consciousness. Fact: Organoids are simple clumps of cells responding to basic electrical and chemical stimuli; they do not have thoughts, feelings, or subjective experiences."
+    "Misconception: Brain cells act like isolated transistors in a computer chip. Reality: They are living biological units that require constant metabolic support, repair, and waste management just to stay alive.",
+    "Misconception: Organoid cells have an infinite lifespan. Reality: Without precise life-support conditions, cells quickly undergo programmed death."
    ],
    "knowledge_check": [
     {
-     "question": "What is a main difference between how biological systems and standard computers store memory?",
-     "answer": "Biology merges processing and memory into the same neural network, while standard computers separate memory (RAM) from processing (CPU)."
+     "question": "What is the primary role of mitochondria in a cell?",
+     "answer": "To generate chemical energy to power cellular activities."
     },
     {
-     "question": "How does biological intelligence typically respond to new environmental challenges?",
-     "answer": "By altering its physical connections and adapting its structure over time to survive and function."
+     "question": "Why is the cell membrane important for cellular survival?",
+     "answer": "It acts as a selective barrier that controls what enters and exits the cell."
     },
     {
-     "question": "Is an organoid currently considered a conscious thinking entity?",
-     "answer": "No, organoids are basic living tissue models lacking the complex sensory loops and structures required for consciousness."
+     "question": "How do deep cells in a 3D organoid typically receive nutrients?",
+     "answer": "Through passive diffusion from the surrounding culture media."
     }
    ],
-   "exercise": "List three everyday tasks you do that require biological intelligence (like adapting to a sudden traffic jam) and three tasks a regular computer does (like calculating a spreadsheet formula), noting the difference in how each system handles unexpected changes.",
-   "summary": "Biological intelligence centers on physical adaptation and survival through interconnected living cells, while engineering intelligence focuses on rapid mathematical computation using rigid hardware. Organoid intelligence aims to bridge these two worlds.",
-   "next_lesson": "Day 2: Basic structure and function of neurons in a dish.",
+   "exercise": "Draw a simple diagram of a cell and label three main parts: the membrane, the nucleus, and a mitochondrion. Write one sentence next to each explaining its job in plain language.",
+   "summary": "Living brain cells are independent metabolic units equipped with membranes, genetic archives, and energy generators. Understanding these cellular foundations is essential before attempting to harness living tissue for computing tasks.",
+   "next_lesson": "Day 3: Stem cells and how organoids grow from scratch.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand the fundamental definition of a brain-computer interface, distinguishing what the technology actually does from science fiction tropes.",
-   "why_it_matters": "Before building or analyzing neural tech, you must have a realistic grasp of its capabilities and limits to avoid hype and misaligned project goals.",
+   "objective": "Map out the specific regions of the human brain responsible for planning and executing body movements and generating speech, focusing on anatomy from first principles.",
+   "why_it_matters": "To build tools that help people move a cursor, type via a speech prosthesis, or control a robotic limb, you must know exactly where those natural physical commands originate in the brain tissue.",
    "prerequisites": [
-    "Basic awareness that the human brain uses electrical and chemical signals for communication"
+    "Basic awareness that neurons communicate via electrical and chemical signals.",
+    "Understanding that the brain is divided into distinct anatomical regions with specialized jobs."
    ],
-   "simple_explanation": "A brain-computer interface, or BCI, is a communication bridge that translates electrical activity from the brain into digital commands for a computer or machine, and sometimes sends signals back. Crucially, it is not mind-reading; it cannot pluck abstract thoughts, internal monologues, or memories out of a passive head.",
+   "simple_explanation": "Think of the outer layer of your brain, the cortex, as a bustling city. Specific neighborhoods in this city have distinct jobs: the motor cortex acts as the command center that sends out physical execution signals to your muscles, while specialized adjacent areas plan what to say or how to reach for an object.",
    "step_by_step": [
-    "Step 1: The brain generates tiny electrical currents when neurons fire together to perform actions or process senses.",
-    "Step 2: Sensors (placed on the scalp, on the brain surface, or inside brain tissue) detect these electrical patterns.",
-    "Step 3: An amplifier cleans the raw electrical signals, removing background noise like muscle movement or eye blinks.",
-    "Step 4: A computer algorithm analyzes the cleaned patterns and matches them to a predefined digital action, like moving a cursor.",
-    "Step 5: The external device executes the command, completing the loop while the user adjusts their brain activity based on the result."
+    "Identify the outer layer of the brain, called the cerebral cortex, which handles high-level thinking, sensory processing, and movement execution.",
+    "Locate the frontal lobe, situated at the front of the brain, which houses the primary motor cortex right along a ridge called the central sulcus.",
+    "Understand the 'motor homograph' or homunculus map: a physical layout where neighboring body parts (like your hand and fingers) have dedicated physical real estate side-by-side along the motor strip.",
+    "Locate areas slightly forward of the primary motor cortex, such as the premotor cortex and supplementary motor area, which are responsible for planning movements before they happen.",
+    "Locate language-associated motor zones like Broca's area, which help organize the physical movements required for speech articulation."
    ],
-   "technical_depth": "BCIs operate by recording neurophysiological signals\u2014such as electroencephalography (EEG) potentials or local field potentials\u2014and mapping them through mathematical decoders. The system does not interpret semantic meaning directly; instead, it correlates specific spatial-temporal patterns of electrical energy with user intent, such as motor imagery or visual attention.",
+   "technical_depth": "The primary motor cortex (M1) contains giant pyramidal neurons called Betz cells. Their long axons stretch all the way down the spinal cord to synapse on motor neurons that control skeletal muscles. Neighboring regions, including the premotor cortex and Broca's area, feed control signals into M1 to execute complex, multi-joint actions and phonetic sequences. While we have robust maps of these regions from clinical stimulation and imaging studies, how populations of thousands of neurons simultaneously coordinate smooth trajectories remains an active area of neuroscientific research.",
    "misconceptions": [
-    "Misconception: BCIs can read your unexpressed thoughts and secrets.",
-    "Correction: BCIs only decode specific, trained patterns of neural activity linked to active tasks, much like a keyboard translates finger presses rather than thinking of a sentence."
+    "Misconception: A single brain cell controls a single muscle fiber all by itself. Reality: Movement control is distributed; individual neurons influence multiple muscles and muscles are controlled by populations of neurons.",
+    "Misconception: Brain regions for movement are completely isolated from thinking regions. Reality: Movement planning overlaps heavily with areas involved in intention, attention, and decision-making."
    ],
    "knowledge_check": [
     {
-     "question": "What is the primary function of a BCI?",
-     "answer": "To translate brain signals into digital commands for external devices."
+     "question": "Which specific strip of the cortex is primarily responsible for sending physical execution signals to the body's muscles?",
+     "answer": "The primary motor cortex, located just in front of the central sulcus."
     },
     {
-     "question": "Can a BCI read arbitrary thoughts or internal memories?",
-     "answer": "No, it only recognizes specific, task-related neural patterns it has been trained to detect."
+     "question": "What is the general function of the premotor cortex compared to the primary motor cortex?",
+     "answer": "The premotor cortex is primarily involved in planning and preparing movements, whereas the primary motor cortex executes them."
     },
     {
-     "question": "What role does the computer algorithm play in a BCI pipeline?",
-     "answer": "It analyzes cleaned neural data and matches patterns to specific output commands."
+     "question": "Why is knowing the physical location of Broca's area important for speech BCIs?",
+     "answer": "Broca's area is closely linked to the physical planning and articulation of speech, making it a prime anatomical target for decoding intended words."
     }
    ],
-   "exercise": "Write a short paragraph explaining the difference between how science fiction portrays mind-reading and how a real BCI measures physical electrical activity.",
-   "summary": "BCIs are physical communication systems that translate measured neural patterns into digital actions, relying on electrical signals rather than magical thought extraction.",
-   "next_lesson": "Introduction to neuroanatomy and how electrical signals are generated",
+   "exercise": "Draw a rough outline of a brain side-profile. Label the frontal lobe, the central sulcus, the primary motor cortex, and Broca's area. Write a short sentence next to each explaining what physical action it supports.",
+   "summary": "Movement and communication signals originate in specialized neighborhoods of the cerebral cortex, specifically the primary motor cortex, planning areas, and speech-related regions like Broca's area.",
+   "next_lesson": "Introduction to invasive versus non-invasive recording modalities",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Decoding experience requirements in an embedded-systems internship description",
-   "explanation": "Beyond technical skills, internship posts specify experience levels, such as 'familiarity with project labs' or 'proven hobbyist builds'. For Indian engineering students aiming for robotics, BCI, and embedded roles, understanding these expectations helps you map your college lab projects or personal microcontroller boards accurately without overstating your background.",
-   "practical_example": "A description states: 'Hands-on experience building custom electronics or debugging hardware.' Instead of viewing this as unattainable industry work, translate it to your college microcontroller lab where you soldered headers onto an ESP32 or debugged a loose jumper wire on a breadboard.",
-   "exercise": "Take a sample internship listing from a portal, locate the 'experience' or 'background' section, and write down one actual academic or personal project from your resume that matches each stated expectation.",
-   "model_answer": "Requirement: 'Experience testing sensor interfaces.' Matching evidence: 'College robotics lab project where I integrated an ultrasonic sensor to an Arduino and wrote basic distance-checking logic.'",
-   "why_it_works": "It directly connects the employer's phrasing to concrete actions you took in a lab or home setup, proving competence without claiming fake corporate experience.",
-   "improvement_tip": "Do not leave matching vague; name the specific microcontroller, sensor, or tool you used instead of general terms like 'hardware'.",
+   "topic": "Structuring a 60-Second Elevator Pitch for a Robotics or BCI Project",
+   "explanation": "When interviewers ask you to explain a project in one minute, they want to hear the problem, your specific contribution, and the real outcome without fluff. Instead of using buzzwords like 'advanced AI', focus on the exact microcontroller, sensor, or algorithm you built and tested.",
+   "practical_example": "If you built a line-following robot, do not say you built an autonomous navigation system. Instead, explain that you programmed an AVR microcontroller in Embedded C to read three infrared reflectance sensors and drive two DC motors via a PWM motor driver.",
+   "exercise": "Write a 60-second script for your own college robotics, BCI, or embedded project using a three-part structure: state the core goal, explain your specific hardware or software task, and share one honest technical result or limitation.",
+   "model_answer": "For my college project, I built a low-cost ECG signal acquisition prototype using an instrumentation amplifier and an Arduino. My role was to filter out 50Hz power line noise using a custom digital filter in C++. While the signal still had motion artifacts, it successfully displayed real-time heartbeats on a serial plotter.",
+   "why_it_works": "It clearly separates what the system is, what you personally did, and what actually happened. It avoids exaggeration, showing maturity and honesty that technical interviewers in India appreciate.",
+   "improvement_tip": "Time yourself using a stopwatch while reading your script aloud. Beginners often speak too fast; slowing down lets you emphasize technical terms like 'I2C', 'interrupts', or 'filters'.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Crafting a role-specific LinkedIn headline highlighting your target sub-field",
-   "explanation": "Your headline is the short text beneath your name. Instead of using a vague title like 'Engineering Student', a clear headline names your target domain and current focus, such as embedded firmware or mobile robotics, making it easy for recruiters in India to see what you study and what roles you want.",
-   "practical_example": "Instead of writing 'Student at XYZ University | Aspiring Innovator', use a structure like 'Electronics Engineering Student | Learning Embedded Systems & STM32 Firmware | Building College Robotics Projects'.",
-   "exercise": "Draft your own 1-line LinkedIn headline by combining your current degree, one specific hardware or software tool you use in college labs, and the exact internship role you are targeting.",
-   "model_answer": "B.Tech ECE Student | Focused on C Programming & Microcontrollers | Seeking Embedded Systems Internships",
-   "why_it_works": "It instantly tells engineering recruiters your academic background, your core technical interest, and your career goal without relying on empty buzzwords.",
-   "improvement_tip": "Keep your headline under 120 characters so it does not get cut off on mobile LinkedIn views.",
+   "topic": "Turn a generic About section into a chronological story using concrete engineering milestones",
+   "explanation": "Your LinkedIn About section needs to guide recruiters through your hands-on growth rather than relying on unproven adjectives. Instead of stating you are enthusiastic about brain-computer interfaces, map out your journey using actual milestones such as your first microcontroller lab, a self-built motor driver circuit, and your current focus on signal processing.",
+   "practical_example": "Instead of writing: 'Passionate and hardworking engineering student eager to build the future of robotics and BCI.'\nWrite: 'My journey into hardware began in my second university semester when I soldered my first ATmega328P circuit to read analog sensor data. Since then, I have transitioned to programming STM32 microcontrollers in C for differential drive robots and exploring EEG signal filtering using Python. Currently, I am building a custom EMG-based arm controller for my final-year lab demo.'",
+   "exercise": "Draft a three-sentence About paragraph for your LinkedIn profile. Sentence one must state when and how you built your very first hardware or coding project. Sentence two must describe a recent debugging challenge or system design you tackled. Sentence three must state what specific technical domain you are currently exploring for your upcoming internship.",
+   "model_answer": "I started exploring embedded systems by writing bare-metal C code to blink LEDs on an 8051 microcontroller during my second semester labs. Later, I designed a custom PCB layout in KiCad for an obstacle-avoiding robot, troubleshooting power regulation issues using an oscilloscope. Today, I am deepening my knowledge of real-time operating systems and neural signal acquisition for BCI applications.",
+   "why_it_works": "It replaces hollow self-descriptions with a clear timeline of practical engineering actions, showing recruiters in India exactly how your technical skills evolved from basic coursework to complex hardware-software integration.",
+   "improvement_tip": "Avoid listing software tools as a random block of text; weave them naturally into the sentence where you actually used them to solve a specific problem.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "Cerebral organoids model human brain development and microcephaly (Lancaster 2013)",
-   "focus": "Growing tiny, three-dimensional brain-like structures in the lab using human stem cells to study early brain growth and disorders like microcephaly.",
-   "explanation": "Scientists made this research because animal models, like mice, do not fully mimic the complex nature of human brain development. By using human stem cells, researchers can watch how brain tissues naturally form and figure out what goes wrong in conditions where the brain is abnormally small.",
-   "limits": "The abstract metadata provided was empty, so this explanation relies on general scientific knowledge about this landmark study. Confidence is medium regarding specific paper details beyond general knowledge.",
-   "check": "yes",
+   "paper": "Cerebral organoids model human brain development and microcephaly",
+   "focus": "Research design and method",
+   "explanation": "Because the abstract was not provided in the metadata, general knowledge indicates that this study used human stem cells grown in a 3D gel system (a bioreactor) to mimic early brain development and study microcephaly.",
+   "limits": "The exact details of the research design cannot be confirmed from the abstract since it was missing, and no specific numbers or results are invented.",
+   "check": {
+    "confidence": "medium"
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature12517",
    "doi_link": "https://doi.org/10.1038/nature12517",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
-   "focus": "Why brain-computer interfaces (BCIs) are studied and developed to help people.",
-   "explanation": "This paper looks at how BCIs can give a new communication and control channel to people with severe motor disabilities, allowing them to interact with their environment without using their muscles.",
-   "limits": "The abstract was not provided in the metadata, so this explanation relies on general scientific knowledge of this widely known paper.",
-   "check": "high",
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw 2002)",
+   "focus": "Research design and methods used to study brain-computer interfaces (BCIs).",
+   "explanation": "Because the provided metadata does not include an abstract, this relies on general knowledge of early BCI research methods. Studies in this field typically evaluate how well human subjects can control external devices using brain signals, usually recorded via electroencephalography (EEG). Researchers measure accuracy, speed, and how easily users learn to modulate their brain activity over time.",
+   "limits": "The Crossref abstract was empty, so this description uses general knowledge about BCI research methods rather than specific details from this exact paper.",
+   "check": {
+    "confidence": "medium"
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/S1388-2457(02)00057-3",
    "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "day": "1 of 3",
-   "phase": "Understand the project",
-   "project_name": "Navigation2 (Nav2)",
-   "repository_url": "https://github.com/ros-navigation/navigation2",
-   "primary_language": "C++",
-   "description": "A navigation framework and system designed for ROS 2 robots.",
-   "is_archived": false,
-   "project_summary": "Nav2 is an open-source software framework that helps robots move safely from one location to another. It handles tasks like mapping, planning paths, avoiding obstacles, and controlling robot movement. It is built primarily in C++ and relies on the Robot Operating System (ROS 2) ecosystem.",
-   "key_features_and_resources": [
-    "Extensive documentation covering concepts, tutorials, configuration, and setup guides.",
-    "Support for various ROS distributions (such as Humble and Jazzy).",
-    "Plugin system allowing developers to write custom navigation algorithms.",
-    "Active community support via Slack and professional backing from companies like Open Navigation."
-   ],
-   "challenge": "Explore the official documentation site linked in the project overview and locate the 'Getting Started' guide to understand the basic hardware or simulation prerequisites required to run Nav2.",
-   "knowledge_check": {
-    "question": "What primary programming language is used to build the Navigation2 project based on the repository metadata?",
-    "options": [
-     "Python",
-     "C++",
-     "Java",
-     "Rust"
-    ],
-    "answer": "C++"
-   },
+   "day": "2 of 3",
+   "project_name": "ros-navigation/navigation2",
+   "investigation_focus": "How it works",
+   "explanation": "Based on the repository details and documentation links provided in the README, Nav2 is a robot navigation framework built for ROS 2. It relies heavily on C++ and uses a set of plugins, configuration guides, and tutorials to help robots map environments, plan paths, and move safely. While the exact internal code execution path is not detailed in the text excerpt, general robotics framework knowledge indicates that it processes sensor inputs to build maps, calculates safe trajectories, and sends commands to robot motors.",
+   "challenge": "Explore the official Nav2 documentation link provided in the README to find out what a navigation plugin does and how it helps a robot move.",
+   "knowledge_check": "What primary programming language is indicated for the Navigation2 repository in the metadata?",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "ros-navigation/navigation2",
     "html_url": "https://github.com/ros-navigation/navigation2",
     "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-11-30T21:26:22Z",
+    "pushed_at": "2026-12-02T06:09:50Z",
     "language": "C++",
     "archived": false,
     "license": "NOASSERTION"
