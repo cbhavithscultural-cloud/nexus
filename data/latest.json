@@ -1,151 +1,138 @@
 {
  "v": 2,
- "date": "2026-12-02",
- "generated_at": "2026-12-02T23:08:17.563943+05:30",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T02:11:18.088432+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
   "news": "ok",
-  "jobs": "failed (kept previous): no matching recent robotics/embedded/electronics jobs found; previous listings retained"
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how basic cellular components like the cell membrane, nucleus, and mitochondria support living brain tissue for organoid intelligence.",
-   "why_it_matters": "Before we can build or interpret computing systems made of living cells, we must understand the tiny survival machinery inside each cell that keeps it alive and ready to process signals.",
-   "prerequisites": [
-    "Basic awareness that living things are made of cells",
-    "Familiarity with the idea that brain tissue uses energy"
-   ],
-   "simple_explanation": "Think of a brain cell as a miniature, self-sustaining factory. The outer wall (membrane) controls what enters and exits, the central control room (nucleus) holds the instruction manual, and tiny power plants (mitochondria) burn fuel to keep the factory running. In organoid intelligence, keeping these microscopic factories healthy is the primary challenge because they cannot fix themselves if basic supplies fail.",
+   "objective": "Explore the internal architecture of individual neurons, focusing on dendrites, the soma, axons, and synapses, to understand how biological wetware routes signals.",
+   "why_it_matters": "Before we can build biocomputing hardware or interpret lab data, we must understand how individual brain cells receive, process, and pass along electrical and chemical instructions.",
+   "prerequisites": "Basic familiarity with living cells as independent metabolic units that rely on chemical energy.",
+   "simple_explanation": "Think of a neuron as a specialized message-processing unit. It features an antenna system to collect signals, a central body to calculate a response, a long transmission cable to send the message out, and chemical handshakes to pass it to the next cell.",
    "step_by_step": [
-    "Examine the outer boundary: The cell membrane protects the interior and acts as a selective gatekeeper, letting nutrients in and keeping waste out.",
-    "Look at the command center: The nucleus stores the genetic blueprints that tell the cell how to build proteins and maintain its structure.",
-    "Inspect the power generators: Mitochondria take up sugars and oxygen to produce chemical energy, which powers everything the cell does.",
-    "Observe internal transport: Cells use internal pathways to move vital molecules from one part of the cell to another, ensuring distant branches stay nourished."
+    "Dendrites act as the listening posts, branching out to catch incoming chemical signals from neighboring cells.",
+    "The soma, or cell body, gathers these incoming messages and tallies them up to decide if a signal should be fired.",
+    "The axon acts as a long wire that carries the outgoing electrical pulse away from the cell body toward the next destination.",
+    "The synapse serves as the microscopic gap at the end of the axon where chemicals carry the message across to the next neuron's dendrite."
    ],
-   "technical_depth": "Cellular homeostasis relies on maintaining specific ion gradients across the lipid bilayer, primarily driven by ATP produced via oxidative phosphorylation in mitochondria. In 3D organoids, cells deep within the structure rely on passive diffusion for oxygen and glucose, making internal cellular survival dependent on spatial positioning relative to the outer nutrient supply.",
-   "misconceptions": [
-    "Misconception: Brain cells act like isolated transistors in a computer chip. Reality: They are living biological units that require constant metabolic support, repair, and waste management just to stay alive.",
-    "Misconception: Organoid cells have an infinite lifespan. Reality: Without precise life-support conditions, cells quickly undergo programmed death."
-   ],
+   "technical_depth": "Information flows unidirectionally from dendrites to the soma, down the axon via action potentials, and across the synaptic cleft via neurotransmitter release. Organoid neurons replicate these anatomical zones in 3D culture, though their wiring topology is initially random rather than pre-patterned.",
+   "misconceptions": "A common myth is that neurons touch each other directly like wires in a circuit; in reality, they communicate across tiny fluid-filled gaps called synapses using chemical messengers.",
    "knowledge_check": [
     {
-     "question": "What is the primary role of mitochondria in a cell?",
-     "answer": "To generate chemical energy to power cellular activities."
+     "question": "What is the primary role of dendrites?",
+     "answer": "To receive incoming signals from other neurons."
     },
     {
-     "question": "Why is the cell membrane important for cellular survival?",
-     "answer": "It acts as a selective barrier that controls what enters and exits the cell."
+     "question": "Where does a neuron typically send its outgoing electrical pulse?",
+     "answer": "Down the axon."
     },
     {
-     "question": "How do deep cells in a 3D organoid typically receive nutrients?",
-     "answer": "Through passive diffusion from the surrounding culture media."
+     "question": "What bridges the gap between two communicating neurons at a synapse?",
+     "answer": "Chemical messengers called neurotransmitters."
     }
    ],
-   "exercise": "Draw a simple diagram of a cell and label three main parts: the membrane, the nucleus, and a mitochondrion. Write one sentence next to each explaining its job in plain language.",
-   "summary": "Living brain cells are independent metabolic units equipped with membranes, genetic archives, and energy generators. Understanding these cellular foundations is essential before attempting to harness living tissue for computing tasks.",
-   "next_lesson": "Day 3: Stem cells and how organoids grow from scratch.",
+   "exercise": "Sketch a simple neuron on paper, labeling the dendrites, soma, axon, and synapse. Trace the path of a signal from where it enters the cell to where it exits.",
+   "summary": "Neurons are directional processors divided into input zones (dendrites), integration zones (soma), transmission lines (axons), and output release points (synapses).",
+   "next_lesson": "Day 4: Action potentials and membrane resting voltages.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Map out the specific regions of the human brain responsible for planning and executing body movements and generating speech, focusing on anatomy from first principles.",
-   "why_it_matters": "To build tools that help people move a cursor, type via a speech prosthesis, or control a robotic limb, you must know exactly where those natural physical commands originate in the brain tissue.",
+   "objective": "Understand how individual neurons in the motor cortex fire together to represent the direction and speed of physical movement.",
+   "why_it_matters": "Before decoding brain signals for cursors or robotic limbs, you must understand how the brain naturally encodes physical motion into electrical pulses.",
    "prerequisites": [
-    "Basic awareness that neurons communicate via electrical and chemical signals.",
-    "Understanding that the brain is divided into distinct anatomical regions with specialized jobs."
+    "Basic knowledge of brain anatomy from Day 1",
+    "Understanding that neurons communicate via electrical spikes"
    ],
-   "simple_explanation": "Think of the outer layer of your brain, the cortex, as a bustling city. Specific neighborhoods in this city have distinct jobs: the motor cortex acts as the command center that sends out physical execution signals to your muscles, while specialized adjacent areas plan what to say or how to reach for an object.",
+   "simple_explanation": "Imagine you want to move your arm to the right. A large group of neurons in your motor cortex fires electrical signals. Some neurons fire a lot when moving right, while others fire less. By looking at the collective pattern of which cells are active and how fast they fire, a computer can figure out where you want to move.",
    "step_by_step": [
-    "Identify the outer layer of the brain, called the cerebral cortex, which handles high-level thinking, sensory processing, and movement execution.",
-    "Locate the frontal lobe, situated at the front of the brain, which houses the primary motor cortex right along a ridge called the central sulcus.",
-    "Understand the 'motor homograph' or homunculus map: a physical layout where neighboring body parts (like your hand and fingers) have dedicated physical real estate side-by-side along the motor strip.",
-    "Locate areas slightly forward of the primary motor cortex, such as the premotor cortex and supplementary motor area, which are responsible for planning movements before they happen.",
-    "Locate language-associated motor zones like Broca's area, which help organize the physical movements required for speech articulation."
+    "1. Explore the motor cortex: This is a strip of tissue running across the top of your brain that acts like a command center for voluntary movement.",
+    "2. Observe single-neuron firing rates: Scientists record individual neurons and notice they change their firing speed depending on the direction of a movement.",
+    "3. Understand population coding: A single neuron's signal is noisy and ambiguous, but combining signals from hundreds or thousands of neurons creates a clear, reliable direction vector."
    ],
-   "technical_depth": "The primary motor cortex (M1) contains giant pyramidal neurons called Betz cells. Their long axons stretch all the way down the spinal cord to synapse on motor neurons that control skeletal muscles. Neighboring regions, including the premotor cortex and Broca's area, feed control signals into M1 to execute complex, multi-joint actions and phonetic sequences. While we have robust maps of these regions from clinical stimulation and imaging studies, how populations of thousands of neurons simultaneously coordinate smooth trajectories remains an active area of neuroscientific research.",
+   "technical_depth": "Motor cortex neurons exhibit 'preferred directions.' If a cell's preferred direction is 90 degrees (up), it fires at its maximum rate for upward movement, lower rates for diagonal movement, and minimal rates for downward movement. This relationship can be modeled using a cosine tuning curve. By taking a weighted sum of the preferred directions of an entire population of recorded neurons, decoders can compute a 'population vector' that accurately estimates movement trajectory.",
    "misconceptions": [
-    "Misconception: A single brain cell controls a single muscle fiber all by itself. Reality: Movement control is distributed; individual neurons influence multiple muscles and muscles are controlled by populations of neurons.",
-    "Misconception: Brain regions for movement are completely isolated from thinking regions. Reality: Movement planning overlaps heavily with areas involved in intention, attention, and decision-making."
+    "Misconception: Each individual neuron controls one specific muscle or exact movement. Reality: Neurons in the motor cortex represent high-level movement parameters like direction, speed, and force across multiple joints rather than isolated muscle twitches."
    ],
    "knowledge_check": [
     {
-     "question": "Which specific strip of the cortex is primarily responsible for sending physical execution signals to the body's muscles?",
-     "answer": "The primary motor cortex, located just in front of the central sulcus."
+     "question": "What physical property of a motor cortex neuron typically changes to encode movement direction?",
+     "answer": "Its firing rate (how often it produces electrical spikes)."
     },
     {
-     "question": "What is the general function of the premotor cortex compared to the primary motor cortex?",
-     "answer": "The premotor cortex is primarily involved in planning and preparing movements, whereas the primary motor cortex executes them."
+     "question": "Why do BCI decoders use populations of many neurons instead of just one?",
+     "answer": "A single neuron's signal is noisy and ambiguous; combining many neurons provides a clear and accurate estimate of intent."
     },
     {
-     "question": "Why is knowing the physical location of Broca's area important for speech BCIs?",
-     "answer": "Broca's area is closely linked to the physical planning and articulation of speech, making it a prime anatomical target for decoding intended words."
+     "question": "What is a neuron's 'preferred direction'?",
+     "answer": "The specific direction of movement that causes that particular neuron to fire at its highest rate."
     }
    ],
-   "exercise": "Draw a rough outline of a brain side-profile. Label the frontal lobe, the central sulcus, the primary motor cortex, and Broca's area. Write a short sentence next to each explaining what physical action it supports.",
-   "summary": "Movement and communication signals originate in specialized neighborhoods of the cerebral cortex, specifically the primary motor cortex, planning areas, and speech-related regions like Broca's area.",
-   "next_lesson": "Introduction to invasive versus non-invasive recording modalities",
+   "exercise": "Draw a circle representing 360 degrees of movement. Pick a hypothetical neuron that fires most when moving to the right (0 degrees). Sketch a simple graph showing how its firing rate drops as the movement direction moves further away from the right.",
+   "summary": "Movement is encoded in the motor cortex through population coding, where individual neurons have preferred directions and their combined firing rates reveal the intended path.",
+   "next_lesson": "Introduction to neural recording hardware like microelectrode arrays",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Structuring a 60-Second Elevator Pitch for a Robotics or BCI Project",
-   "explanation": "When interviewers ask you to explain a project in one minute, they want to hear the problem, your specific contribution, and the real outcome without fluff. Instead of using buzzwords like 'advanced AI', focus on the exact microcontroller, sensor, or algorithm you built and tested.",
-   "practical_example": "If you built a line-following robot, do not say you built an autonomous navigation system. Instead, explain that you programmed an AVR microcontroller in Embedded C to read three infrared reflectance sensors and drive two DC motors via a PWM motor driver.",
-   "exercise": "Write a 60-second script for your own college robotics, BCI, or embedded project using a three-part structure: state the core goal, explain your specific hardware or software task, and share one honest technical result or limitation.",
-   "model_answer": "For my college project, I built a low-cost ECG signal acquisition prototype using an instrumentation amplifier and an Arduino. My role was to filter out 50Hz power line noise using a custom digital filter in C++. While the signal still had motion artifacts, it successfully displayed real-time heartbeats on a serial plotter.",
-   "why_it_works": "It clearly separates what the system is, what you personally did, and what actually happened. It avoids exaggeration, showing maturity and honesty that technical interviewers in India appreciate.",
-   "improvement_tip": "Time yourself using a stopwatch while reading your script aloud. Beginners often speak too fast; slowing down lets you emphasize technical terms like 'I2C', 'interrupts', or 'filters'.",
+   "topic": "Isolating I2C sensor communication faults using an oscilloscope or logic analyzer",
+   "explanation": "When an I2C sensor stops responding on your microcontroller bus, guessing why wastes valuable lab time. Systematic hardware debugging involves checking the physical layer with a logic analyzer or oscilloscope to see if the clock line (SCL) and data line (SDA) are toggling correctly, or if a missing pull-up resistor is holding the bus low.",
+   "practical_example": "Imagine your STM32 or ESP32 microcontroller cannot read data from an MPU6050 accelerometer used in a balancing robot. Instead of rewriting your C code repeatedly, you attach a logic analyzer to check if the SDA line ever goes low to acknowledge the sensor address.",
+   "exercise": "Write down a three-step diagnostic checklist to figure out whether an unresponsive I2C sensor is caused by a software address mismatch, a wiring problem, or a missing hardware component.",
+   "model_answer": "Step 1: Verify power and ground connections with a multimeter to ensure the sensor is powered. Step 2: Check if physical pull-up resistors are installed on the SDA and SCL lines. Step 3: Use a logic analyzer or software I2C scanner to check if any device acknowledges the transmitted address byte.",
+   "why_it_works": "Breaking down an invisible communication failure into physical layer checks versus protocol layer checks prevents trial-and-error debugging and demonstrates structured engineering competence during hardware interviews.",
+   "improvement_tip": "Always mention pull-up resistors when discussing I2C interfaces in embedded interviews, as forgetting them is the most common hardware oversight for beginners.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Turn a generic About section into a chronological story using concrete engineering milestones",
-   "explanation": "Your LinkedIn About section needs to guide recruiters through your hands-on growth rather than relying on unproven adjectives. Instead of stating you are enthusiastic about brain-computer interfaces, map out your journey using actual milestones such as your first microcontroller lab, a self-built motor driver circuit, and your current focus on signal processing.",
-   "practical_example": "Instead of writing: 'Passionate and hardworking engineering student eager to build the future of robotics and BCI.'\nWrite: 'My journey into hardware began in my second university semester when I soldered my first ATmega328P circuit to read analog sensor data. Since then, I have transitioned to programming STM32 microcontrollers in C for differential drive robots and exploring EEG signal filtering using Python. Currently, I am building a custom EMG-based arm controller for my final-year lab demo.'",
-   "exercise": "Draft a three-sentence About paragraph for your LinkedIn profile. Sentence one must state when and how you built your very first hardware or coding project. Sentence two must describe a recent debugging challenge or system design you tackled. Sentence three must state what specific technical domain you are currently exploring for your upcoming internship.",
-   "model_answer": "I started exploring embedded systems by writing bare-metal C code to blink LEDs on an 8051 microcontroller during my second semester labs. Later, I designed a custom PCB layout in KiCad for an obstacle-avoiding robot, troubleshooting power regulation issues using an oscilloscope. Today, I am deepening my knowledge of real-time operating systems and neural signal acquisition for BCI applications.",
-   "why_it_works": "It replaces hollow self-descriptions with a clear timeline of practical engineering actions, showing recruiters in India exactly how your technical skills evolved from basic coursework to complex hardware-software integration.",
-   "improvement_tip": "Avoid listing software tools as a random block of text; weave them naturally into the sentence where you actually used them to solve a specific problem.",
+   "topic": "Refining your project write-up by focusing specifically on the testing and debugging phase of an embedded system",
+   "explanation": "Many student profiles list what they built, but skip how they verified it worked. For hardware, robotics, and BCI internships, recruiters want to know how you found bugs and tested your circuit or code under real conditions.",
+   "practical_example": "Instead of saying 'Built an obstacle-avoiding robot,' specify how you tested it: 'Tested the ultrasonic sensor readings on an Arduino by logging serial data over USB to identify and fix a dead-zone blind spot at close range.'",
+   "exercise": "Take one project on your LinkedIn profile and rewrite the Test and Result sections to mention one specific tool or method you used to check your work, such as using a multimeter, serial monitor, or oscilloscope.",
+   "model_answer": "Problem: Motor jitter during PWM control on an ATmega328P. Design: Added a 10uF decoupling capacitor across the motor driver power pins. Test: Monitored current draw with a digital multimeter and checked signal stability via serial output. Result: Eliminated voltage drops, achieving smooth motor speed control.",
+   "why_it_works": "It proves you possess actual hands-on troubleshooting skills, which are crucial for entry-level engineering roles where debugging hardware and code takes up most of the day.",
+   "improvement_tip": "Never claim a test was '100% successful' without mentioning what went wrong first; engineering is mostly iterative fixing.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Cerebral organoids model human brain development and microcephaly",
-   "focus": "Research design and method",
-   "explanation": "Because the abstract was not provided in the metadata, general knowledge indicates that this study used human stem cells grown in a 3D gel system (a bioreactor) to mimic early brain development and study microcephaly.",
-   "limits": "The exact details of the research design cannot be confirmed from the abstract since it was missing, and no specific numbers or results are invented.",
-   "check": {
-    "confidence": "medium"
-   },
+   "focus": "Results and figures showing how stem cells grow into tiny, brain-like structures.",
+   "explanation": "Because the abstract was missing, general knowledge shows that these experiments successfully grew brain tissues in 3D gel droplets. The figures in the paper visually demonstrate different brain regions developing and show how patient cells can model microcephaly by growing smaller.",
+   "limits": "Specific numerical results and figure details are based on general knowledge since the abstract text was not provided.",
+   "check": "medium",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature12517",
    "doi_link": "https://doi.org/10.1038/nature12517",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Brain-computer interfaces for communication and control (Wolpaw 2002)",
-   "focus": "Research design and methods used to study brain-computer interfaces (BCIs).",
-   "explanation": "Because the provided metadata does not include an abstract, this relies on general knowledge of early BCI research methods. Studies in this field typically evaluate how well human subjects can control external devices using brain signals, usually recorded via electroencephalography (EEG). Researchers measure accuracy, speed, and how easily users learn to modulate their brain activity over time.",
-   "limits": "The Crossref abstract was empty, so this description uses general knowledge about BCI research methods rather than specific details from this exact paper.",
-   "check": {
-    "confidence": "medium"
-   },
+   "paper": "Brain\u2013computer interfaces for communication and control (Wolpaw 2002)",
+   "focus": "Results and figures regarding how well users can operate brain-computer interfaces to send messages or direct devices.",
+   "explanation": "Because the paper's abstract text was not provided, we rely on general knowledge of this foundational 2002 study. The authors reviewed how people translate brain signals\u2014measured mainly through the scalp (EEG)\u2014into computer actions. The results typically show that users can learn to control these signals over time to select letters or move a cursor, though the speed is generally slow and requires significant practice.",
+   "limits": "Since the exact abstract was missing, specific numerical results, accuracy percentages, and figure details from this paper could not be included.",
+   "check": "medium",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/S1388-2457(02)00057-3",
    "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "day": "2 of 3",
    "project_name": "ros-navigation/navigation2",
-   "investigation_focus": "How it works",
-   "explanation": "Based on the repository details and documentation links provided in the README, Nav2 is a robot navigation framework built for ROS 2. It relies heavily on C++ and uses a set of plugins, configuration guides, and tutorials to help robots map environments, plan paths, and move safely. While the exact internal code execution path is not detailed in the text excerpt, general robotics framework knowledge indicates that it processes sensor inputs to build maps, calculates safe trajectories, and sends commands to robot motors.",
-   "challenge": "Explore the official Nav2 documentation link provided in the README to find out what a navigation plugin does and how it helps a robot move.",
-   "knowledge_check": "What primary programming language is indicated for the Navigation2 repository in the metadata?",
+   "day_of_investigation": 3,
+   "focus": "Run it in simulation and engineering judgement",
+   "explanation": "On this final day, the focus shifts to running the system inside a simulation environment and applying practical engineering judgment based on the provided repository details. The project is an active C++ framework for robot navigation built on ROS 2, featuring multiple documentation resources, community channels, and support from corporate sponsors. While we did not actually execute the software code, repository files highlight build pipelines and compatibility across various ROS distributions.",
+   "challenge": "Review the available tutorials in the documentation to identify how to spin up a basic robot model inside a virtual simulator before deploying it to physical hardware.",
+   "knowledge_check": "What primary programming language is utilized for developing the core functionality of this navigation framework?",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "ros-navigation/navigation2",
@@ -155,49 +142,50 @@
     "language": "C++",
     "archived": false,
     "license": "NOASSERTION"
-   }
+   },
+   "day": "3 of 3"
   },
   "news": {
    "items": [
     {
-     "category": "Product",
-     "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-     "what": "The Pro-1 research robot",
-     "who": "Proception",
-     "how": "It uses tendon-driven hands, tactile sensors, and data from human demonstrations. Background (general knowledge): Tendon-driven systems mimic human muscle-like mechanics to allow for more flexible and precise movement in robotic appendages.",
-     "why": "To improve how robots handle objects with two hands.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "High-confidence",
-     "title": "Proception takes hands-first approach with Pro-1 robot",
-     "published": "2026-12-01",
-     "source": "The Robot Report",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
-    },
-    {
      "category": "Business",
-     "url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
-     "what": "A humanoid robot",
-     "who": "Generative Bionics",
-     "how": "The development integrates human-like biomechanics with physical AI and industrial manufacturing techniques.",
-     "why": "To achieve rapid construction of humanoid machines.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "High-confidence",
-     "title": "How Generative Bionics built a humanoid robot in six months",
-     "published": "2026-12-01",
+     "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+     "what": "RealSense is being acquired by Cognex for $500 million.",
+     "who": "RealSense and Cognex.",
+     "how": "The company was previously spun out of Intel and was planning an IPO for 2028 before this acquisition. Background (general knowledge): RealSense produces depth-sensing camera technology frequently used in robotics and computer vision applications.",
+     "why": "Not stated in the source excerpt.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "High,",
+     "title": "RealSense left one big company. Why is it joining another?",
+     "published": "2026-12-02",
      "source": "The Robot Report",
      "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
      "category": "Industry view",
-     "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
-     "what": "New export restrictions on robotics",
-     "who": "Government of China",
-     "how": "By placing controls on specific robotic hardware, software, and underlying technologies.",
-     "why": "To regulate the flow of advanced robotics technology out of the country.",
-     "limits": "The specific types of robots or technologies affected are not listed.",
-     "learn": "High-confidence",
-     "title": "China imposes export controls on robotics",
-     "published": "2026-12-01",
+     "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+     "what": "SafeWorld and NVIDIA are working together to improve safety testing protocols.",
+     "who": "SafeWorld and NVIDIA.",
+     "how": "They are using a safety testing workflow and specific benchmarks. Background (general knowledge): Agentic robots refer to autonomous systems capable of making independent decisions to achieve goals.",
+     "why": "To establish better safety policies for new types of autonomous agentic robots.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "High,",
+     "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+     "published": "2026-12-03",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+     "what": "Enchanted Tools has entered liquidation and is looking for a buyer.",
+     "who": "Enchanted Tools.",
+     "how": "The company failed to finalize a recent funding round and will cease operations after mid-December.",
+     "why": "Failure to close a funding round.",
+     "limits": "Bids for the company must be submitted by December 11.",
+     "learn": "High",
+     "title": "Enchanted Tools enters liquidation, seeks buyer",
+     "published": "2026-12-02",
      "source": "The Robot Report",
      "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
@@ -206,22 +194,85 @@
   "jobs": {
    "items": [
     {
-     "title": "Embedded Devices Software Solution Sales - All Roles",
+     "title": "Junior Product Designer - AI & Systems",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Paris",
-     "published": "2026-11-29",
+     "location": "Issy-les-Moulineaux, France",
+     "published": "2026-12-03",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/embedded-devices-software-solution-sales-all-roles-paris-299295",
-     "company": "Canonical_Managed_Posts"
+     "url": "https://www.arbeitnow.fr/jobs/companies/withings/junior-product-designer-ai-systems-issy-les-moulineaux-100971",
+     "company": "Withings"
     },
     {
-     "title": "Embedded Devices Software Solution Sales Account Manager",
+     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Paris",
-     "published": "2026-11-29",
+     "location": "Dortmund",
+     "published": "2026-12-03",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/embedded-devices-software-solution-sales-account-manager-paris-193265",
-     "company": "Canonical_Managed_Posts"
+     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-dortmund-103362",
+     "company": "MM Live GamePlay GmbH"
+    },
+    {
+     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Duisburg",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-duisburg-460468",
+     "company": "MM Live GamePlay GmbH"
+    },
+    {
+     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Wuppertal",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-wuppertal-454205",
+     "company": "MM Live GamePlay GmbH"
+    },
+    {
+     "title": "Hardware/Robotics Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/hardware-robotics-engineer-zurich-32794",
+     "company": "Flink"
+    },
+    {
+     "title": "Electrical Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/electrical-engineer-zurich-183794",
+     "company": "Flink"
+    },
+    {
+     "title": "Software Engineer - Robot Control",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-control-zurich-43639",
+     "company": "Flink"
+    },
+    {
+     "title": "Software Engineer - Robot Testing",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
+     "company": "Flink"
+    },
+    {
+     "title": "Software Engineer - Robot Platform & Fleet",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-platform-fleet-zurich-180754",
+     "company": "Flink"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",

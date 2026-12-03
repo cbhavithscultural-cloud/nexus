@@ -1,0 +1,282 @@
+{
+ "v": 2,
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T02:11:18.088432+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Explore the internal architecture of individual neurons, focusing on dendrites, the soma, axons, and synapses, to understand how biological wetware routes signals.",
+   "why_it_matters": "Before we can build biocomputing hardware or interpret lab data, we must understand how individual brain cells receive, process, and pass along electrical and chemical instructions.",
+   "prerequisites": "Basic familiarity with living cells as independent metabolic units that rely on chemical energy.",
+   "simple_explanation": "Think of a neuron as a specialized message-processing unit. It features an antenna system to collect signals, a central body to calculate a response, a long transmission cable to send the message out, and chemical handshakes to pass it to the next cell.",
+   "step_by_step": [
+    "Dendrites act as the listening posts, branching out to catch incoming chemical signals from neighboring cells.",
+    "The soma, or cell body, gathers these incoming messages and tallies them up to decide if a signal should be fired.",
+    "The axon acts as a long wire that carries the outgoing electrical pulse away from the cell body toward the next destination.",
+    "The synapse serves as the microscopic gap at the end of the axon where chemicals carry the message across to the next neuron's dendrite."
+   ],
+   "technical_depth": "Information flows unidirectionally from dendrites to the soma, down the axon via action potentials, and across the synaptic cleft via neurotransmitter release. Organoid neurons replicate these anatomical zones in 3D culture, though their wiring topology is initially random rather than pre-patterned.",
+   "misconceptions": "A common myth is that neurons touch each other directly like wires in a circuit; in reality, they communicate across tiny fluid-filled gaps called synapses using chemical messengers.",
+   "knowledge_check": [
+    {
+     "question": "What is the primary role of dendrites?",
+     "answer": "To receive incoming signals from other neurons."
+    },
+    {
+     "question": "Where does a neuron typically send its outgoing electrical pulse?",
+     "answer": "Down the axon."
+    },
+    {
+     "question": "What bridges the gap between two communicating neurons at a synapse?",
+     "answer": "Chemical messengers called neurotransmitters."
+    }
+   ],
+   "exercise": "Sketch a simple neuron on paper, labeling the dendrites, soma, axon, and synapse. Trace the path of a signal from where it enters the cell to where it exits.",
+   "summary": "Neurons are directional processors divided into input zones (dendrites), integration zones (soma), transmission lines (axons), and output release points (synapses).",
+   "next_lesson": "Day 4: Action potentials and membrane resting voltages.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how individual neurons in the motor cortex fire together to represent the direction and speed of physical movement.",
+   "why_it_matters": "Before decoding brain signals for cursors or robotic limbs, you must understand how the brain naturally encodes physical motion into electrical pulses.",
+   "prerequisites": [
+    "Basic knowledge of brain anatomy from Day 1",
+    "Understanding that neurons communicate via electrical spikes"
+   ],
+   "simple_explanation": "Imagine you want to move your arm to the right. A large group of neurons in your motor cortex fires electrical signals. Some neurons fire a lot when moving right, while others fire less. By looking at the collective pattern of which cells are active and how fast they fire, a computer can figure out where you want to move.",
+   "step_by_step": [
+    "1. Explore the motor cortex: This is a strip of tissue running across the top of your brain that acts like a command center for voluntary movement.",
+    "2. Observe single-neuron firing rates: Scientists record individual neurons and notice they change their firing speed depending on the direction of a movement.",
+    "3. Understand population coding: A single neuron's signal is noisy and ambiguous, but combining signals from hundreds or thousands of neurons creates a clear, reliable direction vector."
+   ],
+   "technical_depth": "Motor cortex neurons exhibit 'preferred directions.' If a cell's preferred direction is 90 degrees (up), it fires at its maximum rate for upward movement, lower rates for diagonal movement, and minimal rates for downward movement. This relationship can be modeled using a cosine tuning curve. By taking a weighted sum of the preferred directions of an entire population of recorded neurons, decoders can compute a 'population vector' that accurately estimates movement trajectory.",
+   "misconceptions": [
+    "Misconception: Each individual neuron controls one specific muscle or exact movement. Reality: Neurons in the motor cortex represent high-level movement parameters like direction, speed, and force across multiple joints rather than isolated muscle twitches."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What physical property of a motor cortex neuron typically changes to encode movement direction?",
+     "answer": "Its firing rate (how often it produces electrical spikes)."
+    },
+    {
+     "question": "Why do BCI decoders use populations of many neurons instead of just one?",
+     "answer": "A single neuron's signal is noisy and ambiguous; combining many neurons provides a clear and accurate estimate of intent."
+    },
+    {
+     "question": "What is a neuron's 'preferred direction'?",
+     "answer": "The specific direction of movement that causes that particular neuron to fire at its highest rate."
+    }
+   ],
+   "exercise": "Draw a circle representing 360 degrees of movement. Pick a hypothetical neuron that fires most when moving to the right (0 degrees). Sketch a simple graph showing how its firing rate drops as the movement direction moves further away from the right.",
+   "summary": "Movement is encoded in the motor cortex through population coding, where individual neurons have preferred directions and their combined firing rates reveal the intended path.",
+   "next_lesson": "Introduction to neural recording hardware like microelectrode arrays",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Isolating I2C sensor communication faults using an oscilloscope or logic analyzer",
+   "explanation": "When an I2C sensor stops responding on your microcontroller bus, guessing why wastes valuable lab time. Systematic hardware debugging involves checking the physical layer with a logic analyzer or oscilloscope to see if the clock line (SCL) and data line (SDA) are toggling correctly, or if a missing pull-up resistor is holding the bus low.",
+   "practical_example": "Imagine your STM32 or ESP32 microcontroller cannot read data from an MPU6050 accelerometer used in a balancing robot. Instead of rewriting your C code repeatedly, you attach a logic analyzer to check if the SDA line ever goes low to acknowledge the sensor address.",
+   "exercise": "Write down a three-step diagnostic checklist to figure out whether an unresponsive I2C sensor is caused by a software address mismatch, a wiring problem, or a missing hardware component.",
+   "model_answer": "Step 1: Verify power and ground connections with a multimeter to ensure the sensor is powered. Step 2: Check if physical pull-up resistors are installed on the SDA and SCL lines. Step 3: Use a logic analyzer or software I2C scanner to check if any device acknowledges the transmitted address byte.",
+   "why_it_works": "Breaking down an invisible communication failure into physical layer checks versus protocol layer checks prevents trial-and-error debugging and demonstrates structured engineering competence during hardware interviews.",
+   "improvement_tip": "Always mention pull-up resistors when discussing I2C interfaces in embedded interviews, as forgetting them is the most common hardware oversight for beginners.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Refining your project write-up by focusing specifically on the testing and debugging phase of an embedded system",
+   "explanation": "Many student profiles list what they built, but skip how they verified it worked. For hardware, robotics, and BCI internships, recruiters want to know how you found bugs and tested your circuit or code under real conditions.",
+   "practical_example": "Instead of saying 'Built an obstacle-avoiding robot,' specify how you tested it: 'Tested the ultrasonic sensor readings on an Arduino by logging serial data over USB to identify and fix a dead-zone blind spot at close range.'",
+   "exercise": "Take one project on your LinkedIn profile and rewrite the Test and Result sections to mention one specific tool or method you used to check your work, such as using a multimeter, serial monitor, or oscilloscope.",
+   "model_answer": "Problem: Motor jitter during PWM control on an ATmega328P. Design: Added a 10uF decoupling capacitor across the motor driver power pins. Test: Monitored current draw with a digital multimeter and checked signal stability via serial output. Result: Eliminated voltage drops, achieving smooth motor speed control.",
+   "why_it_works": "It proves you possess actual hands-on troubleshooting skills, which are crucial for entry-level engineering roles where debugging hardware and code takes up most of the day.",
+   "improvement_tip": "Never claim a test was '100% successful' without mentioning what went wrong first; engineering is mostly iterative fixing.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly",
+   "focus": "Results and figures showing how stem cells grow into tiny, brain-like structures.",
+   "explanation": "Because the abstract was missing, general knowledge shows that these experiments successfully grew brain tissues in 3D gel droplets. The figures in the paper visually demonstrate different brain regions developing and show how patient cells can model microcephaly by growing smaller.",
+   "limits": "Specific numerical results and figure details are based on general knowledge since the abstract text was not provided.",
+   "check": "medium",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "3 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain\u2013computer interfaces for communication and control (Wolpaw 2002)",
+   "focus": "Results and figures regarding how well users can operate brain-computer interfaces to send messages or direct devices.",
+   "explanation": "Because the paper's abstract text was not provided, we rely on general knowledge of this foundational 2002 study. The authors reviewed how people translate brain signals\u2014measured mainly through the scalp (EEG)\u2014into computer actions. The results typically show that users can learn to control these signals over time to select letters or move a cursor, though the speed is generally slow and requires significant practice.",
+   "limits": "Since the exact abstract was missing, specific numerical results, accuracy percentages, and figure details from this paper could not be included.",
+   "check": "medium",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "3 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "project_name": "ros-navigation/navigation2",
+   "day_of_investigation": 3,
+   "focus": "Run it in simulation and engineering judgement",
+   "explanation": "On this final day, the focus shifts to running the system inside a simulation environment and applying practical engineering judgment based on the provided repository details. The project is an active C++ framework for robot navigation built on ROS 2, featuring multiple documentation resources, community channels, and support from corporate sponsors. While we did not actually execute the software code, repository files highlight build pipelines and compatibility across various ROS distributions.",
+   "challenge": "Review the available tutorials in the documentation to identify how to spin up a basic robot model inside a virtual simulator before deploying it to physical hardware.",
+   "knowledge_check": "What primary programming language is utilized for developing the core functionality of this navigation framework?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-02T06:09:50Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   },
+   "day": "3 of 3"
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+     "what": "RealSense is being acquired by Cognex for $500 million.",
+     "who": "RealSense and Cognex.",
+     "how": "The company was previously spun out of Intel and was planning an IPO for 2028 before this acquisition. Background (general knowledge): RealSense produces depth-sensing camera technology frequently used in robotics and computer vision applications.",
+     "why": "Not stated in the source excerpt.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "High,",
+     "title": "RealSense left one big company. Why is it joining another?",
+     "published": "2026-12-02",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+     "what": "SafeWorld and NVIDIA are working together to improve safety testing protocols.",
+     "who": "SafeWorld and NVIDIA.",
+     "how": "They are using a safety testing workflow and specific benchmarks. Background (general knowledge): Agentic robots refer to autonomous systems capable of making independent decisions to achieve goals.",
+     "why": "To establish better safety policies for new types of autonomous agentic robots.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "High,",
+     "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+     "published": "2026-12-03",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+     "what": "Enchanted Tools has entered liquidation and is looking for a buyer.",
+     "who": "Enchanted Tools.",
+     "how": "The company failed to finalize a recent funding round and will cease operations after mid-December.",
+     "why": "Failure to close a funding round.",
+     "limits": "Bids for the company must be submitted by December 11.",
+     "learn": "High",
+     "title": "Enchanted Tools enters liquidation, seeks buyer",
+     "published": "2026-12-02",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Junior Product Designer - AI & Systems",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Issy-les-Moulineaux, France",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/withings/junior-product-designer-ai-systems-issy-les-moulineaux-100971",
+     "company": "Withings"
+    },
+    {
+     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Dortmund",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-dortmund-103362",
+     "company": "MM Live GamePlay GmbH"
+    },
+    {
+     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Duisburg",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-duisburg-460468",
+     "company": "MM Live GamePlay GmbH"
+    },
+    {
+     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Wuppertal",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-wuppertal-454205",
+     "company": "MM Live GamePlay GmbH"
+    },
+    {
+     "title": "Hardware/Robotics Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/hardware-robotics-engineer-zurich-32794",
+     "company": "Flink"
+    },
+    {
+     "title": "Electrical Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/electrical-engineer-zurich-183794",
+     "company": "Flink"
+    },
+    {
+     "title": "Software Engineer - Robot Control",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-control-zurich-43639",
+     "company": "Flink"
+    },
+    {
+     "title": "Software Engineer - Robot Testing",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
+     "company": "Flink"
+    },
+    {
+     "title": "Software Engineer - Robot Platform & Fleet",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-03",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-platform-fleet-zurich-180754",
+     "company": "Flink"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

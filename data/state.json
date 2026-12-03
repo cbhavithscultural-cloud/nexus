@@ -1,20 +1,20 @@
 {
- "oi": 2,
- "bci": 2,
+ "oi": 3,
+ "bci": 3,
  "po": [
   0,
-  3
+  4
  ],
  "pb": [
   0,
-  3
+  4
  ],
  "gh": [
-  0,
-  3
+  1,
+  1
  ],
- "ip": 2,
- "li": 2,
+ "ip": 3,
+ "li": 3,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -116,6 +116,9 @@
   "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
   "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
   "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
-  "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
+  "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+  "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+  "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+  "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/"
  ]
 }
