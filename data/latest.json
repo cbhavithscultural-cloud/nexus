@@ -1,191 +1,210 @@
 {
  "v": 2,
- "date": "2026-12-04",
- "generated_at": "2026-12-04T16:37:29.176418+05:30",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T08:07:13.693029+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Explore the internal architecture of individual neurons, focusing on dendrites, the soma, axons, and synapses, to understand how biological wetware routes signals.",
-   "why_it_matters": "Before we can build biocomputing hardware or interpret lab data, we must understand how individual brain cells receive, process, and pass along electrical and chemical instructions.",
-   "prerequisites": "Basic familiarity with living cells as independent metabolic units that rely on chemical energy.",
-   "simple_explanation": "Think of a neuron as a specialized message-processing unit. It features an antenna system to collect signals, a central body to calculate a response, a long transmission cable to send the message out, and chemical handshakes to pass it to the next cell.",
-   "step_by_step": [
-    "Dendrites act as the listening posts, branching out to catch incoming chemical signals from neighboring cells.",
-    "The soma, or cell body, gathers these incoming messages and tallies them up to decide if a signal should be fired.",
-    "The axon acts as a long wire that carries the outgoing electrical pulse away from the cell body toward the next destination.",
-    "The synapse serves as the microscopic gap at the end of the axon where chemicals carry the message across to the next neuron's dendrite."
+   "objective": "Understand how brain organoid cells maintain electrical energy using charged particles and selective barriers.",
+   "why_it_matters": "Before brain organoids can process information or perform computing tasks, they need a constant electrical charge. Knowing how cells manage tiny charged particles explains how they power themselves without metal wires or batteries.",
+   "prerequisites": [
+    "Basic knowledge of cellular walls acting as protective boundaries",
+    "Familiarity with microscopic atoms and charged particles called ions"
    ],
-   "technical_depth": "Information flows unidirectionally from dendrites to the soma, down the axon via action potentials, and across the synaptic cleft via neurotransmitter release. Organoid neurons replicate these anatomical zones in 3D culture, though their wiring topology is initially random rather than pre-patterned.",
-   "misconceptions": "A common myth is that neurons touch each other directly like wires in a circuit; in reality, they communicate across tiny fluid-filled gaps called synapses using chemical messengers.",
+   "simple_explanation": "Imagine a living cell as a tiny battery. The outer skin of the cell keeps certain chemical particles trapped on the inside while holding others on the outside. Because these particles carry electrical charges, this separation creates a voltage difference, keeping the cell ready to send a signal at a moment's notice.",
+   "step_by_step": [
+    "Examine the cell boundary, a fatty layer that stops charged salt particles from freely floating across.",
+    "Look at the specific chemical elements involved, primarily sodium, potassium, and chloride, which carry distinct electrical charges.",
+    "Observe tiny protein gates embedded in the cell wall that selectively let certain particles through while blocking others.",
+    "Notice how specialized protein pumps use chemical energy to constantly push particles in opposite directions, preventing the system from running flat."
+   ],
+   "technical_depth": "At rest, cells maintain a negative voltage on their inner side relative to the outside environment, usually around minus seventy millivolts. This resting state relies heavily on potassium channels that remain open, allowing potassium ions to drift down their concentration gradient. Meanwhile, sodium-potassium pumps actively move three sodium ions out for every two potassium ions brought in, consuming cellular fuel to preserve this vital electrochemical imbalance.",
+   "misconceptions": [
+    "A resting cell is completely quiet and inactive.",
+    "Electricity in biology flows via moving electrons like in a metal wire.",
+    "The cell wall has giant holes that let all body fluids mix freely."
+   ],
    "knowledge_check": [
     {
-     "question": "What is the primary role of dendrites?",
-     "answer": "To receive incoming signals from other neurons."
+     "question": "What primary type of particle creates the electrical charge across a cell wall?",
+     "answer": "Charged atoms or ions, such as sodium and potassium."
     },
     {
-     "question": "Where does a neuron typically send its outgoing electrical pulse?",
-     "answer": "Down the axon."
+     "question": "Why does a resting cell need to consume metabolic energy?",
+     "answer": "To power pumps that continuously fight against natural leakage, keeping ion gradients balanced."
     },
     {
-     "question": "What bridges the gap between two communicating neurons at a synapse?",
-     "answer": "Chemical messengers called neurotransmitters."
+     "question": "Is the inside of a resting cell generally positive or negative compared to the outside?",
+     "answer": "Negative."
     }
    ],
-   "exercise": "Sketch a simple neuron on paper, labeling the dendrites, soma, axon, and synapse. Trace the path of a signal from where it enters the cell to where it exits.",
-   "summary": "Neurons are directional processors divided into input zones (dendrites), integration zones (soma), transmission lines (axons), and output release points (synapses).",
-   "next_lesson": "Day 4: Action potentials and membrane resting voltages.",
+   "exercise": "Draw a circle representing a cell. Mark positive potassium ions mostly on the inside and positive sodium ions mostly on the outside. Draw a protein pump in the wall and write arrows showing how it moves them to maintain the chemical imbalance.",
+   "summary": "Cells act as biological batteries by using selective walls and protein pumps to separate charged particles, creating the voltage foundation required for all neural activity in organoids.",
+   "next_lesson": "Day 5: Chemical signaling and neurotransmitter release in 3D cultures.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how individual neurons in the motor cortex fire together to represent the direction and speed of physical movement.",
-   "why_it_matters": "Before decoding brain signals for cursors or robotic limbs, you must understand how the brain naturally encodes physical motion into electrical pulses.",
+   "objective": "Understand how electrical signals travel from active brain cells through surrounding tissue and skull to reach recording sensors, a process known as volume conduction.",
+   "why_it_matters": "Brain signals do not travel through empty space; they spread through brain tissue, spinal fluid, and bone like ripples in a pond. Knowing how this spreading works helps engineers figure out why surface sensors record blurry signals while implanted sensors capture sharp details.",
    "prerequisites": [
-    "Basic knowledge of brain anatomy from Day 1",
-    "Understanding that neurons communicate via electrical spikes"
+    "Basic knowledge of how neurons generate electrical currents through ion movement",
+    "Familiarity with the difference between non-invasive and invasive recording locations"
    ],
-   "simple_explanation": "Imagine you want to move your arm to the right. A large group of neurons in your motor cortex fires electrical signals. Some neurons fire a lot when moving right, while others fire less. By looking at the collective pattern of which cells are active and how fast they fire, a computer can figure out where you want to move.",
+   "simple_explanation": "Imagine dropping a stone in the center of a muddy pond. The splash creates waves that spread outward, but the further the waves travel, the smaller and more jumbled they become by the mud and water. Volume conduction is the physical rule that electrical currents from brain cells spread out in all directions through the head's tissues. Because the skull and scalp act like a thick blanket, they blur together the signals of thousands of nearby cells before a non-invasive sensor can pick them up.",
    "step_by_step": [
-    "1. Explore the motor cortex: This is a strip of tissue running across the top of your brain that acts like a command center for voluntary movement.",
-    "2. Observe single-neuron firing rates: Scientists record individual neurons and notice they change their firing speed depending on the direction of a movement.",
-    "3. Understand population coding: A single neuron's signal is noisy and ambiguous, but combining signals from hundreds or thousands of neurons creates a clear, reliable direction vector."
+    "Step 1: A group of neurons fires, creating microscopic electrical currents inside the brain tissue.",
+    "Step 2: These currents flow through the fluid surrounding the cells, following the path of least electrical resistance.",
+    "Step 3: The currents pass through multiple distinct layers, including the soft brain tissue, fluid-filled membranes, the hard skull, and the skin.",
+    "Step 4: Sensors placed on the scalp or inside the brain detect the resulting voltage changes, which are a blended average of all the local electrical activity."
    ],
-   "technical_depth": "Motor cortex neurons exhibit 'preferred directions.' If a cell's preferred direction is 90 degrees (up), it fires at its maximum rate for upward movement, lower rates for diagonal movement, and minimal rates for downward movement. This relationship can be modeled using a cosine tuning curve. By taking a weighted sum of the preferred directions of an entire population of recorded neurons, decoders can compute a 'population vector' that accurately estimates movement trajectory.",
+   "technical_depth": "Volume conduction is governed by physics principles of current flow through resistive media, often modeled using Poisson equations. Because biological tissues have different electrical conductivities (with the skull being much more resistant than cerebrospinal fluid or brain tissue), electric fields spread and attenuate non-uniformly. This spatial smearing creates an inverse problem: working backward from surface voltage measurements to pinpoint the exact location of the original neural source is mathematically difficult and rarely yields a unique single solution without making assumptions.",
    "misconceptions": [
-    "Misconception: Each individual neuron controls one specific muscle or exact movement. Reality: Neurons in the motor cortex represent high-level movement parameters like direction, speed, and force across multiple joints rather than isolated muscle twitches."
+    "Misconception: Brain signals travel directly to scalp sensors like radio waves. Correction: They are physical electric currents moving through a conductive volume, much like electricity flowing through salt water.",
+    "Misconception: A scalp sensor records the activity of just one single neuron directly underneath it. Correction: Scalp sensors only capture the combined, averaged activity of millions of cells due to the heavy blurring effect of volume conduction."
    ],
    "knowledge_check": [
     {
-     "question": "What physical property of a motor cortex neuron typically changes to encode movement direction?",
-     "answer": "Its firing rate (how often it produces electrical spikes)."
+     "question": "What does volume conduction describe in a BCI context?",
+     "answer": "The way electrical currents spread outward from active brain cells through surrounding tissue, fluids, and bone to reach recording sensors."
     },
     {
-     "question": "Why do BCI decoders use populations of many neurons instead of just one?",
-     "answer": "A single neuron's signal is noisy and ambiguous; combining many neurons provides a clear and accurate estimate of intent."
+     "question": "Why do non-invasive scalp sensors record blurrier signals than invasive electrodes?",
+     "answer": "Because intervening layers like the skull and skin act as electrical resistors that smear and average out the distinct signals of individual cells."
     },
     {
-     "question": "What is a neuron's 'preferred direction'?",
-     "answer": "The specific direction of movement that causes that particular neuron to fire at its highest rate."
+     "question": "Is it easy to figure out the exact source of a brain signal by looking only at scalp measurements?",
+     "answer": "No, because volume conduction creates an inverse problem where many different source combinations can produce the exact same surface voltage pattern."
     }
    ],
-   "exercise": "Draw a circle representing 360 degrees of movement. Pick a hypothetical neuron that fires most when moving to the right (0 degrees). Sketch a simple graph showing how its firing rate drops as the movement direction moves further away from the right.",
-   "summary": "Movement is encoded in the motor cortex through population coding, where individual neurons have preferred directions and their combined firing rates reveal the intended path.",
-   "next_lesson": "Introduction to neural recording hardware like microelectrode arrays",
+   "exercise": "Take a bowl of water and gently tap the surface in one spot while watching how ripples spread across the entire surface. Think about how putting a floating barrier or net on top changes how you perceive the original splash, mirroring how the skull affects brain signals.",
+   "summary": "Electrical signals generated by neurons spread through the head via volume conduction, encountering various tissue resistances that blur the signals before they reach recording hardware.",
+   "next_lesson": "Introduction to signal-to-noise ratio and ambient electrical interference",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Isolating I2C sensor communication faults using an oscilloscope or logic analyzer",
-   "explanation": "When an I2C sensor stops responding on your microcontroller bus, guessing why wastes valuable lab time. Systematic hardware debugging involves checking the physical layer with a logic analyzer or oscilloscope to see if the clock line (SCL) and data line (SDA) are toggling correctly, or if a missing pull-up resistor is holding the bus low.",
-   "practical_example": "Imagine your STM32 or ESP32 microcontroller cannot read data from an MPU6050 accelerometer used in a balancing robot. Instead of rewriting your C code repeatedly, you attach a logic analyzer to check if the SDA line ever goes low to acknowledge the sensor address.",
-   "exercise": "Write down a three-step diagnostic checklist to figure out whether an unresponsive I2C sensor is caused by a software address mismatch, a wiring problem, or a missing hardware component.",
-   "model_answer": "Step 1: Verify power and ground connections with a multimeter to ensure the sensor is powered. Step 2: Check if physical pull-up resistors are installed on the SDA and SCL lines. Step 3: Use a logic analyzer or software I2C scanner to check if any device acknowledges the transmitted address byte.",
-   "why_it_works": "Breaking down an invisible communication failure into physical layer checks versus protocol layer checks prevents trial-and-error debugging and demonstrates structured engineering competence during hardware interviews.",
-   "improvement_tip": "Always mention pull-up resistors when discussing I2C interfaces in embedded interviews, as forgetting them is the most common hardware oversight for beginners.",
+   "topic": "Avoiding dangerous pointer bugs in Embedded C: null checks and dangling pointers",
+   "explanation": "In microcontrollers with limited RAM, handling memory addresses incorrectly can crash your robot or medical device instantly. A null pointer points to nowhere (address zero), and trying to read or write to it causes a hard fault. A dangling pointer points to a memory location that has already been cleared or is out of bounds, which corrupts random data.",
+   "practical_example": "Imagine writing firmware for a robotic arm where a pointer fetches sensor data from a specific register address. If your code forgets to check whether the pointer is valid before reading it, a bad initialization will crash the microcontroller, causing the arm to freeze mid-movement.",
+   "exercise": "Write a short Embedded C function that takes a pointer to a motor speed variable, checks if the pointer is null before updating the value, and safely assigns a default speed if the check fails.",
+   "model_answer": "void updateMotorSpeed(uint8_t *speedPtr, uint8_t newSpeed) {\n    if (speedPtr == NULL) {\n        return;\n    }\n    *speedPtr = newSpeed;\n}",
+   "why_it_works": "Adding a conditional check prevents the processor from trying to dereference an invalid address, protecting the system from unexpected crashes during operation.",
+   "improvement_tip": "Always initialize your pointers to NULL immediately when declaring them if they do not point to a valid variable yet.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Refining your project write-up by focusing specifically on the testing and debugging phase of an embedded system",
-   "explanation": "Many student profiles list what they built, but skip how they verified it worked. For hardware, robotics, and BCI internships, recruiters want to know how you found bugs and tested your circuit or code under real conditions.",
-   "practical_example": "Instead of saying 'Built an obstacle-avoiding robot,' specify how you tested it: 'Tested the ultrasonic sensor readings on an Arduino by logging serial data over USB to identify and fix a dead-zone blind spot at close range.'",
-   "exercise": "Take one project on your LinkedIn profile and rewrite the Test and Result sections to mention one specific tool or method you used to check your work, such as using a multimeter, serial monitor, or oscilloscope.",
-   "model_answer": "Problem: Motor jitter during PWM control on an ATmega328P. Design: Added a 10uF decoupling capacitor across the motor driver power pins. Test: Monitored current draw with a digital multimeter and checked signal stability via serial output. Result: Eliminated voltage drops, achieving smooth motor speed control.",
-   "why_it_works": "It proves you possess actual hands-on troubleshooting skills, which are crucial for entry-level engineering roles where debugging hardware and code takes up most of the day.",
-   "improvement_tip": "Never claim a test was '100% successful' without mentioning what went wrong first; engineering is mostly iterative fixing.",
+   "topic": "Structuring a GitHub README hardware setup and pinout section for robotics and BCI projects",
+   "explanation": "When an engineering recruiter or technical hiring manager in India clicks your GitHub link from LinkedIn, they need to quickly understand how your hardware connects. Without a clear pinout diagram or wiring list, your embedded systems or BCI project is impossible to evaluate. This session focuses specifically on documenting your circuit connections and hardware prerequisites clearly in your README.",
+   "practical_example": "Instead of writing 'connected the sensor to the microcontroller', your README should list exact pin mappings, such as 'MPU6050 SCL to ESP32 Pin 22, SDA to Pin 21, and VCC to 3.3V', accompanied by a simple text-based or image link diagram.",
+   "exercise": "Open the GitHub repository for one of your past robotics, BCI, or embedded systems projects. Add a dedicated 'Hardware Setup & Pinout' section to your README that lists every sensor, actuator, or microcontroller pin connection.",
+   "model_answer": "### Hardware Connections\n- **Microcontroller:** ESP32 Development Board\n- **Sensor:** AD8232 ECG Sensor for BCI signals\n  - OUT pin -> ESP32 GPIO 34 (Analog In)\n  - LO+ pin -> ESP32 GPIO 4\n  - LO- pin -> ESP32 GPIO 5\n- **Power Supply:** 5V external regulator common ground connected to ESP32 GND.",
+   "why_it_works": "It saves technical reviewers time and proves you actually built the physical circuit yourself, rather than just copying code from an online tutorial.",
+   "improvement_tip": "Always specify your power supply voltage levels (e.g., 3.3V vs 5V) to prevent a recruiter from wondering if you might accidentally fry your components.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Cerebral organoids model human brain development and microcephaly",
-   "focus": "Results and figures showing how stem cells grow into tiny, brain-like structures.",
-   "explanation": "Because the abstract was missing, general knowledge shows that these experiments successfully grew brain tissues in 3D gel droplets. The figures in the paper visually demonstrate different brain regions developing and show how patient cells can model microcephaly by growing smaller.",
-   "limits": "Specific numerical results and figure details are based on general knowledge since the abstract text was not provided.",
-   "check": "medium",
+   "focus": "Engineering methods used to grow tiny, brain-like tissues in the lab and how they can be used to study conditions like microcephaly.",
+   "explanation": "Scientists used human stem cells to grow three-dimensional brain structures. They did this by embedding the cells in a special gel and spinning them in a liquid mixture, which helps the cells organize into different brain regions.",
+   "limits": "These lab-grown brain models are still very simple compared to a real human brain. They lack a blood supply, meaning they cannot grow beyond a certain size, and they do not have all the complex cell connections found in a living brain.",
+   "check": "The metadata provided did not include an abstract, so this explanation is based on general scientific knowledge of this famous 2013 study by Lancaster and colleagues.",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature12517",
    "doi_link": "https://doi.org/10.1038/nature12517",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Brain\u2013computer interfaces for communication and control (Wolpaw 2002)",
-   "focus": "Results and figures regarding how well users can operate brain-computer interfaces to send messages or direct devices.",
-   "explanation": "Because the paper's abstract text was not provided, we rely on general knowledge of this foundational 2002 study. The authors reviewed how people translate brain signals\u2014measured mainly through the scalp (EEG)\u2014into computer actions. The results typically show that users can learn to control these signals over time to select letters or move a cursor, though the speed is generally slow and requires significant practice.",
-   "limits": "Since the exact abstract was missing, specific numerical results, accuracy percentages, and figure details from this paper could not be included.",
-   "check": "medium",
+   "paper": "Brain-computer interfaces for communication and control",
+   "focus": "Engineering, limits and ethics of brain-computer interfaces",
+   "explanation": "This paper looks at how brain-computer interfaces are built and used to help people communicate and control devices using their brain signals. Since no abstract was provided, this explanation is based on general knowledge of the well-known 2002 publication by Wolpaw and colleagues.",
+   "limits": "Brain signals can be weak, noisy, and hard to translate accurately into commands. Devices can also be slow to use and require extensive training.",
+   "check": "The metadata was verified via Crossref, but since the abstract was missing, general knowledge was used to describe the focus and limits, with high confidence in the paper's general themes.",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/S1388-2457(02)00057-3",
    "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "project_name": "ros-navigation/navigation2",
-   "day_of_investigation": 3,
-   "focus": "Run it in simulation and engineering judgement",
-   "explanation": "On this final day, the focus shifts to running the system inside a simulation environment and applying practical engineering judgment based on the provided repository details. The project is an active C++ framework for robot navigation built on ROS 2, featuring multiple documentation resources, community channels, and support from corporate sponsors. While we did not actually execute the software code, repository files highlight build pipelines and compatibility across various ROS distributions.",
-   "challenge": "Review the available tutorials in the documentation to identify how to spin up a basic robot model inside a virtual simulator before deploying it to physical hardware.",
-   "knowledge_check": "What primary programming language is utilized for developing the core functionality of this navigation framework?",
+   "day": "1 of 3",
+   "total_days": 3,
+   "investigation_phase": "Understand the project",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "project_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+   "description": "A collection of software packages built for the TurtleBot3 robot using the Robot Operating System (ROS).",
+   "primary_language": "C++",
+   "license": "Apache-2.0",
+   "archived": false,
+   "last_updated": "2026-12-01T01:42:29Z",
+   "key_findings": [
+    "The repository focuses on ROS packages specifically designed to operate the TurtleBot3 platform.",
+    "It connects to a wide ecosystem of related open-source tools, including simulation packages, hardware drivers, and machine learning utilities.",
+    "Comprehensive guides, video playlists, and community support channels are available for beginners and developers."
+   ],
+   "daily_challenge": "Explore the official TurtleBot3 e-Manual linked in the project documentation to familiarize yourself with the hardware setup steps.",
+   "knowledge_check": "What primary robotics middleware framework is TurtleBot3 built to use based on the repository description?",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
-    "full_name": "ros-navigation/navigation2",
-    "html_url": "https://github.com/ros-navigation/navigation2",
-    "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-12-02T06:09:50Z",
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-01T01:42:29Z",
     "language": "C++",
     "archived": false,
-    "license": "NOASSERTION"
-   },
-   "day": "3 of 3"
+    "license": "Apache-2.0"
+   }
   },
   "news": {
    "items": [
     {
-     "category": "Business",
-     "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
-     "what": "RealSense is being acquired by Cognex for $500 million.",
-     "who": "RealSense and Cognex.",
-     "how": "The company was previously spun out of Intel and was planning an IPO for 2028 before this acquisition. Background (general knowledge): RealSense produces depth-sensing camera technology frequently used in robotics and computer vision applications.",
-     "why": "Not stated in the source excerpt.",
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+     "what": "The U.S. Air Force is testing the Digit humanoid robot for aircraft inspections.",
+     "who": "Agility Robotics and the U.S. Air Force.",
+     "how": "The robot will perform hands-on maintenance tasks, working alongside existing Asylon Robotics equipment. Background (general knowledge): Humanoid robots are increasingly used for repetitive or dangerous inspection tasks in industrial and military environments.",
+     "why": "To handle detailed inspection work.",
      "limits": "Not stated in the source excerpt.",
-     "learn": "High,",
-     "title": "RealSense left one big company. Why is it joining another?",
-     "published": "2026-12-02",
+     "learn": "Not stated in the source excerpt.",
+     "title": "U.S. Air Force to test Agility\u2019s Digit humanoid in aircraft inspections",
+     "published": "2026-12-04",
      "source": "The Robot Report",
      "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
-     "category": "Industry view",
-     "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-     "what": "SafeWorld and NVIDIA are working together to improve safety testing protocols.",
-     "who": "SafeWorld and NVIDIA.",
-     "how": "They are using a safety testing workflow and specific benchmarks. Background (general knowledge): Agentic robots refer to autonomous systems capable of making independent decisions to achieve goals.",
-     "why": "To establish better safety policies for new types of autonomous agentic robots.",
+     "category": "Research",
+     "url": "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos/",
+     "what": "Research into improving individual robot behavior to create effective self-organizing teams.",
+     "who": "David Garz\u00f3n Ramos from University College Dublin.",
+     "how": "By applying principles from artificial intelligence and collective intelligence to robot swarms. Background (general knowledge): Self-organizing swarms mimic natural systems like ant colonies to accomplish complex tasks without central control.",
+     "why": "To make more useful and collaborative robot groups.",
      "limits": "Not stated in the source excerpt.",
-     "learn": "High,",
-     "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-     "published": "2026-12-03",
-     "source": "The Robot Report",
+     "learn": "Not stated in the source excerpt.",
+     "title": "Robot Talk Episode 173 \u2013 Self-organising robot teams, with David Garz\u00f3n Ramos",
+     "published": "2026-12-04",
+     "source": "Robohub",
      "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
-     "category": "Business",
-     "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-     "what": "Enchanted Tools has entered liquidation and is looking for a buyer.",
-     "who": "Enchanted Tools.",
-     "how": "The company failed to finalize a recent funding round and will cease operations after mid-December.",
-     "why": "Failure to close a funding round.",
-     "limits": "Bids for the company must be submitted by December 11.",
-     "learn": "High",
-     "title": "Enchanted Tools enters liquidation, seeks buyer",
-     "published": "2026-12-02",
+     "category": "Product",
+     "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+     "what": "A new computing platform called Darsi Ultra designed for AI vision.",
+     "who": "e-con Systems.",
+     "how": "It uses advanced hardware to handle high-level AI calculations and multiple camera feeds simultaneously. Background (general knowledge): Edge AI platforms allow robots to process visual data locally instead of sending it to the cloud, which reduces lag.",
+     "why": "To support robots that require real-time AI processing.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Not stated in the source excerpt.",
+     "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+     "published": "2026-12-04",
      "source": "The Robot Report",
      "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
@@ -194,85 +213,22 @@
   "jobs": {
    "items": [
     {
-     "title": "Junior Product Designer - AI & Systems",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Issy-les-Moulineaux, France",
-     "published": "2026-12-03",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/withings/junior-product-designer-ai-systems-issy-les-moulineaux-100971",
-     "company": "Withings"
-    },
-    {
-     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Dortmund",
-     "published": "2026-12-03",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-dortmund-103362",
-     "company": "MM Live GamePlay GmbH"
-    },
-    {
-     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Duisburg",
-     "published": "2026-12-03",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-duisburg-460468",
-     "company": "MM Live GamePlay GmbH"
-    },
-    {
-     "title": "Elektrotechniker:in / Handwerker:in mit elektrotechnischer Erfahrung",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Wuppertal",
-     "published": "2026-12-03",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/mm-live-gameplay-gmbh/elektrotechnikerin-handwerkerin-mit-elektrotechnischer-erfahrung-wuppertal-454205",
-     "company": "MM Live GamePlay GmbH"
-    },
-    {
-     "title": "Hardware/Robotics Engineer",
+     "title": "Validation Robotics Engineer",
      "type": "vacancy listing (availability not independently verified)",
      "location": "Z\u00fcrich",
-     "published": "2026-12-03",
+     "published": "2026-12-04",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/flink/hardware-robotics-engineer-zurich-32794",
-     "company": "Flink"
+     "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/validation-robotics-engineer-zurich-336554",
+     "company": "CDDS AG"
     },
     {
-     "title": "Electrical Engineer",
+     "title": "Lead AI Engineer - Agents & Automation",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-03",
+     "location": "Paris, Paris",
+     "published": "2026-12-04",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/flink/electrical-engineer-zurich-183794",
-     "company": "Flink"
-    },
-    {
-     "title": "Software Engineer - Robot Control",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-03",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-control-zurich-43639",
-     "company": "Flink"
-    },
-    {
-     "title": "Software Engineer - Robot Testing",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-03",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
-     "company": "Flink"
-    },
-    {
-     "title": "Software Engineer - Robot Platform & Fleet",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-03",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-platform-fleet-zurich-180754",
-     "company": "Flink"
+     "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/lead-ai-engineer-agents-automation-paris-paris-115590",
+     "company": "Horizontradingsolutions"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",

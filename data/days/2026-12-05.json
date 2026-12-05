@@ -1,0 +1,238 @@
+{
+ "v": 2,
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T08:07:13.693029+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how brain organoid cells maintain electrical energy using charged particles and selective barriers.",
+   "why_it_matters": "Before brain organoids can process information or perform computing tasks, they need a constant electrical charge. Knowing how cells manage tiny charged particles explains how they power themselves without metal wires or batteries.",
+   "prerequisites": [
+    "Basic knowledge of cellular walls acting as protective boundaries",
+    "Familiarity with microscopic atoms and charged particles called ions"
+   ],
+   "simple_explanation": "Imagine a living cell as a tiny battery. The outer skin of the cell keeps certain chemical particles trapped on the inside while holding others on the outside. Because these particles carry electrical charges, this separation creates a voltage difference, keeping the cell ready to send a signal at a moment's notice.",
+   "step_by_step": [
+    "Examine the cell boundary, a fatty layer that stops charged salt particles from freely floating across.",
+    "Look at the specific chemical elements involved, primarily sodium, potassium, and chloride, which carry distinct electrical charges.",
+    "Observe tiny protein gates embedded in the cell wall that selectively let certain particles through while blocking others.",
+    "Notice how specialized protein pumps use chemical energy to constantly push particles in opposite directions, preventing the system from running flat."
+   ],
+   "technical_depth": "At rest, cells maintain a negative voltage on their inner side relative to the outside environment, usually around minus seventy millivolts. This resting state relies heavily on potassium channels that remain open, allowing potassium ions to drift down their concentration gradient. Meanwhile, sodium-potassium pumps actively move three sodium ions out for every two potassium ions brought in, consuming cellular fuel to preserve this vital electrochemical imbalance.",
+   "misconceptions": [
+    "A resting cell is completely quiet and inactive.",
+    "Electricity in biology flows via moving electrons like in a metal wire.",
+    "The cell wall has giant holes that let all body fluids mix freely."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What primary type of particle creates the electrical charge across a cell wall?",
+     "answer": "Charged atoms or ions, such as sodium and potassium."
+    },
+    {
+     "question": "Why does a resting cell need to consume metabolic energy?",
+     "answer": "To power pumps that continuously fight against natural leakage, keeping ion gradients balanced."
+    },
+    {
+     "question": "Is the inside of a resting cell generally positive or negative compared to the outside?",
+     "answer": "Negative."
+    }
+   ],
+   "exercise": "Draw a circle representing a cell. Mark positive potassium ions mostly on the inside and positive sodium ions mostly on the outside. Draw a protein pump in the wall and write arrows showing how it moves them to maintain the chemical imbalance.",
+   "summary": "Cells act as biological batteries by using selective walls and protein pumps to separate charged particles, creating the voltage foundation required for all neural activity in organoids.",
+   "next_lesson": "Day 5: Chemical signaling and neurotransmitter release in 3D cultures.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how electrical signals travel from active brain cells through surrounding tissue and skull to reach recording sensors, a process known as volume conduction.",
+   "why_it_matters": "Brain signals do not travel through empty space; they spread through brain tissue, spinal fluid, and bone like ripples in a pond. Knowing how this spreading works helps engineers figure out why surface sensors record blurry signals while implanted sensors capture sharp details.",
+   "prerequisites": [
+    "Basic knowledge of how neurons generate electrical currents through ion movement",
+    "Familiarity with the difference between non-invasive and invasive recording locations"
+   ],
+   "simple_explanation": "Imagine dropping a stone in the center of a muddy pond. The splash creates waves that spread outward, but the further the waves travel, the smaller and more jumbled they become by the mud and water. Volume conduction is the physical rule that electrical currents from brain cells spread out in all directions through the head's tissues. Because the skull and scalp act like a thick blanket, they blur together the signals of thousands of nearby cells before a non-invasive sensor can pick them up.",
+   "step_by_step": [
+    "Step 1: A group of neurons fires, creating microscopic electrical currents inside the brain tissue.",
+    "Step 2: These currents flow through the fluid surrounding the cells, following the path of least electrical resistance.",
+    "Step 3: The currents pass through multiple distinct layers, including the soft brain tissue, fluid-filled membranes, the hard skull, and the skin.",
+    "Step 4: Sensors placed on the scalp or inside the brain detect the resulting voltage changes, which are a blended average of all the local electrical activity."
+   ],
+   "technical_depth": "Volume conduction is governed by physics principles of current flow through resistive media, often modeled using Poisson equations. Because biological tissues have different electrical conductivities (with the skull being much more resistant than cerebrospinal fluid or brain tissue), electric fields spread and attenuate non-uniformly. This spatial smearing creates an inverse problem: working backward from surface voltage measurements to pinpoint the exact location of the original neural source is mathematically difficult and rarely yields a unique single solution without making assumptions.",
+   "misconceptions": [
+    "Misconception: Brain signals travel directly to scalp sensors like radio waves. Correction: They are physical electric currents moving through a conductive volume, much like electricity flowing through salt water.",
+    "Misconception: A scalp sensor records the activity of just one single neuron directly underneath it. Correction: Scalp sensors only capture the combined, averaged activity of millions of cells due to the heavy blurring effect of volume conduction."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does volume conduction describe in a BCI context?",
+     "answer": "The way electrical currents spread outward from active brain cells through surrounding tissue, fluids, and bone to reach recording sensors."
+    },
+    {
+     "question": "Why do non-invasive scalp sensors record blurrier signals than invasive electrodes?",
+     "answer": "Because intervening layers like the skull and skin act as electrical resistors that smear and average out the distinct signals of individual cells."
+    },
+    {
+     "question": "Is it easy to figure out the exact source of a brain signal by looking only at scalp measurements?",
+     "answer": "No, because volume conduction creates an inverse problem where many different source combinations can produce the exact same surface voltage pattern."
+    }
+   ],
+   "exercise": "Take a bowl of water and gently tap the surface in one spot while watching how ripples spread across the entire surface. Think about how putting a floating barrier or net on top changes how you perceive the original splash, mirroring how the skull affects brain signals.",
+   "summary": "Electrical signals generated by neurons spread through the head via volume conduction, encountering various tissue resistances that blur the signals before they reach recording hardware.",
+   "next_lesson": "Introduction to signal-to-noise ratio and ambient electrical interference",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Avoiding dangerous pointer bugs in Embedded C: null checks and dangling pointers",
+   "explanation": "In microcontrollers with limited RAM, handling memory addresses incorrectly can crash your robot or medical device instantly. A null pointer points to nowhere (address zero), and trying to read or write to it causes a hard fault. A dangling pointer points to a memory location that has already been cleared or is out of bounds, which corrupts random data.",
+   "practical_example": "Imagine writing firmware for a robotic arm where a pointer fetches sensor data from a specific register address. If your code forgets to check whether the pointer is valid before reading it, a bad initialization will crash the microcontroller, causing the arm to freeze mid-movement.",
+   "exercise": "Write a short Embedded C function that takes a pointer to a motor speed variable, checks if the pointer is null before updating the value, and safely assigns a default speed if the check fails.",
+   "model_answer": "void updateMotorSpeed(uint8_t *speedPtr, uint8_t newSpeed) {\n    if (speedPtr == NULL) {\n        return;\n    }\n    *speedPtr = newSpeed;\n}",
+   "why_it_works": "Adding a conditional check prevents the processor from trying to dereference an invalid address, protecting the system from unexpected crashes during operation.",
+   "improvement_tip": "Always initialize your pointers to NULL immediately when declaring them if they do not point to a valid variable yet.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Structuring a GitHub README hardware setup and pinout section for robotics and BCI projects",
+   "explanation": "When an engineering recruiter or technical hiring manager in India clicks your GitHub link from LinkedIn, they need to quickly understand how your hardware connects. Without a clear pinout diagram or wiring list, your embedded systems or BCI project is impossible to evaluate. This session focuses specifically on documenting your circuit connections and hardware prerequisites clearly in your README.",
+   "practical_example": "Instead of writing 'connected the sensor to the microcontroller', your README should list exact pin mappings, such as 'MPU6050 SCL to ESP32 Pin 22, SDA to Pin 21, and VCC to 3.3V', accompanied by a simple text-based or image link diagram.",
+   "exercise": "Open the GitHub repository for one of your past robotics, BCI, or embedded systems projects. Add a dedicated 'Hardware Setup & Pinout' section to your README that lists every sensor, actuator, or microcontroller pin connection.",
+   "model_answer": "### Hardware Connections\n- **Microcontroller:** ESP32 Development Board\n- **Sensor:** AD8232 ECG Sensor for BCI signals\n  - OUT pin -> ESP32 GPIO 34 (Analog In)\n  - LO+ pin -> ESP32 GPIO 4\n  - LO- pin -> ESP32 GPIO 5\n- **Power Supply:** 5V external regulator common ground connected to ESP32 GND.",
+   "why_it_works": "It saves technical reviewers time and proves you actually built the physical circuit yourself, rather than just copying code from an online tutorial.",
+   "improvement_tip": "Always specify your power supply voltage levels (e.g., 3.3V vs 5V) to prevent a recruiter from wondering if you might accidentally fry your components.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly",
+   "focus": "Engineering methods used to grow tiny, brain-like tissues in the lab and how they can be used to study conditions like microcephaly.",
+   "explanation": "Scientists used human stem cells to grow three-dimensional brain structures. They did this by embedding the cells in a special gel and spinning them in a liquid mixture, which helps the cells organize into different brain regions.",
+   "limits": "These lab-grown brain models are still very simple compared to a real human brain. They lack a blood supply, meaning they cannot grow beyond a certain size, and they do not have all the complex cell connections found in a living brain.",
+   "check": "The metadata provided did not include an abstract, so this explanation is based on general scientific knowledge of this famous 2013 study by Lancaster and colleagues.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain-computer interfaces for communication and control",
+   "focus": "Engineering, limits and ethics of brain-computer interfaces",
+   "explanation": "This paper looks at how brain-computer interfaces are built and used to help people communicate and control devices using their brain signals. Since no abstract was provided, this explanation is based on general knowledge of the well-known 2002 publication by Wolpaw and colleagues.",
+   "limits": "Brain signals can be weak, noisy, and hard to translate accurately into commands. Devices can also be slow to use and require extensive training.",
+   "check": "The metadata was verified via Crossref, but since the abstract was missing, general knowledge was used to describe the focus and limits, with high confidence in the paper's general themes.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "1 of 3",
+   "total_days": 3,
+   "investigation_phase": "Understand the project",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "project_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+   "description": "A collection of software packages built for the TurtleBot3 robot using the Robot Operating System (ROS).",
+   "primary_language": "C++",
+   "license": "Apache-2.0",
+   "archived": false,
+   "last_updated": "2026-12-01T01:42:29Z",
+   "key_findings": [
+    "The repository focuses on ROS packages specifically designed to operate the TurtleBot3 platform.",
+    "It connects to a wide ecosystem of related open-source tools, including simulation packages, hardware drivers, and machine learning utilities.",
+    "Comprehensive guides, video playlists, and community support channels are available for beginners and developers."
+   ],
+   "daily_challenge": "Explore the official TurtleBot3 e-Manual linked in the project documentation to familiarize yourself with the hardware setup steps.",
+   "knowledge_check": "What primary robotics middleware framework is TurtleBot3 built to use based on the repository description?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-01T01:42:29Z",
+    "language": "C++",
+    "archived": false,
+    "license": "Apache-2.0"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+     "what": "The U.S. Air Force is testing the Digit humanoid robot for aircraft inspections.",
+     "who": "Agility Robotics and the U.S. Air Force.",
+     "how": "The robot will perform hands-on maintenance tasks, working alongside existing Asylon Robotics equipment. Background (general knowledge): Humanoid robots are increasingly used for repetitive or dangerous inspection tasks in industrial and military environments.",
+     "why": "To handle detailed inspection work.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Not stated in the source excerpt.",
+     "title": "U.S. Air Force to test Agility\u2019s Digit humanoid in aircraft inspections",
+     "published": "2026-12-04",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos/",
+     "what": "Research into improving individual robot behavior to create effective self-organizing teams.",
+     "who": "David Garz\u00f3n Ramos from University College Dublin.",
+     "how": "By applying principles from artificial intelligence and collective intelligence to robot swarms. Background (general knowledge): Self-organizing swarms mimic natural systems like ant colonies to accomplish complex tasks without central control.",
+     "why": "To make more useful and collaborative robot groups.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Not stated in the source excerpt.",
+     "title": "Robot Talk Episode 173 \u2013 Self-organising robot teams, with David Garz\u00f3n Ramos",
+     "published": "2026-12-04",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Product",
+     "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+     "what": "A new computing platform called Darsi Ultra designed for AI vision.",
+     "who": "e-con Systems.",
+     "how": "It uses advanced hardware to handle high-level AI calculations and multiple camera feeds simultaneously. Background (general knowledge): Edge AI platforms allow robots to process visual data locally instead of sending it to the cloud, which reduces lag.",
+     "why": "To support robots that require real-time AI processing.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Not stated in the source excerpt.",
+     "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+     "published": "2026-12-04",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Validation Robotics Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-04",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/validation-robotics-engineer-zurich-336554",
+     "company": "CDDS AG"
+    },
+    {
+     "title": "Lead AI Engineer - Agents & Automation",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris, Paris",
+     "published": "2026-12-04",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/lead-ai-engineer-agents-automation-paris-paris-115590",
+     "company": "Horizontradingsolutions"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

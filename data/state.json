@@ -1,20 +1,20 @@
 {
- "oi": 3,
- "bci": 3,
+ "oi": 4,
+ "bci": 4,
  "po": [
   0,
-  4
+  5
  ],
  "pb": [
   0,
-  4
+  5
  ],
  "gh": [
   1,
-  1
+  2
  ],
- "ip": 3,
- "li": 3,
+ "ip": 4,
+ "li": 4,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -119,6 +119,9 @@
   "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
   "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
   "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-  "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/"
+  "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+  "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+  "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos/",
+  "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/"
  ]
 }
