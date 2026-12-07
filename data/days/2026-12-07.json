@@ -1,0 +1,270 @@
+{
+ "v": 2,
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T07:30:43.654493+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how neurons pass signals across the physical gap between them using specific chemical messengers called neurotransmitters.",
+   "why_it_matters": "Brain organoids do not just run on electricity; they rely on chemical messengers to form working neural circuits, meaning we must understand these molecules to read or influence organoid computations.",
+   "prerequisites": [
+    "Neurons are polarized cells with resting voltages",
+    "Action potentials travel down the axon to the final output point"
+   ],
+   "simple_explanation": "When an electrical wave reaches the end of an axon, it cannot jump the tiny physical gap\u2014called a synapse\u2014to the next cell. Instead, the signal triggers tiny bubbles filled with chemicals to empty their contents into the gap. These chemical messengers float across and land on special locks on the next cell, telling it whether to spark its own electrical wave.",
+   "step_by_step": [
+    "An electrical wave travels down the axon and arrives at the terminal bulb.",
+    "Voltage changes open tiny gateways for calcium ions to flow into the cell.",
+    "The influx of calcium causes membrane-bound sacs of chemicals to fuse with the outer wall and empty their contents into the synaptic cleft.",
+    "Neurotransmitter molecules cross the gap and bind to matching receptor proteins on the receiving cell.",
+    "The receptors open up, letting charged ions inside the receiving cell to alter its voltage.",
+    "Enzymes or recycling pumps quickly clear out the leftover chemicals so the synapse is ready for the next message."
+   ],
+   "technical_depth": "The synapse acts as a chemical amplifier and filter. Excitatory neurotransmitters like glutamate open channels that let positive sodium ions in, pushing the receiving cell closer to firing. Inhibitory neurotransmitters like GABA typically let negative ions in, pushing the cell further away from firing. In organoids, the balance of these chemical signals determines overall network excitability.",
+   "misconceptions": [
+    "Misconception: Electricity directly jumps from one brain cell to the next. Reality: Except for rare electrical synapses, almost all communication across the gap is chemical.",
+    "Misconception: A single neurotransmitter always has the exact same effect. Reality: The effect depends entirely on which receptor type catches the chemical on the receiving side."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the physical gap between two communicating neurons called?",
+     "answer": "The synapse or synaptic cleft."
+    },
+    {
+     "question": "What ion influx triggers the release of neurotransmitter vesicles?",
+     "answer": "Calcium."
+    },
+    {
+     "question": "What is the main difference between excitatory and inhibitory signals?",
+     "answer": "Excitatory signals push the receiving cell closer to firing an action potential, while inhibitory signals push it further away."
+    }
+   ],
+   "exercise": "Draw a simple cartoon of two connected cells. Label the axon terminal, the synaptic gap, the vesicles, and the receptors on the receiving dendrite. Trace how an electrical signal gets converted into a chemical one.",
+   "summary": "Chemical transmission bridges the gap between disconnected neurons, turning electrical spikes into molecular messages that can either excite or quiet down neighboring cells in an organoid network.",
+   "next_lesson": "Day 7: Receptors and ion channels",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how continuous brain waves are converted into digital numbers using sampling rate and the Nyquist principle.",
+   "why_it_matters": "Computers cannot store continuous waves directly; they must capture snapshots at regular intervals. Choosing the wrong speed for these snapshots can permanently destroy or distort vital brain signals.",
+   "prerequisites": [
+    "Basic understanding of analog signals as continuous waves and digital data as discrete numbers",
+    "Familiarity with brain wave frequencies measured in Hertz (cycles per second)"
+   ],
+   "simple_explanation": "Imagine filming a spinning bicycle wheel with a movie camera. If the camera takes too few pictures per second, the wheel might look like it is spinning backward or standing still. The Nyquist principle is the rule that tells us how fast our BCI hardware must take 'snapshots' of brain activity so we do not miss or distort the true signal.",
+   "step_by_step": [
+    "Define a wave's frequency: The number of complete cycles a brain wave completes in one second, measured in Hertz (Hz).",
+    "Identify the fastest wave of interest: Determine the maximum frequency you want to capture in your neural recording.",
+    "Apply the Nyquist rule: Set your sampling rate to be strictly greater than twice the highest frequency present in your signal.",
+    "Observe the digital output: The recording hardware saves these discrete voltage snapshots as a digital time series."
+   ],
+   "technical_depth": "To faithfully reconstruct a band-limited signal, the sampling frequency ($f_s$) must exceed twice the maximum frequency component ($f_{max}$) of the signal of interest: $f_s > 2 f_{max}$. If this threshold is violated, higher-frequency components alias into lower frequency bands, masquerading as real neural activity and corrupting downstream decoding algorithms. An analog anti-aliasing filter is placed before the analog-to-digital converter to physically block frequencies above $f_s / 2$.",
+   "misconceptions": [
+    "Sampling at exactly twice the highest frequency is always enough for clean reconstruction in the real world (in practice, you sample much higher to account for imperfect filters and noise).",
+    "Higher sampling rates are always better without downside (they create massive files and computational bottlenecks)."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does the Nyquist principle state about sampling rate?",
+     "answer": "It states that the sampling rate must be greater than twice the highest frequency component of the signal."
+    },
+    {
+     "question": "What is the term for high-frequency signals masquerading as low-frequency signals due to slow sampling?",
+     "answer": "Aliasing."
+    },
+    {
+     "question": "Why do engineers use anti-aliasing filters before digitizing brain signals?",
+     "answer": "To block unwanted high-frequency noise that would otherwise fold over and distort the frequencies of interest."
+    }
+   ],
+   "exercise": "Calculate the minimum theoretical sampling rate needed to capture a brain wave rhythm that peaks at 40 Hz. Then, explain why a BCI engineer would choose an even higher rate like 250 Hz or 500 Hz in practice.",
+   "summary": "The Nyquist principle sets the lower bound for safely converting continuous brain waves into digital numbers, preventing aliasing and signal distortion.",
+   "next_lesson": "Introduction to analog-to-digital conversion and quantization noise",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Comparing UART, I2C, and SPI Throughput and Pin Trade-offs",
+   "explanation": "When designing a hardware prototype for a robotics or brain-computer interface project, choosing how your microcontroller talks to peripherals depends entirely on speed, distance, and pin availability. UART uses just two wires for asynchronous point-to-point serial communication, making it ideal for debugging logs or connecting a GPS module, but it lacks a shared clock and struggles with multi-device buses. I2C uses two shared wires (SCL and SDA) and device addresses to hook up multiple sensors like accelerometers to a single bus, but its pull-up resistors limit maximum speed over longer traces. SPI uses dedicated lines for a shared clock and separate data lines for input and output, achieving much higher data throughput for displays or high-speed ADCs, but it demands extra chip-select pins for every added peripheral.",
+   "practical_example": "Imagine you are building a gesture-controlled robotic arm that also reads EEG signals. You use UART to stream debug text to your laptop, I2C to read slow temperature and inertial measurement unit sensors, and SPI to quickly push high-resolution pixel data to an OLED display without lagging your main control loop.",
+   "exercise": "You need to interface a microcontroller with three peripheral chips: a low-speed battery monitor, a high-speed SD card module for data logging, and a Bluetooth module for wireless tuning. Which communication protocol (UART, I2C, or SPI) should you assign to each chip, and why based on pin or speed constraints?",
+   "model_answer": "Assign I2C to the battery monitor because it is slow and shares a simple two-wire bus with other low-speed health sensors. Assign SPI to the SD card module because it requires fast block data transfers and high throughput. Assign UART to the Bluetooth module because wireless modules natively map to standard serial universal asynchronous receiver-transmitter pins for easy string commands.",
+   "why_it_works": "Matching protocols to peripheral bandwidth requirements prevents bus bottlenecks, preserves precious microcontroller input-output pins, and avoids hardware initialization errors during integration tests.",
+   "improvement_tip": "Always check your sensor datasheet for maximum clock frequency limits before wiring up an I2C or SPI bus to avoid data corruption.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Writing a respectful networking message asking for career guidance in robotics and embedded systems",
+   "explanation": "When messaging senior engineers or researchers on LinkedIn, avoid asking for a job or internship immediately. Instead, express genuine curiosity about their specific work in embedded systems or BCI, and ask a focused question about their career journey or technical challenges.",
+   "practical_example": "Reaching out to an embedded firmware engineer at a medical device startup in Bengaluru to ask about their transition from college projects to developing real-time biomedical sensors.",
+   "exercise": "Draft a short LinkedIn connection note and follow-up message to an engineer whose project on motor control or EEG signal processing caught your attention, keeping it under four sentences.",
+   "model_answer": "Hi [Name], I've been following your work on low-power ARM microcontrollers for wearable tech. As an engineering student in India currently building my first EEG-based BCI project, I really admire your path. If you have five minutes sometime, I would love to know what foundational skill helped you most when moving from university labs to industry firmware design.",
+   "why_it_works": "It shows you actually reviewed their profile, honors their time with a very specific, low-pressure question, and ties back to your own genuine learning journey without asking for a handout.",
+   "improvement_tip": "Never copy-paste the exact same message to twenty different people; always reference one specific article, project, or role they worked on.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "Testing if living brain cells in a dish can learn to play a simple computer game when given electronic feedback.",
+   "explanation": "Because the provided metadata lacks an abstract, this explanation uses general knowledge about the study. The researchers connected human and mouse brain cells to a computer running a simplified version of Pong. They wanted to see if the cells could change their electrical activity to control the paddle, showing basic learning and adaptation.",
+   "limits": "The Crossref metadata did not include an abstract, so this summary relies on general knowledge of the published study rather than specific text from the paper.",
+   "check": {
+    "confidence": "medium"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
+   "focus": "Testing if a brain-computer interface can help a paralyzed person control external devices using brain signals.",
+   "explanation": "This research started to see if people with severe paralysis could use their thoughts to move artificial limbs or computers, improving their ability to interact with the world.",
+   "limits": "The provided metadata did not include an abstract, so this explanation is based on general scientific knowledge of the paper and the field.",
+   "check": {
+    "confidence": "medium"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "3 of 3",
+   "focus": "Run it in simulation and engineering judgement",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "language": "C++",
+   "license": "Apache-2.0",
+   "explanation": "On this final day of our investigation, we look at how the project connects to simulations and related tools. The main TurtleBot3 repository relies on several companion packages listed in its readme, including simulation packages, hardware drivers, and message definitions. While we cannot physically execute or test the code directly in this environment, engineering judgement tells us that a modular setup like this allows developers to test robot behaviors virtually before deploying them to physical hardware.",
+   "small_challenge": "Review the list of related open-source projects in the readme and identify which ones might be used specifically for virtual testing rather than physical hardware.",
+   "knowledge_check": "True or False: The TurtleBot3 repository works entirely on its own without needing any companion software packages or drivers.",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-01T01:42:29Z",
+    "language": "C++",
+    "archived": false,
+    "license": "Apache-2.0"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+     "what": "Intel Corporation appointed Nagesh Puppala as General Manager of Physical AI and Robotics.",
+     "who": "Nagesh Puppala",
+     "how": "He leads the company's strategic planning and execution for AI and robotics initiatives. Background (general knowledge): Physical AI involves integrating artificial intelligence into machines that interact with the physical world.",
+     "why": "To manage and drive the development of AI hardware and software solutions specifically for robotics.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The focus of major semiconductor companies on tailoring AI architectures specifically for robotic hardware.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Put the right intelligence in the right place",
+     "published": "2026-12-05",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+     "what": "MassRobotics, AWS, and NVIDIA launched the third Physical AI Fellowship program.",
+     "who": "MassRobotics, AWS, and NVIDIA",
+     "how": "The program provides robotics startups with engineering resources, mentorship, and up to $200,000 in cloud service credits. Background (general knowledge): Cloud credits allow startups to use high-performance computing power to train and test robotic software.",
+     "why": "To help new companies accelerate the creation and market launch of physical AI technologies.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Large tech corporations are actively investing in the startup ecosystem to foster advancements in physical AI.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+     "published": "2026-12-01",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/dont-fear-the-machine-ethicists-are-here-formal-ethical-agents-and-robots-tutorial/",
+     "what": "The Third International Workshop on Formal Ethical Agents and Robots (FEAR) took place at the University of Manchester.",
+     "who": "Machine ethicists and researchers",
+     "how": "Participants attended a tutorial focused on formalizing ethical decision-making for autonomous systems. Background (general knowledge): Formal ethics in robotics involves creating mathematical models to ensure machines follow safety and moral guidelines.",
+     "why": "To discuss and develop standards for building robots that act in accordance with human ethical expectations.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Researchers are working on mathematical frameworks to address the ethical implications of autonomous robots.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Don\u2019t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
+     "published": "2026-12-01",
+     "source": "Robohub"
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Software Test Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Remote job",
+     "published": "2026-12-05",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Embedded Software Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Rotterdam, Zuid-Holland, Nederland",
+     "published": "2026-12-06",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/embedded-software-engineer-rotterdam-398460",
+     "company": "Payter B.V."
+    },
+    {
+     "title": "IoT Embedded Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2026-12-05",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-33129",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Electronics Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris Office",
+     "published": "2026-12-06",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/arago/electronics-engineer-paris-312639",
+     "company": "Arago"
+    },
+    {
+     "title": "OT Applications Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Laufenburg",
+     "published": "2026-12-06",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/flexbase-service-ag/ot-applications-engineer-laufenburg-138343",
+     "company": "FlexBase Service AG"
+    },
+    {
+     "title": "Automation Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Schiphol-Rijk",
+     "published": "2026-12-06",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/automation-engineer-schiphol-rijk-90397",
+     "company": "Schubergphilis"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
