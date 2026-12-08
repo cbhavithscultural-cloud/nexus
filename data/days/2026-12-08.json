@@ -1,0 +1,273 @@
+{
+ "v": 2,
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T12:22:23.516441+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how physical connections between brain cells strengthen or weaken based on how often they are used, serving as the basis for biological memory.",
+   "why_it_matters": "Unlike rigid computer chips with fixed pathways, brain organoids can physically rewire themselves. Understanding this adaptive capacity is essential for training them to process information or perform computational tasks.",
+   "prerequisites": [
+    "How cells send chemical messages across synapses",
+    "Basic awareness of electrical signals in neurons"
+   ],
+   "simple_explanation": "Think of brain connections like hiking trails through a forest. The more frequently a path is used, the clearer and wider it becomes. In an organoid, when two connected cells fire together repeatedly, the bridge between them grows stronger, making future communication much easier.",
+   "step_by_step": [
+    "Neurons exchange chemical signals across tiny gaps called synapses.",
+    "When a sending cell triggers a receiving cell frequently, the receiving cell responds by building more receptor spots on its surface.",
+    "The sending cell also adjusts by releasing larger packets of chemical messengers during future signals.",
+    "Over time, this cooperative teamwork permanently improves the efficiency of that specific pathway."
+   ],
+   "technical_depth": "This biological adaptation relies heavily on mechanisms like Long-Term Potentiation (LTP). When high-frequency stimulation occurs, calcium ions flood into the receiving cell through specialized channels, activating internal enzymes that remodel the synapse and anchor additional neurotransmitter receptors to the membrane.",
+   "misconceptions": [
+    "Misconception: Brain cells constantly sprout entirely new arms to connect with distant neighbors for every memory. Fact: Most adaptation happens by modifying the strength and efficiency of existing contact points rather than building entirely new physical routes from scratch."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What happens to a synapse when two connected cells fire together frequently?",
+     "answer": "The connection becomes stronger and more efficient."
+    },
+    {
+     "question": "Which ion plays a major trigger role in strengthening these cellular pathways?",
+     "answer": "Calcium ions."
+    },
+    {
+     "question": "Does biological learning mostly involve building entirely new neurons or modifying existing connections?",
+     "answer": "Modifying existing connections."
+    }
+   ],
+   "exercise": "Draw two circles representing connected cells. Sketch a thick line between them to show a heavily used pathway, and a dotted thin line to represent an idle, weak pathway. Write down one real-world activity that might trigger the thick line.",
+   "summary": "Connections in an organoid change dynamically based on activity levels, allowing networks to strengthen frequently used pathways just like muscles adapting to exercise.",
+   "next_lesson": "Day 8: Measuring network activity with multielectrode arrays.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how to clean raw EEG recordings by removing unwanted background noise and body-movement interferences using basic digital filters.",
+   "why_it_matters": "Brain signals recorded from the scalp are very small and easily contaminated by electrical interference from wall outlets, blinking, and muscle movements, making cleanup essential before any brain-computer interface can interpret them.",
+   "prerequisites": [
+    "Basic knowledge of how electrodes capture scalp voltages",
+    "Understanding that brain signals are continuous waves made of different frequencies"
+   ],
+   "simple_explanation": "Imagine listening to a radio station where someone is shouting and the line is buzzing. To hear the music clearly, you would turn down the static and the shouting while keeping the music. Cleaning brain waves works the same way: we use mathematical recipes called filters to let useful brain frequencies pass through while blocking out unwanted frequencies caused by body movements.",
+   "step_by_step": [
+    "Identify the source of the unwanted signal, such as a steady 50 or 60 Hz hum from wall power or sudden spikes caused by a user blinking.",
+    "Choose a filter type based on the frequency of the problem: a high-pass filter blocks slow drifts, a low-pass filter blocks fast muscle noise, and a notch filter targets a specific frequency like wall power.",
+    "Apply the filter to the digital EEG data stream using software, ensuring the settings do not accidentally erase the actual brain waves you want to measure."
+   ],
+   "technical_depth": "Digital filters alter the amplitude and phase of signals at specific frequencies. A finite impulse response (FIR) or infinite impulse response (IIR) filter is typically applied. Care must be taken because poorly designed filters can introduce phase distortion or ringing artifacts that mimic real neural activity, leading to incorrect decoding later.",
+   "misconceptions": [
+    "Misconception: Filtering can completely restore a brain signal that was completely drowned out by massive noise. Correction: Filters only remove noise that occupies different frequency bands or spatial patterns than the target signal; if the noise completely overlaps, it cannot be perfectly separated.",
+    "Misconception: All body movements look the same to a filter. Correction: Blinks create slow, large-voltage shifts, while jaw clenching creates fast, high-frequency static, requiring completely different filtering approaches."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What type of artifact is typically caused by a user blinking their eyes?",
+     "answer": "A slow, large-voltage shift in the recorded electrical signal."
+    },
+    {
+     "question": "Why do we use a notch filter during EEG preprocessing?",
+     "answer": "To remove a very specific, narrow frequency band of noise, such as the 50 or 60 Hz hum coming from standard electrical power lines."
+    },
+    {
+     "question": "Does a filter add or remove information from a digital signal?",
+     "answer": "It removes or attenuates unwanted frequency components, though poorly chosen filters can distort the remaining signal."
+    }
+   ],
+   "exercise": "Examine a short segment of recorded brain wave data. Locate where a sharp spike occurs due to a body movement, note its frequency characteristics, and select whether a high-pass, low-pass, or notch filter is best suited to reduce it.",
+   "summary": "Filtering is a vital preprocessing step that separates true neural activity from physical artifacts like blinks, muscle tension, and electrical grid hum, ensuring reliable inputs for downstream BCI decoders.",
+   "next_lesson": "Introduction to baseline correction and artifact rejection thresholds",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Applying Linear Calibration Parameters in Embedded Code",
+   "explanation": "After gathering raw digital readings from an analog sensor like an IMU or a brain-computer interface biosensor, you often get a raw integer that does not map directly to real-world units like degrees or millivolts. Linear calibration fixes this by applying a simple mathematical formula\u2014multiplying the raw reading by a gain factor and adding an offset. In your microcontroller code, you apply these pre-calculated calibration constants to convert incoming raw analog-to-digital converter counts into meaningful physical values.",
+   "practical_example": "Imagine you are building a differential drive robot where an infrared distance sensor outputs a raw analog-to-digital converter value between 0 and 1023. Through testing, you find that a raw value of 100 corresponds to 2 centimeters, and a raw value of 900 corresponds to 18 centimeters. Using a simple linear equation (distance = slope * raw_value + intercept), you calculate the slope and offset in your C program to continuously compute the real-world distance for your navigation loop.",
+   "exercise": "Write a short Embedded C function that takes a raw integer sensor reading, applies a calibration gain (slope) of 0.05 and a bias (offset) of 10.0, and returns the corrected floating-point measurement.",
+   "model_answer": "float calibrate_sensor(int raw_value) { float slope = 0.05f; float bias = 10.0f; return (slope * (float)raw_value) + bias; }",
+   "why_it_works": "Casting the integer raw value to a float prevents integer truncation during multiplication, ensuring accurate decimal scaling before the bias is added.",
+   "improvement_tip": "If your microcontroller lacks a hardware floating-point unit, consider multiplying your slope and bias by a power of two and using integer math with bit shifting to speed up execution time.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Turn a project task into a measurable resume bullet without inventing numbers",
+   "explanation": "Many engineering students struggle to write resume bullets for projects because they feel they lack big corporate numbers like revenue or user growth. For robotics, BCI, and embedded systems, measurable results come from performance metrics you naturally track during testing, such as loop rates, latency, memory usage, or accuracy rates, derived directly from your serial monitor or oscilloscope logs.",
+   "practical_example": "Instead of writing a weak bullet like 'Worked on an ESP32 Wi-Fi rover', look at your actual lab testing logs to find true parameters. If you tested how fast your sensor data updated, you can phrase it around that recorded performance boundary without guessing.",
+   "exercise": "Open a past lab report, GitHub commit log, or testing notebook for an embedded systems or robotics project. Identify one specific performance metric you actually measured during debugging\u2014such as a sampling frequency, sensor update rate, or response time\u2014and draft a single resume bullet using that real data point.",
+   "model_answer": "Implemented FreeRTOS tasks on an ESP32 microcontroller to read MPU6050 sensor data, achieving a stable 50 Hz control loop frequency verified via serial plotter testing.",
+   "why_it_works": "It highlights the specific tool used (FreeRTOS, ESP32), the task performed (reading sensor data), and a real, verifiable metric from testing (50 Hz control loop) instead of relying on vague adjectives.",
+   "improvement_tip": "Never guess or inflate numbers to look impressive. If your sensor only updated at 10 Hz, write 10 Hz; recruiters value honest engineering metrics and troubleshooting awareness over fake perfection.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "Research design and method",
+   "explanation": "Because the official summary is missing, general knowledge shows the study hooked living brain cells up to a computer simulation of Pong to see if they could learn to play. The team tested if the cells changed their electrical activity based on feedback from the game.",
+   "limits": "Since the official summary text was not provided, this explanation relies on general knowledge of the study's known setup rather than the specific text of the paper.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "2 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia (Hochberg 2006)",
+   "focus": "How the researchers planned and tested brain signals to control a computer cursor.",
+   "explanation": "Since the abstract was missing, general knowledge shows this study tested a brain-computer interface by placing a tiny sensor on the brain's surface to read movement signals and translate them into computer actions.",
+   "limits": "Because the specific methodological details from the abstract are missing, this description relies on general knowledge of early BrainGate clinical trials.",
+   "check": "medium",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "2 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "1 of 3",
+   "total_days": 3,
+   "focus": "Understand the project",
+   "project_name": "moveit/moveit2",
+   "description": "A software framework used for motion planning in robotics, specifically built for ROS 2 (Robot Operating System 2). It helps developers program robot arms and other robotic systems to move safely and plan paths.",
+   "main_programming_language": "C++",
+   "license": "BSD-3-Clause",
+   "project_status": "Active and actively maintained, not archived",
+   "key_features_and_structure": {
+    "purpose": "Used for commercial applications, prototyping, and testing robot algorithms.",
+    "branch_rules": "The main branch is for ongoing development and testing, while other branches like humble, jazzy, and kilted are stable releases meant for specific software versions.",
+    "leadership": "Main development is led by PickNik Inc, with contributions from a global community."
+   },
+   "small_challenge": "Explore the official documentation or tutorials link mentioned in the project page to find out how to install this framework on your computer using binary packages or building from source.",
+   "knowledge_check": {
+    "question": "Which version of the Robot Operating System (ROS) is this specific MoveIt repository designed for?",
+    "options": [
+     "ROS 1",
+     "ROS 2",
+     "ROS 3",
+     "None of the above"
+    ],
+    "correct_answer": "ROS 2"
+   },
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "moveit/moveit2",
+    "html_url": "https://github.com/moveit/moveit2",
+    "description": ":robot: MoveIt for ROS 2",
+    "pushed_at": "2026-12-02T13:24:43Z",
+    "language": "C++",
+    "archived": false,
+    "license": "BSD-3-Clause"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Industry view",
+     "url": "https://spectrum.ieee.org/robot-sounds",
+     "what": "The use of functional, transformative, and emotional sound design in robots.",
+     "who": "Science fiction robots such as R2-D2, WALL-E, and Iron Giant.",
+     "how": "Robots use non-speech cues like beeps, mechanical whirs, and melodic patterns to convey states of mind. Background (general knowledge): Non-verbal sound design is often used in human-robot interaction to communicate status or intent without complex language processing.",
+     "why": "To create endearing communication methods that convey emotions like happiness or sadness.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "How sound patterns serve as a bridge for emotional connection between machines and humans.",
+     "title": "The Ups and Downs of Robot Sounds",
+     "published": "2026-12-05",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+     "what": "Significant financial and development activities in the robotics market.",
+     "who": "Various robotics companies.",
+     "how": "Market activity was driven by corporate acquisitions, large public offerings, and new humanoid robot developments.",
+     "why": "To track the most popular industry trends and growth areas during November 2026.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The current economic and technological focus areas within the professional robotics industry.",
+     "title": "Top 10 robotics stories of November 2026",
+     "published": "2026-12-02",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Java & Python & Edgecomputing/embedded Engineer im Bahnumfeld (76084)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Winterthur",
+     "published": "2026-12-07",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
+     "company": "IQ Plus AG"
+    },
+    {
+     "title": "Mechanical Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Aesch LU",
+     "published": "2026-12-07",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/essemtec-ag-offene-stellen/mechanical-engineer-aesch-lu-400585",
+     "company": "Essemtec AG - Offene Stellen"
+    },
+    {
+     "title": "Computer Vision Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-07",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/computer-vision-engineer-lausanne-327878",
+     "company": "Harmattan Ai"
+    },
+    {
+     "title": "Computer Vision Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Zurich",
+     "published": "2026-12-07",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/computer-vision-engineer-zurich-25967",
+     "company": "Harmattan Ai"
+    },
+    {
+     "title": "Computer Vision Engineer - Tracker",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Zurich",
+     "published": "2026-12-07",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/computer-vision-engineer-tracker-zurich-264919",
+     "company": "Harmattan Ai"
+    },
+    {
+     "title": "Computer Vision Engineer - Tracker",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-07",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/computer-vision-engineer-tracker-lausanne-133694",
+     "company": "Harmattan Ai"
+    },
+    {
+     "title": "Product Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Zwolle, Overijssel, Netherlands",
+     "published": "2026-12-07",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/salland-engineering/product-engineer-zwolle-346858",
+     "company": "Salland Engineering"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
