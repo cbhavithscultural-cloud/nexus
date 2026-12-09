@@ -1,20 +1,20 @@
 {
- "oi": 7,
- "bci": 7,
+ "oi": 8,
+ "bci": 8,
  "po": [
   1,
-  3
+  4
  ],
  "pb": [
   1,
-  3
+  4
  ],
  "gh": [
   2,
-  2
+  3
  ],
- "ip": 7,
- "li": 7,
+ "ip": 8,
+ "li": 8,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -130,6 +130,9 @@
   "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
   "https://robohub.org/dont-fear-the-machine-ethicists-are-here-formal-ethical-agents-and-robots-tutorial/",
   "https://spectrum.ieee.org/robot-sounds",
-  "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/"
+  "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+  "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+  "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+  "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
  ]
 }
