@@ -1,157 +1,151 @@
 {
  "v": 2,
- "date": "2026-12-09",
- "generated_at": "2026-12-09T12:22:08.989049+05:30",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T14:29:15.474361+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-flash-lite-latest:Extra data: line 10 column 4 (char 687); gemini-3.5-flash-lite:Extra data: line 10 column 4 (char 855); gemini-3.1-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high deman",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Compare the core traits of living brain tissue networks with standard artificial intelligence computer models, focusing on how data flows and how computation is physically carried out.",
-   "why_it_matters": "Understanding how living biological networks differ from digital computer models helps scientists figure out what organoids can do better than silicon chips\u2014like using far less energy\u2014and where they fall short.",
+   "objective": "Understand how unspecialized stem cells transition into diverse brain cell types through the process of differentiation.",
+   "why_it_matters": "Before we can grow functional computing networks from living tissue, we must control how basic blank-slate cells turn into specialized neurons and supporting cells.",
    "prerequisites": [
-    "Basic knowledge of how biological neurons pass signals to one another",
-    "A general idea that computers process information using digital math equations"
+    "Basic awareness that living tissue is made of microscopic cells with genetic instructions."
    ],
-   "simple_explanation": "Artificial neural networks are software math simulations run on rigid metal computer chips. They pass simple numbers forward through neat layers. Biological neural networks are living, three-dimensional webs of physical cells that grow, change shape, use chemical signals, and constantly rearrange their physical connections in real time to process information.",
+   "simple_explanation": "Imagine a master blueprint copy room. Stem cells are blank paper copies that can become anything. Differentiation is the specific set of instructions that turns a blank sheet into a specialized worker, like a wiring technician (neuron) or a support crew member (glial cell).",
    "step_by_step": [
-    "Define what an artificial neural network does: it multiplies numbers by 'weights' in a strict, layered sequence inside a computer program.",
-    "Look at how a biological network functions: living neurons send chemical and electrical pulses across messy, branching paths with variable physical delays.",
-    "Compare their energy sources: digital models draw steady electrical power from a wall outlet or battery, while living cells burn chemical fuel like glucose inside their own tiny power plants.",
-    "Contrast their hardware: computer chips are fixed silicon structures, whereas organoids are dynamic tissue that physically alters its own layout based on activity."
+    "Start with pluripotent stem cells, which have the potential to turn into any cell type in the body.",
+    "Expose these cells to specific chemical cues or growth factors that act as molecular traffic signals.",
+    "The cells read these signals, turning specific genes on or off while silencing others.",
+    "As genes change, the cell slowly loses its flexibility and adopts a permanent, specialized identity like a neuron."
    ],
-   "technical_depth": "Artificial neural networks use matrix multiplication and gradient descent algorithms to update fixed numeric weights across abstract layers. In contrast, biological networks rely on asynchronous, decentralized spike timing-dependent plasticity (STDP), local chemical neurotransmitter diffusion, and structural remodeling of synapses. This gives biological tissue immense parallel processing power and extreme energy efficiency, but makes its computations much harder to control, predict, and mathematically model than digital software.",
+   "technical_depth": "Pluripotency is maintained by core transcription factors (such as Oct4, Sox2, and Nanog). When differentiation is triggered, these pluripotency factors are downregulated, and lineage-specific genes are sequentially activated through chromatin remodeling and DNA methylation changes.",
    "misconceptions": [
-    {
-     "myth": "Brain organoids think just like modern deep learning chatbots.",
-     "fact": "Organoids lack sensory organs, a body, and structured training loops; they exhibit basic neural dynamics rather than complex language reasoning."
-    },
-    {
-     "myth": "Artificial neural networks are built like real human brains.",
-     "fact": "While inspired by historical descriptions of brain cells, computer models use simplified math approximations that ignore chemistry, physical growth, and cellular diversity."
-    }
+    "Stem cells do not randomly decide what to become; they respond strictly to localized chemical and physical signals in their environment.",
+    "Differentiation is generally a one-way street in biology; once a cell becomes a specialized neuron, it rarely reverts back to a blank stem cell on its own."
    ],
    "knowledge_check": [
     {
-     "question": "What is a major hardware difference between computer-based neural networks and living organoid networks?",
-     "answer": "Computer networks run on fixed silicon chips, while organoid networks consist of living, physically dynamic cells."
+     "question": "What is a pluripotent stem cell?",
+     "answer": "A cell that has the potential to develop into many different cell types of the body."
     },
     {
-     "question": "How do artificial networks typically adjust their internal connections?",
-     "answer": "They use mathematical algorithms like gradient descent to update numeric weights inside a computer program."
+     "question": "What guides a stem cell to become a specific cell type?",
+     "answer": "Chemical signals and growth factors that turn specific genes on or off."
     },
     {
-     "question": "Why are organoid networks much more energy-efficient than typical digital computers running AI models?",
-     "answer": "Living cells run on biological energy sources like glucose and only use power when actively firing, unlike constantly running digital processors."
+     "question": "Can a fully specialized neuron easily turn back into a stem cell?",
+     "answer": "No, natural differentiation is generally a one-way process."
     }
    ],
-   "exercise": "Draw two boxes on a piece of paper. Label the left box 'Artificial Network' and the right box 'Organoid Network'. List three features under each, such as material type (silicon vs. living tissue), how signals move (math numbers vs. electrical spikes and chemicals), and how they change over time.",
-   "summary": "While artificial neural networks use rigid math on silicon chips to mimic brain structure, organoid networks rely on living, adaptable cells that process information using physical chemistry and dynamic structural changes.",
-   "next_lesson": "Day 9: Introduction to biological computing frameworks.",
+   "exercise": "Draw a simple flowchart showing a blank stem cell branching out into two different specialized paths: one becoming a neuron and the other becoming a support cell, labeling the chemical signals required for each path.",
+   "summary": "Stem cells use environmental cues and gene regulation to transition from flexible blank slates into permanent, specialized brain cells necessary for building biological computers.",
+   "next_lesson": "Day 10: Culturing techniques and maintaining living tissue in the lab.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how physical body movements, eye blinks, and muscle activity create unwanted electrical noise in EEG recordings.",
-   "why_it_matters": "When a user blinks or clenches their jaw, those movements generate massive electrical signals that completely dwarf tiny brain waves, and failing to spot them can trick a BCI into acting on body movement instead of pure intent.",
+   "objective": "Understand how to extract time-domain and frequency-domain features from preprocessed brain signals to prepare them for classification.",
+   "why_it_matters": "Raw brain signals are too complex and noisy for a computer to translate directly; feature extraction distills these signals into meaningful mathematical summaries that a BCI can easily learn from.",
    "prerequisites": [
-    "Basic knowledge of the 10-20 electrode placement system",
-    "Understanding of how electrical signals travel through the scalp",
-    "Familiarity with general signal noise and filtering concepts"
+    "Basic understanding of digital signals (signals as a sequence of numbers over time)",
+    "Familiarity with filtering and artifact removal (cleaning data before feature extraction)"
    ],
-   "simple_explanation": "Your brain's electrical signals are extremely tiny. When you blink, move your eyes, or tense your jaw muscles, the electricity produced by those muscles acts like a giant megaphone right next to a whisper, creating huge spikes and waves that show up on your EEG monitor and hide the brain activity you actually want to measure.",
+   "simple_explanation": "Imagine listening to a song. You can describe it by looking at how the volume changes second by second (time domain), or you can use an equalizer to see which musical notes or pitches are loudest (frequency domain). Brain signals can be analyzed the same way to find patterns for a BCI.",
    "step_by_step": [
-    "Learn the main physical culprits: eye blinks, eye movements (electrooculography or EOG effects), and muscle tension (electromyography or EMG effects).",
-    "Observe how eye blinks create large, slow, positive voltage shifts mostly visible at frontal electrodes like Fp1 and Fp2 because the eye acts like a small battery with a positive front and negative back.",
-    "Observe how muscle tension produces fast, jagged, high-frequency squiggles that usually appear around the edges of the scalp near the temples and jaw.",
-    "Distinguish these physical movement artifacts from true neural signals by looking for their unnatural shape, localized scalp distribution, and sudden onset."
+    "Step 1: Segment your continuous, cleaned EEG recording into short temporal windows (e.g., one-second chunks).",
+    "Step 2: For time-domain analysis, calculate basic statistical properties of each window, such as mean amplitude, variance, or root mean square.",
+    "Step 3: For frequency-domain analysis, apply a mathematical transform (like the Fourier Transform) to convert the time window into a spectrum of different oscillation speeds, ranging from slow delta waves to fast gamma waves.",
+    "Step 4: Combine these calculated metrics into a feature vector that represents the brain state during that specific window."
    ],
-   "technical_depth": "Ocular artifacts occur primarily due to the corneo-retinal dipole, where the front of the eye is positive relative to the back. When the eyeball rotates or the eyelid lowers, this electrical field shifts across nearby frontal electrodes. Muscle artifacts stem from motor unit action potentials firing during contraction, which possess a much broader frequency spectrum (often up to 100 Hz or higher) than standard cortical rhythms, frequently overlapping with high-beta and gamma bands.",
+   "technical_depth": "Time-domain features capture amplitude fluctuations directly across time, making them computationally lightweight and fast to compute. Frequency-domain features expose the rhythmic synchronization of neural populations, commonly grouped into distinct bands (Delta: 1-4 Hz, Theta: 4-8 Hz, Alpha: 8-12 Hz, Beta: 12-30 Hz, Gamma: >30 Hz). Decoders often rely on power spectral density (PSD) estimates to track shifts in these rhythmic bands during cognitive tasks or motor imagery.",
    "misconceptions": [
-    "Thinking that artifacts are just random electrical noise from wall outlets or equipment failure.",
-    "Believing that closing your eyes stops all movement-related signals in the recording."
+    "Misconception: Frequency analysis requires recording for hours. Reality: Accurate frequency estimation can be done on short time windows, though shorter windows reduce frequency resolution.",
+    "Misconception: More features always mean a better BCI. Reality: Too many features can lead to overfitting, where the model learns noise instead of true brain patterns."
    ],
    "knowledge_check": [
     {
-     "question": "Which facial action typically causes large, slow voltage shifts at frontal electrodes?",
-     "answer": "Blinking or moving the eyes."
+     "question": "What does a time-domain feature primarily measure?",
+     "answer": "Signal changes and statistical properties directly across time."
     },
     {
-     "question": "What frequency characteristics do muscle tension artifacts generally display on an EEG?",
-     "answer": "Fast, jagged, high-frequency waves."
+     "question": "What does converting a signal to the frequency domain reveal?",
+     "answer": "The distribution of power across different oscillation speeds or rhythms."
     },
     {
-     "question": "Why do eyes create a strong electrical potential on the scalp?",
-     "answer": "Because the eye acts like a biological battery with a corneo-retinal dipole."
+     "question": "Why do we typically segment continuous EEG into short windows before extracting features?",
+     "answer": "To analyze how brain states change dynamically over time rather than computing a single average for the entire recording."
     }
    ],
-   "exercise": "Review a short segment of raw EEG data visually, identify three distinct spikes caused by physical jaw clenching or eye blinking based on their shape and location, and mark their timestamps.",
-   "summary": "Physical movements like blinking and muscle tensing introduce large electrical distortions into EEG recordings that can easily be mistaken for brain activity if not properly recognized.",
-   "next_lesson": "Introduction to automated artifact removal techniques like Independent Component Analysis (ICA)",
+   "exercise": "Take a short sequence of numbers representing a simulated brain signal wave. Calculate its basic time-domain variance by hand or using a simple script, and then qualitatively describe how looking at its frequency components would differ from its raw shape.",
+   "summary": "Time-domain and frequency-domain features transform raw, cleaned brain signals into compact mathematical descriptions of amplitude variations and rhythmic power distributions, forming the foundation of BCI classification.",
+   "next_lesson": "Introduction to machine learning classifiers like Support Vector Machines for BCI",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Tracing Ground Loops and Avoiding Common Return Path Mistakes in Schematics",
-   "explanation": "Beyond finding where power enters a circuit, an embedded engineer must track how current returns to the source via ground paths. A ground loop or a broken ground trace causes erratic sensor readings and system resets, especially when mixing high-current motors with sensitive brain-computer interface amplifiers.",
-   "practical_example": "Imagine building a mobile robot with an onboard EEG sensor module. If the motor driver ground and the EEG microcontroller ground share a single poorly routed thin wire, the electrical noise from the motors pulls the ground reference up and down, corrupting your delicate brainwave signals.",
-   "exercise": "Examine a schematic of a microcontroller connected to a motor driver and a digital sensor. Identify all pins labeled GND or AGND, and trace them to see if they meet at a single common point or create multiple split paths.",
-   "model_answer": "Power enters through VCC to supply components, but current must return through the ground network. Digital ground (DGND) handles logic signals, while analog ground (AGND) handles sensitive sensors. They should ideally connect at a single point to prevent motor noise from interfering with sensor data.",
-   "why_it_works": "Separating or properly merging ground paths prevents high-current spikes from shifting the reference voltage of sensitive low-voltage measurements, ensuring stable hardware operation.",
-   "improvement_tip": "Always double-check schematic labels for separate analog and digital ground symbols before sending a PCB layout to fabrication.",
+   "topic": "Calculating Pull-Up Resistor Values for Digital Inputs in Interviews",
+   "explanation": "Interviewers often ask how to choose a pull-up resistor for a microcontroller input connected to a button or open-drain sensor, such as an I2C line. You must balance two rules: make the resistance low enough to pull the line high quickly against stray capacitance, but high enough to avoid wasting too much battery current when the button is pressed.",
+   "practical_example": "Imagine a battery-powered BCI headset button connected to a 3.3V microcontroller pin. If you use too large a resistor, the signal rises too slowly and causes missed button presses. If you use too small a resistor, pressing the button wastes excessive current.",
+   "exercise": "Calculate the minimum safe pull-up resistor value for a 3.3V microcontroller pin connected to a momentary switch, given that the microcontroller's GPIO input can safely sink a maximum current of 3mA when the switch is pressed.",
+   "model_answer": "Using Ohm's Law (R = V / I), divide 3.3 Volts by 0.003 Amps (3mA), which equals 1,100 ohms or 1.1 kilo-ohms. Any pull-up resistor equal to or greater than this value will keep the current safely under the limit.",
+   "why_it_works": "It applies Ohm's Law directly to hardware limits, showing interviewers you can protect silicon components from overcurrent while ensuring proper logic levels.",
+   "improvement_tip": "Always mention standard commercial resistor values (like 4.7k or 10k ohms) as safer practical choices that easily satisfy minimum resistance limits.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Explain a technical challenge and how you debugged it",
-   "explanation": "When writing about a project on LinkedIn, simply saying a system worked is not enough. Recruiters in robotics, BCI, and embedded systems want to see how you think when things break. This session focuses on turning a frustrating hardware or firmware bug into a clear story of problem-solving.",
-   "practical_example": "Instead of writing: 'Built a line follower robot using an Arduino.' Write: 'Faced sudden motor jitter on the line follower due to PWM noise bleeding into the sensor line; solved it by routing signal wires away from the motor power traces and adding a decoupling capacitor.'",
-   "exercise": "Write a short three-sentence LinkedIn post update or project description entry about one specific glitch you faced in a recent lab or personal hardware project (e.g., sensor drift, serial communication failure, or power drop), what caused it, and how you tested a fix.",
-   "model_answer": "While testing my EEG amplifier circuit, I noticed heavy 50Hz mains hum drowning out the weak brain signals. Using an oscilloscope, I traced the noise to unshielded probe wires. Twisting the leads and adding a simple notch filter cleared the baseline signal.",
-   "why_it_works": "It demonstrates hands-on troubleshooting using standard lab tools like an oscilloscope, showing engineering maturity rather than just listing components.",
-   "improvement_tip": "Avoid naming too many generic tools; focus on the single symptom you observed and the physical step you took to diagnose it.",
+   "topic": "Organize project photos, diagrams and code links professionally",
+   "explanation": "Recruiters looking at your LinkedIn projects need to see visual proof and clean code fast. Instead of dropping random, blurry images or messy links, structure your media section with a clear schematic or circuit diagram first, followed by a short video of the robot or BCI prototype in action, and a direct link to the specific well-documented code repository.",
+   "practical_example": "For a smart wheelchair or EEG signal acquisition project, do not just post a selfie with your breadboard. Instead, upload a neat Fritzing or hand-drawn schematic showing power and signal flow, attach a ten-second video clip of the motor responding to sensor input, and link the exact GitHub folder containing your microcontroller firmware.",
+   "exercise": "Review one of your existing LinkedIn project posts. Remove any low-quality or out-of-context photos, and add a clearly labeled system block diagram or wiring photo alongside your GitHub code link.",
+   "model_answer": "Project Media Update: 1. Attached a clear system block diagram showing how the EEG sensor communicates with the microcontroller. 2. Added a short GIF of the robot successfully navigating past an obstacle. 3. Linked the GitHub repository containing the modular C firmware.",
+   "why_it_works": "Technical hiring managers in India have limited time to scan profiles. Presenting schematics, working media, and clean code in a structured sequence immediately proves your hands-on competence in embedded systems.",
+   "improvement_tip": "Always give your uploaded images and repository folders clear names like 'motor_driver_schematic.png' rather than generic default names like 'IMG_1024.JPG'.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
-   "focus": "Day 3 focuses on the results and figures, looking at what the brain cells actually did and how the researchers displayed that data.",
-   "explanation": "Because the provided abstract is empty, I rely on general knowledge of this study. The paper's results generally show that living brain cells connected to a computer can change their electrical activity to play a simple computer game, like Pong, based on feedback signals.",
-   "limits": "Since the abstract was blank and I cannot invent specific numbers or figures, I cannot describe the exact charts or success rates from the paper.",
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (Kagan 2022)",
+   "focus": "Engineering, limits and ethics of growing living brain cells in a lab and connecting them to computer programs.",
+   "explanation": "This day looks at how scientists build these systems, what technical boundaries they face, and the moral questions raised by creating living neural networks that can process digital information.",
+   "limits": "Because the official abstract text was not provided in the metadata, this summary relies on general scientific knowledge about wetware computing and ethical discussions surrounding dish-grown neurons.",
    "check": "medium",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/j.neuron.2022.09.001",
    "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia (Hochberg 2006)",
-   "focus": "Day 3 focuses on the results and figures, looking at what the brain signals actually achieved and how the data is displayed.",
-   "explanation": "Because the abstract was empty, general knowledge indicates that this paper showed a human participant could use a brain implant to control a computer cursor, switch lights, and play simple games. The figures typically display brain cell firing patterns alongside the movement of the cursor on a screen to prove the connection works.",
-   "limits": "Since the abstract text was not provided, specific figure details and exact numerical results are based on general knowledge of the study rather than the exact text. Confidence is medium.",
-   "check": "No papers, links, dates, numbers, or job openings were invented.",
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
+   "focus": "Engineering methods for connecting brain signals to external robotic devices.",
+   "explanation": "This study looked at how brain implants could allow a person with paralysis to control external tools using thoughts alone, bridging damaged nerve pathways.",
+   "limits": "Because the abstract was missing, specific technical limits from this exact study cannot be detailed, but general brain-computer interfaces face challenges with signal stability and long-term safety.",
+   "check": "The metadata comes from Crossref, but the abstract was empty, so general knowledge was used with low confidence for specific study details.",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature04970",
    "doi_link": "https://doi.org/10.1038/nature04970",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "day": "2 of 3",
-   "topic": "How it works",
+   "day": "3 of 3",
    "project": "moveit/moveit2",
-   "language": "C++",
-   "description": "MoveIt 2 is a motion planning framework built for ROS 2, helping developers handle robot manipulation, test designs, and compare algorithms.",
-   "how_it_works_summary": "Based on the repository metadata and README details, the framework relies on branch strategies to manage development and stable releases across different ROS distributions. It uses continuous integration checks, format verification, and automated buildfarm status checks to ensure code health across various active environments.",
-   "general_knowledge_note": "In general robotics middleware like ROS 2, frameworks like this typically coordinate nodes, topics, and actions to plan paths for robot arms, avoiding obstacles in a 3D space.",
-   "code_run_claim": false,
-   "challenge": "Review the branch policy table in the README and identify which branch receives breaking changes versus the branches that only accept bug fixes.",
-   "knowledge_check": "What is the primary role of the main branch in this repository according to the branch policy?",
+   "phase": "Run it in simulation and engineering judgement",
+   "summary": "On the final day, we look at how this C++ robot motion planning framework for ROS 2 is structured for release branches and automated testing. Rather than executing the software directly, we review its continuous integration workflows, branch rules, and installation pathways to judge its readiness for use.",
+   "key_findings": [
+    "The repository uses continuous integration tools like automated formatting and build checks across multiple stable and rolling releases.",
+    "It provides clear guidelines for stable releases versus active development branches.",
+    "Installation options are separated into precompiled binary packages and building from source."
+   ],
+   "engineering_judgement": "The project demonstrates mature maintenance practices through clear branching policies, active CI badges, and structured support for various Robot Operating System distributions. This makes it a reliable candidate for robotic simulations and application development, provided the user has a compatible ROS 2 environment.",
+   "small_challenge": "Review the branching table in the project description and determine which branch you should use if you want to avoid breaking changes.",
+   "knowledge_check": "What is the primary programming language used in this repository based on the verified metadata?",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "moveit/moveit2",
@@ -212,13 +206,31 @@
   "jobs": {
    "items": [
     {
-     "title": "Electronics & RF Design Engineer, founding engineering team",
+     "title": "Software Test Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Electronics & RF Design Engineer, founding engineering team",
-     "published": "2026-12-08",
+     "location": "Remote job",
+     "published": "2026-12-09",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/founderful/electronics-rf-design-engineer-founding-engineering-team-lausanne-188314",
-     "company": "Founderful"
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "IoT Embedded Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2026-12-09",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-253370",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Supplier Development Engineer - Electronics",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich, Switzerland",
+     "published": "2026-12-09",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/supplier-development-engineer-electronics-zurich-412380",
+     "company": "Destinusgroup"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",

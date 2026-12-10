@@ -1,0 +1,240 @@
+{
+ "v": 2,
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T14:29:15.474361+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-flash-lite-latest:Extra data: line 10 column 4 (char 687); gemini-3.5-flash-lite:Extra data: line 10 column 4 (char 855); gemini-3.1-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high deman",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how unspecialized stem cells transition into diverse brain cell types through the process of differentiation.",
+   "why_it_matters": "Before we can grow functional computing networks from living tissue, we must control how basic blank-slate cells turn into specialized neurons and supporting cells.",
+   "prerequisites": [
+    "Basic awareness that living tissue is made of microscopic cells with genetic instructions."
+   ],
+   "simple_explanation": "Imagine a master blueprint copy room. Stem cells are blank paper copies that can become anything. Differentiation is the specific set of instructions that turns a blank sheet into a specialized worker, like a wiring technician (neuron) or a support crew member (glial cell).",
+   "step_by_step": [
+    "Start with pluripotent stem cells, which have the potential to turn into any cell type in the body.",
+    "Expose these cells to specific chemical cues or growth factors that act as molecular traffic signals.",
+    "The cells read these signals, turning specific genes on or off while silencing others.",
+    "As genes change, the cell slowly loses its flexibility and adopts a permanent, specialized identity like a neuron."
+   ],
+   "technical_depth": "Pluripotency is maintained by core transcription factors (such as Oct4, Sox2, and Nanog). When differentiation is triggered, these pluripotency factors are downregulated, and lineage-specific genes are sequentially activated through chromatin remodeling and DNA methylation changes.",
+   "misconceptions": [
+    "Stem cells do not randomly decide what to become; they respond strictly to localized chemical and physical signals in their environment.",
+    "Differentiation is generally a one-way street in biology; once a cell becomes a specialized neuron, it rarely reverts back to a blank stem cell on its own."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is a pluripotent stem cell?",
+     "answer": "A cell that has the potential to develop into many different cell types of the body."
+    },
+    {
+     "question": "What guides a stem cell to become a specific cell type?",
+     "answer": "Chemical signals and growth factors that turn specific genes on or off."
+    },
+    {
+     "question": "Can a fully specialized neuron easily turn back into a stem cell?",
+     "answer": "No, natural differentiation is generally a one-way process."
+    }
+   ],
+   "exercise": "Draw a simple flowchart showing a blank stem cell branching out into two different specialized paths: one becoming a neuron and the other becoming a support cell, labeling the chemical signals required for each path.",
+   "summary": "Stem cells use environmental cues and gene regulation to transition from flexible blank slates into permanent, specialized brain cells necessary for building biological computers.",
+   "next_lesson": "Day 10: Culturing techniques and maintaining living tissue in the lab.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how to extract time-domain and frequency-domain features from preprocessed brain signals to prepare them for classification.",
+   "why_it_matters": "Raw brain signals are too complex and noisy for a computer to translate directly; feature extraction distills these signals into meaningful mathematical summaries that a BCI can easily learn from.",
+   "prerequisites": [
+    "Basic understanding of digital signals (signals as a sequence of numbers over time)",
+    "Familiarity with filtering and artifact removal (cleaning data before feature extraction)"
+   ],
+   "simple_explanation": "Imagine listening to a song. You can describe it by looking at how the volume changes second by second (time domain), or you can use an equalizer to see which musical notes or pitches are loudest (frequency domain). Brain signals can be analyzed the same way to find patterns for a BCI.",
+   "step_by_step": [
+    "Step 1: Segment your continuous, cleaned EEG recording into short temporal windows (e.g., one-second chunks).",
+    "Step 2: For time-domain analysis, calculate basic statistical properties of each window, such as mean amplitude, variance, or root mean square.",
+    "Step 3: For frequency-domain analysis, apply a mathematical transform (like the Fourier Transform) to convert the time window into a spectrum of different oscillation speeds, ranging from slow delta waves to fast gamma waves.",
+    "Step 4: Combine these calculated metrics into a feature vector that represents the brain state during that specific window."
+   ],
+   "technical_depth": "Time-domain features capture amplitude fluctuations directly across time, making them computationally lightweight and fast to compute. Frequency-domain features expose the rhythmic synchronization of neural populations, commonly grouped into distinct bands (Delta: 1-4 Hz, Theta: 4-8 Hz, Alpha: 8-12 Hz, Beta: 12-30 Hz, Gamma: >30 Hz). Decoders often rely on power spectral density (PSD) estimates to track shifts in these rhythmic bands during cognitive tasks or motor imagery.",
+   "misconceptions": [
+    "Misconception: Frequency analysis requires recording for hours. Reality: Accurate frequency estimation can be done on short time windows, though shorter windows reduce frequency resolution.",
+    "Misconception: More features always mean a better BCI. Reality: Too many features can lead to overfitting, where the model learns noise instead of true brain patterns."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does a time-domain feature primarily measure?",
+     "answer": "Signal changes and statistical properties directly across time."
+    },
+    {
+     "question": "What does converting a signal to the frequency domain reveal?",
+     "answer": "The distribution of power across different oscillation speeds or rhythms."
+    },
+    {
+     "question": "Why do we typically segment continuous EEG into short windows before extracting features?",
+     "answer": "To analyze how brain states change dynamically over time rather than computing a single average for the entire recording."
+    }
+   ],
+   "exercise": "Take a short sequence of numbers representing a simulated brain signal wave. Calculate its basic time-domain variance by hand or using a simple script, and then qualitatively describe how looking at its frequency components would differ from its raw shape.",
+   "summary": "Time-domain and frequency-domain features transform raw, cleaned brain signals into compact mathematical descriptions of amplitude variations and rhythmic power distributions, forming the foundation of BCI classification.",
+   "next_lesson": "Introduction to machine learning classifiers like Support Vector Machines for BCI",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Calculating Pull-Up Resistor Values for Digital Inputs in Interviews",
+   "explanation": "Interviewers often ask how to choose a pull-up resistor for a microcontroller input connected to a button or open-drain sensor, such as an I2C line. You must balance two rules: make the resistance low enough to pull the line high quickly against stray capacitance, but high enough to avoid wasting too much battery current when the button is pressed.",
+   "practical_example": "Imagine a battery-powered BCI headset button connected to a 3.3V microcontroller pin. If you use too large a resistor, the signal rises too slowly and causes missed button presses. If you use too small a resistor, pressing the button wastes excessive current.",
+   "exercise": "Calculate the minimum safe pull-up resistor value for a 3.3V microcontroller pin connected to a momentary switch, given that the microcontroller's GPIO input can safely sink a maximum current of 3mA when the switch is pressed.",
+   "model_answer": "Using Ohm's Law (R = V / I), divide 3.3 Volts by 0.003 Amps (3mA), which equals 1,100 ohms or 1.1 kilo-ohms. Any pull-up resistor equal to or greater than this value will keep the current safely under the limit.",
+   "why_it_works": "It applies Ohm's Law directly to hardware limits, showing interviewers you can protect silicon components from overcurrent while ensuring proper logic levels.",
+   "improvement_tip": "Always mention standard commercial resistor values (like 4.7k or 10k ohms) as safer practical choices that easily satisfy minimum resistance limits.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Organize project photos, diagrams and code links professionally",
+   "explanation": "Recruiters looking at your LinkedIn projects need to see visual proof and clean code fast. Instead of dropping random, blurry images or messy links, structure your media section with a clear schematic or circuit diagram first, followed by a short video of the robot or BCI prototype in action, and a direct link to the specific well-documented code repository.",
+   "practical_example": "For a smart wheelchair or EEG signal acquisition project, do not just post a selfie with your breadboard. Instead, upload a neat Fritzing or hand-drawn schematic showing power and signal flow, attach a ten-second video clip of the motor responding to sensor input, and link the exact GitHub folder containing your microcontroller firmware.",
+   "exercise": "Review one of your existing LinkedIn project posts. Remove any low-quality or out-of-context photos, and add a clearly labeled system block diagram or wiring photo alongside your GitHub code link.",
+   "model_answer": "Project Media Update: 1. Attached a clear system block diagram showing how the EEG sensor communicates with the microcontroller. 2. Added a short GIF of the robot successfully navigating past an obstacle. 3. Linked the GitHub repository containing the modular C firmware.",
+   "why_it_works": "Technical hiring managers in India have limited time to scan profiles. Presenting schematics, working media, and clean code in a structured sequence immediately proves your hands-on competence in embedded systems.",
+   "improvement_tip": "Always give your uploaded images and repository folders clear names like 'motor_driver_schematic.png' rather than generic default names like 'IMG_1024.JPG'.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (Kagan 2022)",
+   "focus": "Engineering, limits and ethics of growing living brain cells in a lab and connecting them to computer programs.",
+   "explanation": "This day looks at how scientists build these systems, what technical boundaries they face, and the moral questions raised by creating living neural networks that can process digital information.",
+   "limits": "Because the official abstract text was not provided in the metadata, this summary relies on general scientific knowledge about wetware computing and ethical discussions surrounding dish-grown neurons.",
+   "check": "medium",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
+   "focus": "Engineering methods for connecting brain signals to external robotic devices.",
+   "explanation": "This study looked at how brain implants could allow a person with paralysis to control external tools using thoughts alone, bridging damaged nerve pathways.",
+   "limits": "Because the abstract was missing, specific technical limits from this exact study cannot be detailed, but general brain-computer interfaces face challenges with signal stability and long-term safety.",
+   "check": "The metadata comes from Crossref, but the abstract was empty, so general knowledge was used with low confidence for specific study details.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "3 of 3",
+   "project": "moveit/moveit2",
+   "phase": "Run it in simulation and engineering judgement",
+   "summary": "On the final day, we look at how this C++ robot motion planning framework for ROS 2 is structured for release branches and automated testing. Rather than executing the software directly, we review its continuous integration workflows, branch rules, and installation pathways to judge its readiness for use.",
+   "key_findings": [
+    "The repository uses continuous integration tools like automated formatting and build checks across multiple stable and rolling releases.",
+    "It provides clear guidelines for stable releases versus active development branches.",
+    "Installation options are separated into precompiled binary packages and building from source."
+   ],
+   "engineering_judgement": "The project demonstrates mature maintenance practices through clear branching policies, active CI badges, and structured support for various Robot Operating System distributions. This makes it a reliable candidate for robotic simulations and application development, provided the user has a compatible ROS 2 environment.",
+   "small_challenge": "Review the branching table in the project description and determine which branch you should use if you want to avoid breaking changes.",
+   "knowledge_check": "What is the primary programming language used in this repository based on the verified metadata?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "moveit/moveit2",
+    "html_url": "https://github.com/moveit/moveit2",
+    "description": ":robot: MoveIt for ROS 2",
+    "pushed_at": "2026-12-02T13:24:43Z",
+    "language": "C++",
+    "archived": false,
+    "license": "BSD-3-Clause"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+     "what": "AMD has purchased the robotics simulation company Robotec.ai.",
+     "who": "AMD",
+     "how": "Background (general knowledge): Simulation software allows companies to train and test robots in a virtual environment before building physical prototypes.",
+     "why": "Not stated in the source excerpt",
+     "limits": "Not stated in the source excerpt",
+     "learn": "This follows AMD's previous acquisition of World Labs.",
+     "title": "AMD acquires robotics simulation developer Robotec.ai",
+     "published": "2026-12-08",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+     "what": "Motional has resumed using autonomous robotaxis without human safety drivers on the Las Vegas Strip.",
+     "who": "Motional and Uber",
+     "how": "The company stopped commercial use to rewrite its autonomous software.",
+     "why": "To advance their driverless transport services.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The company previously paused operations to improve its self-driving technology.",
+     "title": "Inside Motional\u2019s road to driverless robotaxis with Uber",
+     "published": "2026-12-08",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Industry view",
+     "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+     "what": "Russian authorities are requiring data center operators to protect their facilities against potential drone strikes.",
+     "who": "Russian data center operators",
+     "how": "Operators must move facilities underground or construct reinforced buildings.",
+     "why": "Recent drone strikes caused operational disruptions and took major facilities offline.",
+     "limits": "Operators have a one-year deadline to comply with the new security regulations.",
+     "learn": "Critical infrastructure is increasingly vulnerable to aerial drone threats.",
+     "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+     "published": "2026-12-08",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Software Test Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Remote job",
+     "published": "2026-12-09",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "IoT Embedded Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2026-12-09",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-253370",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Supplier Development Engineer - Electronics",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich, Switzerland",
+     "published": "2026-12-09",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/supplier-development-engineer-electronics-zurich-412380",
+     "company": "Destinusgroup"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
