@@ -1,0 +1,248 @@
+{
+ "v": 2,
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T16:04:24.257742+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "failed (kept previous): gemini-flash-lite-latest:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-flash-lite-latest:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high ",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-3.5-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-3.5-flash-lite:Extra data: line 10 column 4 (char 904); gemini-flash-lite-latest:Extra data: line 10 column 4 (char",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand the step-by-step physical and chemical process of how scientists grow cerebral organoids inside specialized laboratory incubators.",
+   "why_it_matters": "Growing living brain tissue outside the human body requires mimicking the womb's exact physical support systems, chemistry, and nutrition so that blank-slate cells can self-organize into structured, three-dimensional mini-brains.",
+   "prerequisites": [
+    "Basic knowledge of stem cells as adaptable blank slates.",
+    "Familiarity with how cells require liquid nutrients and stable temperatures to survive."
+   ],
+   "simple_explanation": "Growing a cerebral organoid is a bit like baking a very delicate, living cake from scratch. Scientists start with a small clump of stem cells placed inside a special liquid broth packed with vitamins, proteins, and minerals. Instead of letting the cells spread flat on a glass dish, researchers place them in tiny spinning jars or special gels. Because cells naturally want to stick together and form layers, they clump into 3D spheres. By adding specific chemical signals to the broth at precise times, scientists gently guide these spheres to fold and grow into structures that resemble early brain regions.",
+   "step_by_step": [
+    "Step 1: Cell preparation. Pluripotent stem cells are thawed and checked for health.",
+    "Step 2: Aggregation. Cells are placed in round-bottom wells or spinning bioreactors so they cluster into tiny free-floating balls.",
+    "Step 3: Embedding. The cell clusters are mixed into a liquid protein matrix (like Matrigel) that hardens into a gel scaffold, giving the cells physical support to push against as they grow.",
+    "Step 4: Feeding and maintenance. The developing tissue is moved to a rotating flask called a bioreactor. The spinning liquid continuously washes over the organoid, delivering fresh oxygen and nutrients while washing away waste.",
+    "Step 5: Directed differentiation. Scientists add specific growth factors to the liquid over several weeks to encourage the cells to multiply and specialize into various types of brain tissue."
+   ],
+   "technical_depth": "Cerebral organoid generation relies heavily on neuroectodermal induction without exogenous patterning factors for unguided protocols, or with specific dual SMAD inhibitors (like SB431542 and noggin) to suppress non-neural cell fates. The extracellular matrix hydrogel mimics the embryonic basal lamina. A major physical limitation is passive diffusion: oxygen and nutrients can only travel about 200 to 400 micrometers through water, which means the center of large organoids often dies or forms a necrotic core unless continuous perfusion, shaking bioreactors, or engineered vascular-like channels are introduced.",
+   "misconceptions": [
+    "Misconception: Scientists inject a thought or memory into the organoid to make it grow.\nReality: Organoids grow entirely through self-organization, driven by the biological programming encoded in their DNA and guided only by chemical signals in their environment.",
+    "Misconception: Organoids are grown in a replica of a human skull.\nReality: They are grown in transparent plastic laboratory dishes, tubes, and glass bioreactors filled with liquid nutrient broth."
+   ],
+   "knowledge_check": [
+    {
+     "question": "Why are organoids grown in 3D shapes instead of flat layers on a flat dish?",
+     "answer": "Three-dimensional growth allows cells to interact, stack, and fold more like they would in a real developing brain."
+    },
+    {
+     "question": "What is the purpose of a spinning bioreactor?",
+     "answer": "It keeps the liquid nutrient broth moving so oxygen and food reach the tissue while waste is washed away."
+    },
+    {
+     "question": "What is a major physical limitation regarding the size of growing organoids?",
+     "answer": "Nutrients and oxygen can only diffuse a short distance through tissue, causing inner cell death if the organoid gets too large without fluid circulation."
+    }
+   ],
+   "exercise": "Draw a simple four-step flowchart showing the journey from a loose stem cell to a floating 3D organoid inside a spinning bioreactor, labeling where food goes in and waste comes out.",
+   "summary": "Growing cerebral organoids involves using liquid broths, protective gel scaffolds, and spinning bioreactors to give stem cells the physical support and chemical cues they need to self-assemble into 3D living tissue.",
+   "next_lesson": "Day 11: Supplying oxygen and nutrients: addressing the limits of diffusion.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how to extract time-domain and frequency-domain features from preprocessed brain signals to prepare them for classification.",
+   "why_it_matters": "Raw brain signals are too complex and noisy for a computer to translate directly; feature extraction distills these signals into meaningful mathematical summaries that a BCI can easily learn from.",
+   "prerequisites": [
+    "Basic understanding of digital signals (signals as a sequence of numbers over time)",
+    "Familiarity with filtering and artifact removal (cleaning data before feature extraction)"
+   ],
+   "simple_explanation": "Imagine listening to a song. You can describe it by looking at how the volume changes second by second (time domain), or you can use an equalizer to see which musical notes or pitches are loudest (frequency domain). Brain signals can be analyzed the same way to find patterns for a BCI.",
+   "step_by_step": [
+    "Step 1: Segment your continuous, cleaned EEG recording into short temporal windows (e.g., one-second chunks).",
+    "Step 2: For time-domain analysis, calculate basic statistical properties of each window, such as mean amplitude, variance, or root mean square.",
+    "Step 3: For frequency-domain analysis, apply a mathematical transform (like the Fourier Transform) to convert the time window into a spectrum of different oscillation speeds, ranging from slow delta waves to fast gamma waves.",
+    "Step 4: Combine these calculated metrics into a feature vector that represents the brain state during that specific window."
+   ],
+   "technical_depth": "Time-domain features capture amplitude fluctuations directly across time, making them computationally lightweight and fast to compute. Frequency-domain features expose the rhythmic synchronization of neural populations, commonly grouped into distinct bands (Delta: 1-4 Hz, Theta: 4-8 Hz, Alpha: 8-12 Hz, Beta: 12-30 Hz, Gamma: >30 Hz). Decoders often rely on power spectral density (PSD) estimates to track shifts in these rhythmic bands during cognitive tasks or motor imagery.",
+   "misconceptions": [
+    "Misconception: Frequency analysis requires recording for hours. Reality: Accurate frequency estimation can be done on short time windows, though shorter windows reduce frequency resolution.",
+    "Misconception: More features always mean a better BCI. Reality: Too many features can lead to overfitting, where the model learns noise instead of true brain patterns."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does a time-domain feature primarily measure?",
+     "answer": "Signal changes and statistical properties directly across time."
+    },
+    {
+     "question": "What does converting a signal to the frequency domain reveal?",
+     "answer": "The distribution of power across different oscillation speeds or rhythms."
+    },
+    {
+     "question": "Why do we typically segment continuous EEG into short windows before extracting features?",
+     "answer": "To analyze how brain states change dynamically over time rather than computing a single average for the entire recording."
+    }
+   ],
+   "exercise": "Take a short sequence of numbers representing a simulated brain signal wave. Calculate its basic time-domain variance by hand or using a simple script, and then qualitatively describe how looking at its frequency components would differ from its raw shape.",
+   "summary": "Time-domain and frequency-domain features transform raw, cleaned brain signals into compact mathematical descriptions of amplitude variations and rhythmic power distributions, forming the foundation of BCI classification.",
+   "next_lesson": "Introduction to machine learning classifiers like Support Vector Machines for BCI",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "C programming exercise: Managing motor status flags and configuration with structs and bitwise masks",
+   "explanation": "In robotics and embedded firmware, you often need to store a collection of sensor values or motor states efficiently. Instead of using separate variables for every single switch or status flag, you can group related variables into a struct and use bitwise masks to pack multiple binary states into a single integer byte. This saves memory and matches how microcontroller hardware registers work.",
+   "practical_example": "Imagine programming a mobile robot controller where a single byte holds eight individual error flags, such as battery low, wheel stall, or obstacle detected. Using bitwise AND (&) and OR (|) lets you check or change a specific flag without disturbing the others.",
+   "exercise": "Write a C struct named 'RobotStatus' containing an 8-bit integer called 'flags' and a 16-bit integer array called 'motorSpeeds' with space for two motors. Then, write a small code snippet to turn on the bit representing a 'battery low' warning using the bitwise OR assignment operator (|=).",
+   "model_answer": "struct RobotStatus { uint8_t flags; uint16_t motorSpeeds[2]; }; #define BATTERY_LOW_FLAG (1 << 0) struct RobotStatus myRobot; myRobot.flags |= BATTERY_LOW_FLAG;",
+   "why_it_works": "The shift operator '1 << 0' creates a mask with a 1 in the first bit position. Combining this with the assignment operator '|=' ensures that only that specific bit is turned on, leaving all other status flags untouched.",
+   "improvement_tip": "Always define descriptive names or macros for your bit positions instead of raw numbers like '1 << 3' so your code remains easy to read during debugging.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Find relevant keywords in an embedded internship description",
+   "explanation": "Recruiters and automated hiring systems scan LinkedIn profiles for specific technical terms found in actual job posts. For robotics, BCI, and embedded systems roles, you want to identify repeated terms like RTOS, I2C, SPI, or EEG signal processing in target internship posts and place them naturally into your profile sections.",
+   "practical_example": "If an internship posting for an embedded firmware role in Bengaluru mentions STM32, FreeRTOS, and UART multiple times, those are your target keywords. You locate them by reading the requirements section rather than guessing what tools matter.",
+   "exercise": "Find a real, current internship listing in robotics or embedded systems in India, highlight three technical terms repeated in the requirements, and decide which specific project on your profile proves your experience with each term.",
+   "model_answer": "Target internship requires: STM32, UART communication, and sensor calibration. I will add these exact terms to my profile project description where I built a wheeled robot using an STM32 microcontroller and configured UART for sensor data logging.",
+   "why_it_works": "Using the exact terminology from job descriptions helps your profile appear in recruiter searches while showing you understand industry-standard tool names.",
+   "improvement_tip": "Never copy-paste a wall of keywords into your skills section blindly; always tie each keyword to a real project or lab work you can explain.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "Connecting lab-grown human and mouse brain cells to a computer simulation to see if they can learn to play a simple virtual game like Pong.",
+   "explanation": "Researchers hooked up living brain cells to a computer program that sent them electrical signals representing the ball's position. Over time, the neurons adapted their activity to better predict and respond to the game, showing a basic ability to learn and change based on feedback.",
+   "limits": "The abstract for this paper was missing from the database, so this explanation is based on general scientific knowledge of the study and should be verified. Living cells in a dish are very simple compared to a full brain, and calling this 'sentience' is still heavily debated by scientists.",
+   "check": {
+    "question_1": "Did the researchers connect living brain cells to a computer simulation?",
+    "question_2": "Did the cells show signs of learning by changing how they responded to signals over time?",
+    "question_3": "Is the idea that these cells are truly 'sentient' still a subject of scientific debate?",
+    "confidence": "medium"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "5 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia (Hochberg 2006)",
+   "focus": "Testing if brain signals from a paralyzed person can control a computer screen and external devices.",
+   "explanation": "Because the abstract was missing in the metadata, general knowledge indicates this study placed a small sensor in the brain of a person who could not move their limbs. The person learned to use brain activity to move a computer cursor, check email, and operate simple robotic items.",
+   "limits": "Since the specific abstract text was unavailable, exact participant details and numbers from this specific paper are not included here to prevent guessing.",
+   "check": {
+    "question_1": "What main goal did this study test?",
+    "answer_1": "Whether brain signals could be translated into computer or robotic controls for a person with paralysis.",
+    "question_2": "Where did the brain signals come from?",
+    "answer_2": "A small sensor implanted in the motor area of the brain.",
+    "question_3": "What was a key limitation noted for this response?",
+    "answer_3": "Exact numerical results and participant details could not be verified without the abstract text, so general concepts were used instead.",
+    "confidence": "high"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "5 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "project_name": "ros-navigation/navigation2",
+   "summary": "This repository hosts the Navigation 2 framework for ROS 2, primarily written in C++. It helps robots move safely and autonomously from point A to point B.",
+   "key_details": {
+    "description": "ROS 2 Navigation Framework and System",
+    "primary_language": "C++",
+    "active_status": "Not archived, updated recently",
+    "resources": "Provides links to documentation, setup guides, tutorials, plugin lists, and a community Slack."
+   },
+   "sponsor_highlights": "Supported by organizations like Open Navigation LLC, Dexory, Nvidia, AMD, Polymath Robotics, Stereolabs, 3Laws Robotics, and Staer.",
+   "beginner_challenge": "Explore the official documentation site linked in the README to find out what hardware requirements or setup prerequisites are needed to run Nav2.",
+   "knowledge_check": "What is the primary programming language used in this repository?",
+   "knowledge_check_answer": "C++",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-10T22:59:53Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+     "what": "AMD has purchased the robotics simulation company Robotec.ai.",
+     "who": "AMD",
+     "how": "Background (general knowledge): Simulation software allows companies to train and test robots in a virtual environment before building physical prototypes.",
+     "why": "Not stated in the source excerpt",
+     "limits": "Not stated in the source excerpt",
+     "learn": "This follows AMD's previous acquisition of World Labs.",
+     "title": "AMD acquires robotics simulation developer Robotec.ai",
+     "published": "2026-12-08",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+     "what": "Motional has resumed using autonomous robotaxis without human safety drivers on the Las Vegas Strip.",
+     "who": "Motional and Uber",
+     "how": "The company stopped commercial use to rewrite its autonomous software.",
+     "why": "To advance their driverless transport services.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The company previously paused operations to improve its self-driving technology.",
+     "title": "Inside Motional\u2019s road to driverless robotaxis with Uber",
+     "published": "2026-12-08",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Industry view",
+     "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+     "what": "Russian authorities are requiring data center operators to protect their facilities against potential drone strikes.",
+     "who": "Russian data center operators",
+     "how": "Operators must move facilities underground or construct reinforced buildings.",
+     "why": "Recent drone strikes caused operational disruptions and took major facilities offline.",
+     "limits": "Operators have a one-year deadline to comply with the new security regulations.",
+     "learn": "Critical infrastructure is increasingly vulnerable to aerial drone threats.",
+     "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
+     "published": "2026-12-08",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Cloud Systems Engineer (f/m/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-10",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/ventoo-ag/cloud-systems-engineer-zurich-134629",
+     "company": "Ventoo AG"
+    },
+    {
+     "title": "Automation Engineer / Elektrotechniker Anlagenbau (100%) Nr. MW",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Altdorf",
+     "published": "2026-12-10",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/automation-engineer-elektrotechniker-anlagenbau-100-nr-mw-altdorf-188149",
+     "company": "Excellent Go4"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

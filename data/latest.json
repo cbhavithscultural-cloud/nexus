@@ -1,54 +1,56 @@
 {
  "v": 2,
- "date": "2026-12-10",
- "generated_at": "2026-12-10T16:02:18.453968+05:30",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T16:04:24.257742+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "failed (kept previous): gemini-flash-lite-latest:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-flash-lite-latest:Extra data: line 10 column 4 (char 832); gemini-3.5-flash-lite:Extra data: line 10 column 4 (c",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "failed (kept previous): gemini-flash-lite-latest:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-flash-lite-latest:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high ",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-3.5-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-3.5-flash-lite:Extra data: line 10 column 4 (char 904); gemini-flash-lite-latest:Extra data: line 10 column 4 (char",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how unspecialized stem cells transition into diverse brain cell types through the process of differentiation.",
-   "why_it_matters": "Before we can grow functional computing networks from living tissue, we must control how basic blank-slate cells turn into specialized neurons and supporting cells.",
+   "objective": "Understand the step-by-step physical and chemical process of how scientists grow cerebral organoids inside specialized laboratory incubators.",
+   "why_it_matters": "Growing living brain tissue outside the human body requires mimicking the womb's exact physical support systems, chemistry, and nutrition so that blank-slate cells can self-organize into structured, three-dimensional mini-brains.",
    "prerequisites": [
-    "Basic awareness that living tissue is made of microscopic cells with genetic instructions."
+    "Basic knowledge of stem cells as adaptable blank slates.",
+    "Familiarity with how cells require liquid nutrients and stable temperatures to survive."
    ],
-   "simple_explanation": "Imagine a master blueprint copy room. Stem cells are blank paper copies that can become anything. Differentiation is the specific set of instructions that turns a blank sheet into a specialized worker, like a wiring technician (neuron) or a support crew member (glial cell).",
+   "simple_explanation": "Growing a cerebral organoid is a bit like baking a very delicate, living cake from scratch. Scientists start with a small clump of stem cells placed inside a special liquid broth packed with vitamins, proteins, and minerals. Instead of letting the cells spread flat on a glass dish, researchers place them in tiny spinning jars or special gels. Because cells naturally want to stick together and form layers, they clump into 3D spheres. By adding specific chemical signals to the broth at precise times, scientists gently guide these spheres to fold and grow into structures that resemble early brain regions.",
    "step_by_step": [
-    "Start with pluripotent stem cells, which have the potential to turn into any cell type in the body.",
-    "Expose these cells to specific chemical cues or growth factors that act as molecular traffic signals.",
-    "The cells read these signals, turning specific genes on or off while silencing others.",
-    "As genes change, the cell slowly loses its flexibility and adopts a permanent, specialized identity like a neuron."
+    "Step 1: Cell preparation. Pluripotent stem cells are thawed and checked for health.",
+    "Step 2: Aggregation. Cells are placed in round-bottom wells or spinning bioreactors so they cluster into tiny free-floating balls.",
+    "Step 3: Embedding. The cell clusters are mixed into a liquid protein matrix (like Matrigel) that hardens into a gel scaffold, giving the cells physical support to push against as they grow.",
+    "Step 4: Feeding and maintenance. The developing tissue is moved to a rotating flask called a bioreactor. The spinning liquid continuously washes over the organoid, delivering fresh oxygen and nutrients while washing away waste.",
+    "Step 5: Directed differentiation. Scientists add specific growth factors to the liquid over several weeks to encourage the cells to multiply and specialize into various types of brain tissue."
    ],
-   "technical_depth": "Pluripotency is maintained by core transcription factors (such as Oct4, Sox2, and Nanog). When differentiation is triggered, these pluripotency factors are downregulated, and lineage-specific genes are sequentially activated through chromatin remodeling and DNA methylation changes.",
+   "technical_depth": "Cerebral organoid generation relies heavily on neuroectodermal induction without exogenous patterning factors for unguided protocols, or with specific dual SMAD inhibitors (like SB431542 and noggin) to suppress non-neural cell fates. The extracellular matrix hydrogel mimics the embryonic basal lamina. A major physical limitation is passive diffusion: oxygen and nutrients can only travel about 200 to 400 micrometers through water, which means the center of large organoids often dies or forms a necrotic core unless continuous perfusion, shaking bioreactors, or engineered vascular-like channels are introduced.",
    "misconceptions": [
-    "Stem cells do not randomly decide what to become; they respond strictly to localized chemical and physical signals in their environment.",
-    "Differentiation is generally a one-way street in biology; once a cell becomes a specialized neuron, it rarely reverts back to a blank stem cell on its own."
+    "Misconception: Scientists inject a thought or memory into the organoid to make it grow.\nReality: Organoids grow entirely through self-organization, driven by the biological programming encoded in their DNA and guided only by chemical signals in their environment.",
+    "Misconception: Organoids are grown in a replica of a human skull.\nReality: They are grown in transparent plastic laboratory dishes, tubes, and glass bioreactors filled with liquid nutrient broth."
    ],
    "knowledge_check": [
     {
-     "question": "What is a pluripotent stem cell?",
-     "answer": "A cell that has the potential to develop into many different cell types of the body."
+     "question": "Why are organoids grown in 3D shapes instead of flat layers on a flat dish?",
+     "answer": "Three-dimensional growth allows cells to interact, stack, and fold more like they would in a real developing brain."
     },
     {
-     "question": "What guides a stem cell to become a specific cell type?",
-     "answer": "Chemical signals and growth factors that turn specific genes on or off."
+     "question": "What is the purpose of a spinning bioreactor?",
+     "answer": "It keeps the liquid nutrient broth moving so oxygen and food reach the tissue while waste is washed away."
     },
     {
-     "question": "Can a fully specialized neuron easily turn back into a stem cell?",
-     "answer": "No, natural differentiation is generally a one-way process."
+     "question": "What is a major physical limitation regarding the size of growing organoids?",
+     "answer": "Nutrients and oxygen can only diffuse a short distance through tissue, causing inner cell death if the organoid gets too large without fluid circulation."
     }
    ],
-   "exercise": "Draw a simple flowchart showing a blank stem cell branching out into two different specialized paths: one becoming a neuron and the other becoming a support cell, labeling the chemical signals required for each path.",
-   "summary": "Stem cells use environmental cues and gene regulation to transition from flexible blank slates into permanent, specialized brain cells necessary for building biological computers.",
-   "next_lesson": "Day 10: Culturing techniques and maintaining living tissue in the lab.",
+   "exercise": "Draw a simple four-step flowchart showing the journey from a loose stem cell to a floating 3D organoid inside a spinning bioreactor, labeling where food goes in and waste comes out.",
+   "summary": "Growing cerebral organoids involves using liquid broths, protective gel scaffolds, and spinning bioreactors to give stem cells the physical support and chemical cues they need to self-assemble into 3D living tissue.",
+   "next_lesson": "Day 11: Supplying oxygen and nutrients: addressing the limits of diffusion.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
@@ -90,71 +92,86 @@
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Calculating Pull-Up Resistor Values for Digital Inputs in Interviews",
-   "explanation": "Interviewers often ask how to choose a pull-up resistor for a microcontroller input connected to a button or open-drain sensor, such as an I2C line. You must balance two rules: make the resistance low enough to pull the line high quickly against stray capacitance, but high enough to avoid wasting too much battery current when the button is pressed.",
-   "practical_example": "Imagine a battery-powered BCI headset button connected to a 3.3V microcontroller pin. If you use too large a resistor, the signal rises too slowly and causes missed button presses. If you use too small a resistor, pressing the button wastes excessive current.",
-   "exercise": "Calculate the minimum safe pull-up resistor value for a 3.3V microcontroller pin connected to a momentary switch, given that the microcontroller's GPIO input can safely sink a maximum current of 3mA when the switch is pressed.",
-   "model_answer": "Using Ohm's Law (R = V / I), divide 3.3 Volts by 0.003 Amps (3mA), which equals 1,100 ohms or 1.1 kilo-ohms. Any pull-up resistor equal to or greater than this value will keep the current safely under the limit.",
-   "why_it_works": "It applies Ohm's Law directly to hardware limits, showing interviewers you can protect silicon components from overcurrent while ensuring proper logic levels.",
-   "improvement_tip": "Always mention standard commercial resistor values (like 4.7k or 10k ohms) as safer practical choices that easily satisfy minimum resistance limits.",
+   "topic": "C programming exercise: Managing motor status flags and configuration with structs and bitwise masks",
+   "explanation": "In robotics and embedded firmware, you often need to store a collection of sensor values or motor states efficiently. Instead of using separate variables for every single switch or status flag, you can group related variables into a struct and use bitwise masks to pack multiple binary states into a single integer byte. This saves memory and matches how microcontroller hardware registers work.",
+   "practical_example": "Imagine programming a mobile robot controller where a single byte holds eight individual error flags, such as battery low, wheel stall, or obstacle detected. Using bitwise AND (&) and OR (|) lets you check or change a specific flag without disturbing the others.",
+   "exercise": "Write a C struct named 'RobotStatus' containing an 8-bit integer called 'flags' and a 16-bit integer array called 'motorSpeeds' with space for two motors. Then, write a small code snippet to turn on the bit representing a 'battery low' warning using the bitwise OR assignment operator (|=).",
+   "model_answer": "struct RobotStatus { uint8_t flags; uint16_t motorSpeeds[2]; }; #define BATTERY_LOW_FLAG (1 << 0) struct RobotStatus myRobot; myRobot.flags |= BATTERY_LOW_FLAG;",
+   "why_it_works": "The shift operator '1 << 0' creates a mask with a 1 in the first bit position. Combining this with the assignment operator '|=' ensures that only that specific bit is turned on, leaving all other status flags untouched.",
+   "improvement_tip": "Always define descriptive names or macros for your bit positions instead of raw numbers like '1 << 3' so your code remains easy to read during debugging.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Organize project photos, diagrams and code links professionally",
-   "explanation": "Recruiters looking at your LinkedIn projects need to see visual proof and clean code fast. Instead of dropping random, blurry images or messy links, structure your media section with a clear schematic or circuit diagram first, followed by a short video of the robot or BCI prototype in action, and a direct link to the specific well-documented code repository.",
-   "practical_example": "For a smart wheelchair or EEG signal acquisition project, do not just post a selfie with your breadboard. Instead, upload a neat Fritzing or hand-drawn schematic showing power and signal flow, attach a ten-second video clip of the motor responding to sensor input, and link the exact GitHub folder containing your microcontroller firmware.",
-   "exercise": "Review one of your existing LinkedIn project posts. Remove any low-quality or out-of-context photos, and add a clearly labeled system block diagram or wiring photo alongside your GitHub code link.",
-   "model_answer": "Project Media Update: 1. Attached a clear system block diagram showing how the EEG sensor communicates with the microcontroller. 2. Added a short GIF of the robot successfully navigating past an obstacle. 3. Linked the GitHub repository containing the modular C firmware.",
-   "why_it_works": "Technical hiring managers in India have limited time to scan profiles. Presenting schematics, working media, and clean code in a structured sequence immediately proves your hands-on competence in embedded systems.",
-   "improvement_tip": "Always give your uploaded images and repository folders clear names like 'motor_driver_schematic.png' rather than generic default names like 'IMG_1024.JPG'.",
+   "topic": "Find relevant keywords in an embedded internship description",
+   "explanation": "Recruiters and automated hiring systems scan LinkedIn profiles for specific technical terms found in actual job posts. For robotics, BCI, and embedded systems roles, you want to identify repeated terms like RTOS, I2C, SPI, or EEG signal processing in target internship posts and place them naturally into your profile sections.",
+   "practical_example": "If an internship posting for an embedded firmware role in Bengaluru mentions STM32, FreeRTOS, and UART multiple times, those are your target keywords. You locate them by reading the requirements section rather than guessing what tools matter.",
+   "exercise": "Find a real, current internship listing in robotics or embedded systems in India, highlight three technical terms repeated in the requirements, and decide which specific project on your profile proves your experience with each term.",
+   "model_answer": "Target internship requires: STM32, UART communication, and sensor calibration. I will add these exact terms to my profile project description where I built a wheeled robot using an STM32 microcontroller and configured UART for sensor data logging.",
+   "why_it_works": "Using the exact terminology from job descriptions helps your profile appear in recruiter searches while showing you understand industry-standard tool names.",
+   "improvement_tip": "Never copy-paste a wall of keywords into your skills section blindly; always tie each keyword to a real project or lab work you can explain.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (Kagan 2022)",
-   "focus": "Engineering, limits and ethics of growing living brain cells in a lab and connecting them to computer programs.",
-   "explanation": "This day looks at how scientists build these systems, what technical boundaries they face, and the moral questions raised by creating living neural networks that can process digital information.",
-   "limits": "Because the official abstract text was not provided in the metadata, this summary relies on general scientific knowledge about wetware computing and ethical discussions surrounding dish-grown neurons.",
-   "check": "medium",
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "Connecting lab-grown human and mouse brain cells to a computer simulation to see if they can learn to play a simple virtual game like Pong.",
+   "explanation": "Researchers hooked up living brain cells to a computer program that sent them electrical signals representing the ball's position. Over time, the neurons adapted their activity to better predict and respond to the game, showing a basic ability to learn and change based on feedback.",
+   "limits": "The abstract for this paper was missing from the database, so this explanation is based on general scientific knowledge of the study and should be verified. Living cells in a dish are very simple compared to a full brain, and calling this 'sentience' is still heavily debated by scientists.",
+   "check": {
+    "question_1": "Did the researchers connect living brain cells to a computer simulation?",
+    "question_2": "Did the cells show signs of learning by changing how they responded to signals over time?",
+    "question_3": "Is the idea that these cells are truly 'sentient' still a subject of scientific debate?",
+    "confidence": "medium"
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/j.neuron.2022.09.001",
    "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
-   "day": "4 of 5",
+   "day": "5 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
-   "focus": "Engineering methods for connecting brain signals to external robotic devices.",
-   "explanation": "This study looked at how brain implants could allow a person with paralysis to control external tools using thoughts alone, bridging damaged nerve pathways.",
-   "limits": "Because the abstract was missing, specific technical limits from this exact study cannot be detailed, but general brain-computer interfaces face challenges with signal stability and long-term safety.",
-   "check": "The metadata comes from Crossref, but the abstract was empty, so general knowledge was used with low confidence for specific study details.",
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia (Hochberg 2006)",
+   "focus": "Testing if brain signals from a paralyzed person can control a computer screen and external devices.",
+   "explanation": "Because the abstract was missing in the metadata, general knowledge indicates this study placed a small sensor in the brain of a person who could not move their limbs. The person learned to use brain activity to move a computer cursor, check email, and operate simple robotic items.",
+   "limits": "Since the specific abstract text was unavailable, exact participant details and numbers from this specific paper are not included here to prevent guessing.",
+   "check": {
+    "question_1": "What main goal did this study test?",
+    "answer_1": "Whether brain signals could be translated into computer or robotic controls for a person with paralysis.",
+    "question_2": "Where did the brain signals come from?",
+    "answer_2": "A small sensor implanted in the motor area of the brain.",
+    "question_3": "What was a key limitation noted for this response?",
+    "answer_3": "Exact numerical results and participant details could not be verified without the abstract text, so general concepts were used instead.",
+    "confidence": "high"
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature04970",
    "doi_link": "https://doi.org/10.1038/nature04970",
-   "day": "4 of 5",
+   "day": "5 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "day": "3 of 3",
-   "project": "moveit/moveit2",
-   "phase": "Run it in simulation and engineering judgement",
-   "summary": "On the final day, we look at how this C++ robot motion planning framework for ROS 2 is structured for release branches and automated testing. Rather than executing the software directly, we review its continuous integration workflows, branch rules, and installation pathways to judge its readiness for use.",
-   "key_findings": [
-    "The repository uses continuous integration tools like automated formatting and build checks across multiple stable and rolling releases.",
-    "It provides clear guidelines for stable releases versus active development branches.",
-    "Installation options are separated into precompiled binary packages and building from source."
-   ],
-   "engineering_judgement": "The project demonstrates mature maintenance practices through clear branching policies, active CI badges, and structured support for various Robot Operating System distributions. This makes it a reliable candidate for robotic simulations and application development, provided the user has a compatible ROS 2 environment.",
-   "small_challenge": "Review the branching table in the project description and determine which branch you should use if you want to avoid breaking changes.",
-   "knowledge_check": "What is the primary programming language used in this repository based on the verified metadata?",
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "project_name": "ros-navigation/navigation2",
+   "summary": "This repository hosts the Navigation 2 framework for ROS 2, primarily written in C++. It helps robots move safely and autonomously from point A to point B.",
+   "key_details": {
+    "description": "ROS 2 Navigation Framework and System",
+    "primary_language": "C++",
+    "active_status": "Not archived, updated recently",
+    "resources": "Provides links to documentation, setup guides, tutorials, plugin lists, and a community Slack."
+   },
+   "sponsor_highlights": "Supported by organizations like Open Navigation LLC, Dexory, Nvidia, AMD, Polymath Robotics, Stereolabs, 3Laws Robotics, and Staer.",
+   "beginner_challenge": "Explore the official documentation site linked in the README to find out what hardware requirements or setup prerequisites are needed to run Nav2.",
+   "knowledge_check": "What is the primary programming language used in this repository?",
+   "knowledge_check_answer": "C++",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
-    "full_name": "moveit/moveit2",
-    "html_url": "https://github.com/moveit/moveit2",
-    "description": ":robot: MoveIt for ROS 2",
-    "pushed_at": "2026-12-02T13:24:43Z",
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-10T22:59:53Z",
     "language": "C++",
     "archived": false,
-    "license": "BSD-3-Clause"
+    "license": "NOASSERTION"
    }
   },
   "news": {
@@ -206,31 +223,22 @@
   "jobs": {
    "items": [
     {
-     "title": "Software Test Engineer",
+     "title": "Cloud Systems Engineer (f/m/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Remote job",
-     "published": "2026-12-09",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-10",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135",
-     "company": "SwissPeak Partners GmbH"
+     "url": "https://www.arbeitnow.ch/jobs/companies/ventoo-ag/cloud-systems-engineer-zurich-134629",
+     "company": "Ventoo AG"
     },
     {
-     "title": "IoT Embedded Systems Engineer",
+     "title": "Automation Engineer / Elektrotechniker Anlagenbau (100%) Nr. MW",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Bern, Berne, Switzerland",
-     "published": "2026-12-09",
+     "location": "Altdorf",
+     "published": "2026-12-10",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-253370",
-     "company": "SwissPeak Partners GmbH"
-    },
-    {
-     "title": "Supplier Development Engineer - Electronics",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich, Switzerland",
-     "published": "2026-12-09",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/destinusgroup/supplier-development-engineer-electronics-zurich-412380",
-     "company": "Destinusgroup"
+     "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/automation-engineer-elektrotechniker-anlagenbau-100-nr-mw-altdorf-188149",
+     "company": "Excellent Go4"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
