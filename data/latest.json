@@ -1,17 +1,17 @@
 {
  "v": 2,
  "date": "2026-12-11",
- "generated_at": "2026-12-11T16:04:24.257742+05:30",
+ "generated_at": "2026-12-11T17:07:39.962186+05:30",
  "status": {
-  "oi_lesson": "ok",
-  "bci_lesson": "failed (kept previous): gemini-flash-lite-latest:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-flash-lite-latest:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high ",
-  "internship": "ok",
-  "linkedin": "ok",
-  "oi_paper": "ok",
-  "bci_paper": "ok",
-  "github": "ok",
-  "news": "failed (kept previous): gemini-3.5-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-3.5-flash-lite:Extra data: line 10 column 4 (char 904); gemini-flash-lite-latest:Extra data: line 10 column 4 (char",
-  "jobs": "ok"
+  "oi_lesson": "ok (reused from today's successful run)",
+  "bci_lesson": "ok",
+  "internship": "ok (reused from today's successful run)",
+  "linkedin": "ok (reused from today's successful run)",
+  "oi_paper": "ok (reused from today's successful run)",
+  "bci_paper": "ok (reused from today's successful run)",
+  "github": "ok (reused from today's successful run)",
+  "news": "ok",
+  "jobs": "ok (reused from today's successful run)"
  },
  "sections": {
   "oi_lesson": {
@@ -54,41 +54,47 @@
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how to extract time-domain and frequency-domain features from preprocessed brain signals to prepare them for classification.",
-   "why_it_matters": "Raw brain signals are too complex and noisy for a computer to translate directly; feature extraction distills these signals into meaningful mathematical summaries that a BCI can easily learn from.",
+   "objective": "Understand how the Fourier transform breaks down a complex brainwave into its separate underlying frequencies, building intuition for frequency-domain analysis in BCIs.",
+   "why_it_matters": "While raw EEG looks like a messy, overlapping wave over time, our brains think and react using specific rhythmic speeds. Converting signals to frequencies lets a BCI easily spot whether you are relaxed or concentrating.",
    "prerequisites": [
-    "Basic understanding of digital signals (signals as a sequence of numbers over time)",
-    "Familiarity with filtering and artifact removal (cleaning data before feature extraction)"
+    "Basic understanding of time-domain EEG waveforms showing voltage changes over time",
+    "Familiarity with wave concepts like frequency (speed) and amplitude (height)"
    ],
-   "simple_explanation": "Imagine listening to a song. You can describe it by looking at how the volume changes second by second (time domain), or you can use an equalizer to see which musical notes or pitches are loudest (frequency domain). Brain signals can be analyzed the same way to find patterns for a BCI.",
+   "simple_explanation": "Imagine listening to a complex musical chord played on a piano. To your ear, it sounds like one combined wall of sound. The Fourier transform acts like a musical prism that takes that single sound wave and splits it back into the individual notes (frequencies) making it up. For brainwaves, it looks at a messy squiggly line and tells you exactly how much fast activity, medium activity, and slow activity is present.",
    "step_by_step": [
-    "Step 1: Segment your continuous, cleaned EEG recording into short temporal windows (e.g., one-second chunks).",
-    "Step 2: For time-domain analysis, calculate basic statistical properties of each window, such as mean amplitude, variance, or root mean square.",
-    "Step 3: For frequency-domain analysis, apply a mathematical transform (like the Fourier Transform) to convert the time window into a spectrum of different oscillation speeds, ranging from slow delta waves to fast gamma waves.",
-    "Step 4: Combine these calculated metrics into a feature vector that represents the brain state during that specific window."
+    "Start with a raw, continuous EEG signal that bounces up and down over time.",
+    "Imagine trying out different pure sine wave templates of known speeds against your brain signal.",
+    "Ask how well each pure sine wave matches the patterns hidden inside your messy brain signal.",
+    "Plot the degree of match for each speed on a new graph where the horizontal axis represents frequency and the vertical axis represents power."
    ],
-   "technical_depth": "Time-domain features capture amplitude fluctuations directly across time, making them computationally lightweight and fast to compute. Frequency-domain features expose the rhythmic synchronization of neural populations, commonly grouped into distinct bands (Delta: 1-4 Hz, Theta: 4-8 Hz, Alpha: 8-12 Hz, Beta: 12-30 Hz, Gamma: >30 Hz). Decoders often rely on power spectral density (PSD) estimates to track shifts in these rhythmic bands during cognitive tasks or motor imagery.",
+   "technical_depth": "Mathematically, the Fourier transform projects a time-domain signal onto a basis of complex exponential functions (sine and cosine waves of varying frequencies). For discrete computer signals, we use the Fast Fourier Transform (FFT) algorithm to compute this efficiently. This conversion outputs a spectrum showing the amplitude or power distribution across different frequency bins, revealing the underlying neural rhythms like alpha or beta bands.",
    "misconceptions": [
-    "Misconception: Frequency analysis requires recording for hours. Reality: Accurate frequency estimation can be done on short time windows, though shorter windows reduce frequency resolution.",
-    "Misconception: More features always mean a better BCI. Reality: Too many features can lead to overfitting, where the model learns noise instead of true brain patterns."
+    {
+     "misconception": "The Fourier transform changes the physical brain signal itself.",
+     "correction": "It does not change the signal; it merely provides a different mathematical perspective or point of view of the exact same data."
+    },
+    {
+     "misconception": "Frequencies happen one after another sequentially.",
+     "correction": "The Fourier transform assumes all those different frequencies are happening simultaneously, blending together to create the final wave shape you see."
+    }
    ],
    "knowledge_check": [
     {
-     "question": "What does a time-domain feature primarily measure?",
-     "answer": "Signal changes and statistical properties directly across time."
+     "question": "What two axes are displayed on a standard Fourier transform (frequency spectrum) graph?",
+     "answer": "Frequency (speed) on the horizontal axis and power or amplitude (strength) on the vertical axis."
     },
     {
-     "question": "What does converting a signal to the frequency domain reveal?",
-     "answer": "The distribution of power across different oscillation speeds or rhythms."
+     "question": "Why do we use the Fourier transform on EEG data instead of just looking at raw voltage?",
+     "answer": "Because specific mental states and BCI control commands correspond directly to distinct rhythmic frequency bands rather than raw, isolated voltage spikes."
     },
     {
-     "question": "Why do we typically segment continuous EEG into short windows before extracting features?",
-     "answer": "To analyze how brain states change dynamically over time rather than computing a single average for the entire recording."
+     "question": "Does the Fourier transform throw away the time-domain information?",
+     "answer": "Standard Fourier transforms show what frequencies are present overall, losing exact time information about *when* a specific frequency occurred within that window."
     }
    ],
-   "exercise": "Take a short sequence of numbers representing a simulated brain signal wave. Calculate its basic time-domain variance by hand or using a simple script, and then qualitatively describe how looking at its frequency components would differ from its raw shape.",
-   "summary": "Time-domain and frequency-domain features transform raw, cleaned brain signals into compact mathematical descriptions of amplitude variations and rhythmic power distributions, forming the foundation of BCI classification.",
-   "next_lesson": "Introduction to machine learning classifiers like Support Vector Machines for BCI",
+   "exercise": "Take a piece of paper and draw two overlapping sine waves: one slow and tall, one fast and short. Sketch what you think the combined wave looks like when added together. Then, write down how a math tool would look at that combined wave and realize it is made of two distinct speeds.",
+   "summary": "The Fourier transform is a mathematical tool that converts a mixed, complex brainwave over time into a clean breakdown of its component frequencies and their respective strengths.",
+   "next_lesson": "Introduction to specific EEG frequency bands (delta, theta, alpha, beta, gamma) and their behavioral correlates",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
@@ -177,46 +183,46 @@
   "news": {
    "items": [
     {
-     "category": "Business",
-     "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
-     "what": "AMD has purchased the robotics simulation company Robotec.ai.",
-     "who": "AMD",
-     "how": "Background (general knowledge): Simulation software allows companies to train and test robots in a virtual environment before building physical prototypes.",
-     "why": "Not stated in the source excerpt",
+     "category": "Product",
+     "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+     "what": "An AI-vision robotic system for picking items in warehouses.",
+     "who": "ARLOG",
+     "how": "The system adds robotic capability to existing AutoStore ports to enable non-stop operation. Background (general knowledge): AutoStore is a high-density automated storage and retrieval system using cube-based grids.",
+     "why": "To create continuous, automated picking stations for a variety of warehouse goods.",
      "limits": "Not stated in the source excerpt",
-     "learn": "This follows AMD's previous acquisition of World Labs.",
-     "title": "AMD acquires robotics simulation developer Robotec.ai",
-     "published": "2026-12-08",
-     "source": "The Robot Report",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "learn": "High",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+     "published": "2026-12-10",
+     "source": "The Robot Report"
     },
     {
-     "category": "Deployment",
-     "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
-     "what": "Motional has resumed using autonomous robotaxis without human safety drivers on the Las Vegas Strip.",
-     "who": "Motional and Uber",
-     "how": "The company stopped commercial use to rewrite its autonomous software.",
-     "why": "To advance their driverless transport services.",
+     "category": "Research",
+     "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+     "what": "A brain-computer interface allowing independent control of robotic arms.",
+     "who": "Neuralink users",
+     "how": "Users utilize Neuralink technology to interface their brain activity directly with robotic hardware.",
+     "why": "To allow individuals to independently control robotic limbs.",
      "limits": "Not stated in the source excerpt",
-     "learn": "The company previously paused operations to improve its self-driving technology.",
-     "title": "Inside Motional\u2019s road to driverless robotaxis with Uber",
-     "published": "2026-12-08",
-     "source": "The Robot Report",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "learn": "High",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Inside Neuralink\u2019s brain-controlled robot arm",
+     "published": "2026-12-10",
+     "source": "The Robot Report"
     },
     {
-     "category": "Industry view",
-     "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
-     "what": "Russian authorities are requiring data center operators to protect their facilities against potential drone strikes.",
-     "who": "Russian data center operators",
-     "how": "Operators must move facilities underground or construct reinforced buildings.",
-     "why": "Recent drone strikes caused operational disruptions and took major facilities offline.",
-     "limits": "Operators have a one-year deadline to comply with the new security regulations.",
-     "learn": "Critical infrastructure is increasingly vulnerable to aerial drone threats.",
-     "title": "Russia Wants to Protect Its Data Centers from Drone Attacks",
-     "published": "2026-12-08",
-     "source": "IEEE Spectrum Robotics",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "category": "Research",
+     "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+     "what": "A training system called Nexus that uses biomechanically accurate human movement to train robots.",
+     "who": "1HMX",
+     "how": "The system processes small sets of human movement data into scalable data used for training humanoid robots.",
+     "why": "To improve how humanoid robots learn physical tasks by focusing on accurate body movement rather than just visual appearance.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "High",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+     "published": "2026-12-09",
+     "source": "The Robot Report"
     }
    ]
   },

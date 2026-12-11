@@ -1,6 +1,6 @@
 {
  "oi": 10,
- "bci": 9,
+ "bci": 10,
  "po": [
   2,
   1
@@ -133,6 +133,9 @@
   "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
   "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
   "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
-  "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
+  "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+  "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+  "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+  "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"
  ]
 }
