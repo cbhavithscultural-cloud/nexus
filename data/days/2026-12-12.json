@@ -1,0 +1,228 @@
+{
+ "v": 2,
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T16:12:08.324882+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "failed (kept previous): no matching recent robotics/embedded/electronics jobs found; previous listings retained"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how tiny brain organoids develop distinct regions like the cortex or midbrain from unspecialized stem cells.",
+   "why_it_matters": "To use organoids for computing, we need to know how they organize themselves into functional areas instead of just becoming random clumps of cells.",
+   "prerequisites": [
+    "Basic knowledge of stem cells as flexible starting units",
+    "Understanding that cells respond to chemical and physical cues in their environment"
+   ],
+   "simple_explanation": "Imagine baking a layered cake where different parts of the batter rise and change based on where heat and ingredients hit them. During early development, stem cells in an organoid receive chemical signals that tell them what neighborhood of the brain they belong to, guiding them to form specific structures like a mini cortex.",
+   "step_by_step": [
+    "Stem cells form a uniform 3D clump in a supportive gel or liquid.",
+    "Researchers introduce specific signaling molecules (morphogens) that act like a chemical GPS.",
+    "Cells read these local chemical gradients to determine their physical position within the organoid.",
+    "Based on these instructions, groups of cells turn specific genes on or off, committing to a regional identity such as forebrain or midbrain."
+   ],
+   "technical_depth": "Regionalization relies on morphogen gradients, such as Wnt, BMP, and FGF signaling pathways. These molecules form concentration gradients across the tissue, activating transcription factors that dictate regional identity. However, self-organization in organoids can be variable, meaning different batches might form regions in slightly different proportions or locations.",
+   "misconceptions": [
+    {
+     "misconception": "An organoid automatically develops a fully organized human brain with every proper lobe and ventricle in place.",
+     "correction": "While organoids can form distinct regional identities like cortical layers, they do so in a simplified, disorganized manner compared to a real human brain."
+    }
+   ],
+   "knowledge_check": [
+    {
+     "question": "What guides stem cells to form specific brain regions?",
+     "answer": "Chemical signals or morphogen gradients that act as positional cues."
+    },
+    {
+     "question": "Do organoids form brain regions in the exact same layout every time?",
+     "answer": "No, self-organization can vary, leading to differences in regional layout across batches."
+    },
+    {
+     "question": "Why is regional identity important for organoid intelligence?",
+     "answer": "Different computing tasks might eventually require specific specialized brain regions to process information correctly."
+    }
+   ],
+   "exercise": "Draw a simple circle representing an organoid. Label two opposite sides with different hypothetical chemical signals (e.g., Signal A and Signal B) and write down how cells in the middle might interpret a mix of both.",
+   "summary": "Brain organoids achieve regional identity by letting stem cells respond to chemical gradients, turning on specific genes that build distinct localized structures.",
+   "next_lesson": "Day 12: Guiding cell fate and differentiation with specific molecular pathways.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how to quantify brainwave rhythms by calculating and interpreting band power within specific EEG frequency ranges.",
+   "why_it_matters": "Raw brain waves are too chaotic to use directly in a BCI. Measuring the power, or strength, of specific frequency bands allows us to track cognitive states like relaxation or deep focus in real time.",
+   "prerequisites": [
+    "Basic familiarity with brainwave frequency bands (Delta, Theta, Alpha, Beta, Gamma)",
+    "Understanding that complex brain signals are made of mixed individual frequencies"
+   ],
+   "simple_explanation": "Imagine listening to an orchestra. Instead of hearing just one loud noise, you want to know how loud the violins are compared to the drums. Band power is like a volume knob for a specific frequency range in your brainwaves, telling us how intensely the brain is producing a particular rhythm.",
+   "step_by_step": [
+    "Take a short slice of cleaned EEG data recorded from a single scalp electrode.",
+    "Apply a mathematical transform to separate that mixed signal into its individual frequency components.",
+    "Square the amplitude values of the frequencies that fall inside your target band (for example, Alpha waves from 8 to 12 Hertz).",
+    "Average those squared values together to get a single numerical score representing the total power for that band."
+   ],
+   "technical_depth": "Band power is mathematically derived by integrating the Power Spectral Density (PSD) over a defined frequency interval. In practical BCI applications, researchers often use Welch's method, which averages periodograms across overlapping windowed segments of data to reduce random noise variance in the power estimate.",
+   "misconceptions": [
+    "Misconception: High band power means the brain is working harder. Correction: High power often reflects synchronized, idling states, such as the prominent Alpha rhythm seen when eyes are closed and relaxed.",
+    "Misconception: Band power is a fixed property of the brain. Correction: It fluctuates constantly depending on attention, sensory input, and cognitive load."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does band power quantify?",
+     "answer": "The intensity or strength of a specific frequency range within an EEG signal."
+    },
+    {
+     "question": "Why do we square amplitude values when calculating power?",
+     "answer": "Squaring amplitudes is proportional to signal power, reflecting the actual energy contribution of those frequencies."
+    },
+    {
+     "question": "Does high alpha band power typically occur during active problem-solving or relaxed resting?",
+     "answer": "Relaxed resting with eyes closed."
+    }
+   ],
+   "exercise": "Write down a list of three everyday activities (e.g., sleeping, solving math problems, closing your eyes to rest). Predict which frequency band power will increase the most during each activity based on its known behavioral correlates.",
+   "summary": "Band power turns raw EEG frequency data into quantifiable energy metrics, providing a reliable numerical feature for tracking distinct brain states.",
+   "next_lesson": "Introduction to feature extraction and spatial filtering techniques like Common Spatial Patterns (CSP)",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Debug a motor-control problem systematically",
+   "explanation": "When a motor fails to spin or behaves erratically in a robotics prototype, guessing and swapping random parts wastes precious lab time. A systematic debugging method splits the problem into smaller layers: power supply, control signals, driver electronics, and the motor itself. You verify each layer sequentially using a multimeter or indicator LEDs before moving to the next.",
+   "practical_example": "Imagine your DC wheelchair motor for a college robotics project suddenly stops moving. Instead of rewriting firmware immediately, you check the battery voltage with a multimeter, then check if the PWM signal from your microcontroller reaches the motor driver input pin, and finally check if the motor terminals receive voltage when a command is sent.",
+   "exercise": "List the four logical checkpoints you would test in order if a servo motor jerks uncontrollably instead of holding its target angle, and specify the tool used at each step.",
+   "model_answer": "1. Power supply (multimeter to check voltage drops under load). 2. Ground continuity (multimeter continuity mode to ensure common ground). 3. Control signal (oscilloscope or logic analyzer to check PWM/pulse integrity). 4. Motor/actuator hardware (check for mechanical jams or internal gear stripping).",
+   "why_it_works": "Breaking a complex hardware issue into a step-by-step diagnostic chain stops you from chasing false assumptions and pinpoints the exact point of failure.",
+   "improvement_tip": "Always check your ground connections first during hardware debugging, as missing or loose ground paths are the root cause of erratic motor behavior in over half of student prototypes.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Prepare a short follow-up message after a genuine conversation",
+   "explanation": "After chatting with an engineer or recruiter on LinkedIn about a robotics, BCI, or embedded systems topic, sending a polite follow-up within a few days helps keep the connection alive without being pushy. Keep it brief and tie it back to something specific you discussed.",
+   "practical_example": "If you briefly discussed I2C communication debugging or EEG sensor noise filters with an industry mentor, your follow-up should reference that exact detail.",
+   "exercise": "Draft a short message to someone you recently spoke with online, thanking them for a specific piece of technical advice they shared regarding your embedded systems project.",
+   "model_answer": "Hi [Name], thank you again for sharing your experience with I2C pull-up resistor selection during our chat last week. I applied that tip to my STM32 sensor interface project, and it completely stabilized the data bus. Hope you are having a great week!",
+   "why_it_works": "It shows active listening, proves you actually applied their advice to a real hardware project, and avoids asking for immediate favors.",
+   "improvement_tip": "Send your follow-up only after you have made actual progress or tested the idea they suggested, rather than just messaging to say hello.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+   "focus": "Exploring how tiny lab-grown human brain tissues can be used for biological computing, learning, and memory studies.",
+   "explanation": "Traditional computers are hitting limits with energy and complex tasks. Researchers are looking at brain organoids\u2014miniature 3D brain-like tissues grown from stem cells\u2014because biological brains process information efficiently using very little energy. This paper introduces 'organoid intelligence' (OI) to build a new field combining biology and engineering to create living computers.",
+   "limits": "Brain organoids are still very simple compared to a real human brain, and scientists are still figuring out how to reliably train them and connect them to computers safely and ethically.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "1 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Why this research exists: to solve the problem that earlier speech brain-computer interfaces were not accurate or fast enough to let paralyzed people talk using a large vocabulary.",
+   "explanation": "Before this study, technology could translate brain signals into words, but it made too many mistakes and could only use a very small list of words. This research was done to build a system that is much more accurate, handles a massive vocabulary, and comes closer to the speed of normal human conversation.",
+   "limits": "The abstract mentions early challenges with accuracy and vocabulary size, but does not detail all testing limits of the new system.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "1 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "github": {
+   "project_name": "navigation2",
+   "day": "2 of 3",
+   "theme": "How it works",
+   "explanation": "Based on the repository metadata and README file, Nav2 is the ROS 2 navigation framework written primarily in C++. It relies on a rich set of plugins, configuration guides, and official documentation to help robots move autonomously. It supports various ROS distributions like Humble and Jazzy, and is backed by multiple sponsors and open navigation services.",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "small_challenge": "Explore the official documentation links provided in the README to find out how to set up your first robot configuration.",
+   "knowledge_check": "What primary programming language is used for the Navigation2 framework according to the metadata?",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-11T21:10:21Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Research",
+     "url": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
+     "what": "Developing resilient and energy-aware autonomous robots for long-duration operations across underwater, surface, and aerial settings.",
+     "who": "Nina Mahmoudian, a Professor of Mechanical Engineering at Purdue University, in a discussion with Claire.",
+     "how": "The approach combines machine learning, adaptive control, mission planning, and multi-robot teamwork. Background (general knowledge): Adaptive control enables robotic systems to adjust their movements dynamically when faced with changing environmental conditions.",
+     "why": "To improve endurance and operational resilience for robotic systems on extended autonomous missions.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Integrating machine learning with adaptive control and multi-robot coordination helps autonomous vehicles handle complex, long-term deployments across diverse environments.",
+     "title": "Robot Talk Episode 174 \u2013 Resilient aquatic robots, with Nina Mahmoudian",
+     "published": "2026-12-11",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Product",
+     "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+     "what": "HaiPick Climb, an automated storage and retrieval system using tall mobile robots to pick warehouse bins.",
+     "who": "Hai Robotics.",
+     "how": "Tall mobile robots move through tight aisles to reach and retrieve bins up to 12 meters (39.4 feet) high. Background (general knowledge): Automated storage and retrieval systems maximize warehouse density by using vertical space and reducing the width needed for aisles.",
+     "why": "To provide a simplified automated system for retrieving bins from tall warehouse shelving.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Compact, high-reaching mobile robots can navigate narrow paths to automate storage and retrieval at significant vertical heights.",
+     "title": "How Hai Robotics doubled its contracted robots in three months",
+     "published": "2026-12-11",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+     "what": "Expanding mobile robots originally made for growers into industrial areas like rail yards and car lots.",
+     "who": "Burro.",
+     "how": "The company is deploying its robots in new outdoor industrial spaces and using simulation software to test them across various conditions. Background (general knowledge): Simulation tools allow developers to validate robot navigation and obstacle avoidance safely in virtual recreations of real-world sites.",
+     "why": "To adapt and test mobile robots for a broader range of working environments beyond agricultural fields.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Robotics providers can use simulation testing to help expand existing outdoor mobile robots into new commercial industries.",
+     "title": "Burro\u2019s mobile robots finding new fields of work",
+     "published": "2026-12-09",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Cloud Systems Engineer (f/m/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-10",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/ventoo-ag/cloud-systems-engineer-zurich-134629",
+     "company": "Ventoo AG"
+    },
+    {
+     "title": "Automation Engineer / Elektrotechniker Anlagenbau (100%) Nr. MW",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Altdorf",
+     "published": "2026-12-10",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/automation-engineer-elektrotechniker-anlagenbau-100-nr-mw-altdorf-188149",
+     "company": "Excellent Go4"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
