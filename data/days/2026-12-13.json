@@ -1,0 +1,246 @@
+{
+ "v": 2,
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T14:21:12.589338+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how scientists use cerebral organoids to study microcephaly, a condition marked by smaller brain size.",
+   "why_it_matters": "Using human living tissue models lets researchers safely study human-specific developmental disorders that do not show up the same way in animal models.",
+   "prerequisites": [
+    "Basic knowledge of how brain organoids grow from stem cells",
+    "Understanding that stem cells divide to multiply before turning into specialized cells"
+   ],
+   "simple_explanation": "Microcephaly is a condition where a person's head and brain are significantly smaller than typical. By growing tiny 3D brain models from stem cells donated by patients with microcephaly, researchers can watch how the tissue develops differently in real time compared to standard organoids.",
+   "step_by_step": [
+    "Obtain skin or blood cells from a patient with microcephaly and reprogram them back into flexible stem cells.",
+    "Guide these stem cells to grow into cerebral organoids using standard 3D culture methods.",
+    "Observe the growth process under microscopes to track how fast the cells divide and whether the overall tissue structure shrinks compared to healthy controls.",
+    "Analyze the cellular layers to see if neural progenitor cells are dying too early or turning into specialized neurons prematurely."
+   ],
+   "technical_depth": "Microcephaly organoids often show disrupted proliferation kinetics in neural progenitor cells. Premature cell cycle exit depletes the stem cell pool early, leaving fewer progenitor cells available to generate the normal complement of neurons, which directly translates to reduced tissue volume.",
+   "misconceptions": [
+    "Misconception: Microcephaly organoids are fully functioning miniature brains with identical symptoms to a human patient. Fact: They are simplified 3D tissue models that only replicate specific aspects of early brain development, not thoughts or consciousness."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is microcephaly?",
+     "answer": "A condition characterized by a significantly smaller brain and head size."
+    },
+    {
+     "question": "How do scientists create microcephaly organoids?",
+     "answer": "By taking cells from a patient with the condition, turning them into stem cells, and growing them into 3D brain models."
+    },
+    {
+     "question": "What is one reason progenitor cells run out early in microcephaly models?",
+     "answer": "They may exit the cell cycle prematurely, stopping their multiplication too soon."
+    }
+   ],
+   "exercise": "List two differences you would expect to see when comparing a healthy control brain organoid to one grown from microcephaly stem cells over a multi-week period.",
+   "summary": "Cerebral organoids built from patient-derived cells offer a window into developmental disorders like microcephaly, helping researchers see how early cell division problems lead to smaller tissue structures.",
+   "next_lesson": "Day 13: Modeling neurodevelopmental conditions like autism using cerebral organoids.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how to adjust brain signal measurements to a common scale and prevent artificial cheating in BCI machine learning models through proper separation of data.",
+   "why_it_matters": "If you let information from your test data leak into your training process, your BCI decoder will look brilliant in the laboratory but fail completely on new brain signals in the real world.",
+   "prerequisites": [
+    "Basic familiarity with machine learning classifiers from previous lessons",
+    "Understanding that brain features are represented as numerical values"
+   ],
+   "simple_explanation": "Feature scaling means adjusting different types of measurements so they share the same numerical range, preventing large numbers from overpowering small ones. Data leakage is an accidental mistake where the computer sneaks a peek at the testing answers before it finishes studying, resulting in overly optimistic performance scores.",
+   "step_by_step": [
+    "Gather your extracted brain signal features into a dataset.",
+    "Calculate scaling parameters (like minimum and maximum values) using strictly the training portion of your data.",
+    "Apply those exact scaling parameters to both your training and testing sets independently.",
+    "Train your BCI decoder strictly on the scaled training data.",
+    "Evaluate the decoder on the untouched testing data to get an honest performance score."
+   ],
+   "technical_depth": "Scaling methods like Min-Max normalization or Z-score standardization adjust the mean and variance of feature distributions. Data leakage occurs when global operations\u2014such as computing the mean or standard deviation across the entire dataset, or performing feature selection\u2014are applied before splitting the data into training and testing partitions, allowing information from the test set to bias the model parameters.",
+   "misconceptions": [
+    "Thinking data leakage only matters when dealing with massive datasets.",
+    "Believing that scaling the entire dataset at once is harmless because it does not change the order of values."
+   ],
+   "knowledge_check": [
+    {
+     "question": "Why do we need feature scaling in BCI machine learning?",
+     "answer": "To prevent features with larger numerical ranges from dominating features with smaller numerical ranges."
+    },
+    {
+     "question": "What is data leakage?",
+     "answer": "An error where information from the testing subset accidentally influences the training process, causing fake high accuracy."
+    },
+    {
+     "question": "When should you calculate your scaling parameters like mean or standard deviation?",
+     "answer": "Only on the training data, before applying them to the testing data."
+    }
+   ],
+   "exercise": "Take a small list of fake brain feature numbers, calculate the scaling range using only the first half of the list, and apply it to scale both halves separately.",
+   "summary": "Proper scaling gives every brain feature an equal voice, while strict data partitioning prevents your BCI decoder from cheating and ensures it works on truly new data.",
+   "next_lesson": "Introduction to cross-validation strategies for robust BCI evaluation",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Explain PID control with a practical robotics example",
+   "explanation": "PID stands for Proportional, Integral, and Derivative. It is a mathematical feedback loop used in robotics to keep a system at a target value. Proportional looks at the present error, making a correction proportional to how far off you are. Integral looks at past accumulated errors to fix steady-state offsets, like overcoming gravity on an arm. Derivative looks at the future trend or rate of change to slow down before overshooting the target.",
+   "practical_example": "Imagine a mobile robot trying to drive in a straight line along a corridor using an infrared distance sensor on the wall. If the robot drifts too close to the wall, the proportional term pushes it away. If it consistently drifts slightly left due to a heavy wheel, the integral term slowly builds up extra correction. The derivative term prevents the robot from violently swinging side to side by damping sudden steering adjustments.",
+   "exercise": "Write a short conceptual outline or pseudo-code function for a PID loop that controls a robot motor speed based on encoder feedback, showing where the P, I, and D terms are calculated from the error.",
+   "model_answer": "Calculate error as target_speed minus measured_speed. Proportional equals kp times error. Integral equals ki times accumulated error plus current error. Derivative equals kd times current error minus previous error. Output equals P plus I plus D. Save current error as previous error for the next loop cycle.",
+   "why_it_works": "Breaking the control loop into three distinct actions lets beginners understand how to tune a physical robot dynamically without guessing random motor PWM values.",
+   "improvement_tip": "When tuning a physical robot, always tune the Proportional term first until it oscillates slightly, then add Derivative to stop the shaking, and only add Integral if there is a persistent leftover error.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Audit a profile for unsupported claims and unclear wording",
+   "explanation": "Recruiters and hiring managers read many LinkedIn profiles and quickly lose trust when they see vague buzzwords or big claims that lack proof. For embedded systems, robotics, and BCI, saying you are an expert in artificial intelligence or advanced microcontrollers without mentioning the specific tool or project context looks suspicious. This session helps you check your profile for unsupported claims and replace them with clear, honest language.",
+   "practical_example": "Instead of writing 'Expert in all wireless communication protocols and advanced brain-computer interfaces,' write 'Implemented UART and SPI communication between an STM32 microcontroller and an EEG sensor for a university project.'",
+   "exercise": "Review your LinkedIn About section or project descriptions. Find one sentence that uses a general buzzword or a claim you cannot prove right now with a project link or lab report, and rewrite it to state the exact tool and task you actually worked on.",
+   "model_answer": "Original: 'Built cutting-edge autonomous robots that solve complex navigation problems.' Revised: 'Programmed an Arduino-based two-wheel robot using ultrasonic sensors to avoid obstacles during a college lab demonstration.'",
+   "why_it_works": "It replaces unproven adjectives with factual, specific engineering tasks. Technical recruiters prefer clear, honest descriptions of student projects over exaggerated claims.",
+   "improvement_tip": "If you cannot point to a specific line of code, schematic, or lab report to back up a skill or statement on your profile, remove it or rewrite it to focus on what you actually built.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
+   "focus": "Research design and method for studying brain organoids in biocomputing.",
+   "explanation": "The study outlines a multidisciplinary approach using lab-grown human brain organoids combined with bioengineering tools like microfluidics and microelectrode arrays to record electrical signals, deliver stimuli, and explore learning and memory capabilities.",
+   "limits": "The text does not detail specific trial outcomes or quantitative performance numbers, focusing instead on a proposed framework and emerging technologies.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "2 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Research design and method",
+   "explanation": "The study used small brain implants to record electrical activity from single brain cells while a participant with paralysis tried to speak. This detailed brain data was then translated into text using computer models.",
+   "limits": "The provided text cuts off at the end, so specific details about all the methods used are partially limited to the abstract's summary.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "2 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "github": {
+   "day": "3 of 3",
+   "phase": "Run it in simulation and engineering judgement",
+   "repository": "ros-navigation/navigation2",
+   "description": "The repository is the main ROS 2 Navigation Framework and System, written primarily in C++. It helps robots navigate autonomously.",
+   "simulation_and_testing_notes": "Based on the provided project files, the repository includes continuous integration workflows and build status badges for multiple ROS distributions (such as Humble, Jazzy, and Lyrical). This indicates that developers heavily rely on automated builds and testing rather than manual guesswork.",
+   "engineering_judgement": "Because the project is actively maintained, relies on C++, and integrates with major robotics and AI sponsors (like Nvidia, AMD, and Dexory), it is suitable for advanced robotics simulation. However, running it requires setting up a proper ROS 2 environment and compatible simulator (like Gazebo), which should be approached cautiously to avoid dependency conflicts.",
+   "small_challenge": "Try to find the documentation link for getting started in the README text and identify which ROS distribution matches your current system setup.",
+   "knowledge_check": "What is the primary programming language used in this navigation framework repository according to the metadata?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-12T23:55:09Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+     "what": "Black Forest Labs acquired the robotics company mimic robotics.",
+     "who": "Black Forest Labs and mimic robotics.",
+     "how": "mimic robotics will now function as a specific robotics division within Black Forest Labs.",
+     "why": "Not stated in the source excerpt.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "The entities are merging to consolidate robotics operations.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Black Forest Labs acquires mimic robotics",
+     "published": "2026-12-11",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+     "what": "The robotics industry is facing challenges due to an overwhelming amount of data.",
+     "who": "The robotics industry.",
+     "how": "Infrastructure must be updated to process this data effectively for physical AI to grow.",
+     "why": "To allow the industry to scale.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Data management infrastructure is a current bottleneck for physical AI development.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "The hidden data problem holding back physical AI",
+     "published": "2026-12-12",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
+     "what": "Researchers are creating wearable robotic limbs to assist users with daily tasks.",
+     "who": "Researchers.",
+     "how": "Developing additional limbs that users can wear to hold items or help when their hands are busy.",
+     "why": "To provide extra support for tasks like holding doors or managing items while carrying things.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Wearable robotics aim to augment human physical capabilities in everyday scenarios.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
+     "published": "2026-12-09",
+     "source": "Robohub"
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Computer Vision Intern - Monocular Depth Estimation",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-12-12",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
+     "company": "Signal Processing Engineer (RF Processing & Analytics)"
+    },
+    {
+     "title": "Test Automation Engineer (f/m/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+     "published": "2026-12-12",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
+     "company": "ecosio"
+    },
+    {
+     "title": "QA Automation Engineer - BeReal",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-12-12",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
+     "company": "BeReal"
+    },
+    {
+     "title": "IoT Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Basel, Basel-Stadt, Switzerland",
+     "published": "2026-12-12",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/iot-engineer-basel-51932",
+     "company": "SkyCell AG"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

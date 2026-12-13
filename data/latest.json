@@ -1,154 +1,154 @@
 {
  "v": 2,
- "date": "2026-12-12",
- "generated_at": "2026-12-12T17:23:32.855033+05:30",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T14:21:12.589338+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "failed (kept previous): no matching recent robotics/embedded/electronics jobs found; previous listings retained"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how tiny brain organoids develop distinct regions like the cortex or midbrain from unspecialized stem cells.",
-   "why_it_matters": "To use organoids for computing, we need to know how they organize themselves into functional areas instead of just becoming random clumps of cells.",
+   "objective": "Understand how scientists use cerebral organoids to study microcephaly, a condition marked by smaller brain size.",
+   "why_it_matters": "Using human living tissue models lets researchers safely study human-specific developmental disorders that do not show up the same way in animal models.",
    "prerequisites": [
-    "Basic knowledge of stem cells as flexible starting units",
-    "Understanding that cells respond to chemical and physical cues in their environment"
+    "Basic knowledge of how brain organoids grow from stem cells",
+    "Understanding that stem cells divide to multiply before turning into specialized cells"
    ],
-   "simple_explanation": "Imagine baking a layered cake where different parts of the batter rise and change based on where heat and ingredients hit them. During early development, stem cells in an organoid receive chemical signals that tell them what neighborhood of the brain they belong to, guiding them to form specific structures like a mini cortex.",
+   "simple_explanation": "Microcephaly is a condition where a person's head and brain are significantly smaller than typical. By growing tiny 3D brain models from stem cells donated by patients with microcephaly, researchers can watch how the tissue develops differently in real time compared to standard organoids.",
    "step_by_step": [
-    "Stem cells form a uniform 3D clump in a supportive gel or liquid.",
-    "Researchers introduce specific signaling molecules (morphogens) that act like a chemical GPS.",
-    "Cells read these local chemical gradients to determine their physical position within the organoid.",
-    "Based on these instructions, groups of cells turn specific genes on or off, committing to a regional identity such as forebrain or midbrain."
+    "Obtain skin or blood cells from a patient with microcephaly and reprogram them back into flexible stem cells.",
+    "Guide these stem cells to grow into cerebral organoids using standard 3D culture methods.",
+    "Observe the growth process under microscopes to track how fast the cells divide and whether the overall tissue structure shrinks compared to healthy controls.",
+    "Analyze the cellular layers to see if neural progenitor cells are dying too early or turning into specialized neurons prematurely."
    ],
-   "technical_depth": "Regionalization relies on morphogen gradients, such as Wnt, BMP, and FGF signaling pathways. These molecules form concentration gradients across the tissue, activating transcription factors that dictate regional identity. However, self-organization in organoids can be variable, meaning different batches might form regions in slightly different proportions or locations.",
+   "technical_depth": "Microcephaly organoids often show disrupted proliferation kinetics in neural progenitor cells. Premature cell cycle exit depletes the stem cell pool early, leaving fewer progenitor cells available to generate the normal complement of neurons, which directly translates to reduced tissue volume.",
    "misconceptions": [
-    {
-     "misconception": "An organoid automatically develops a fully organized human brain with every proper lobe and ventricle in place.",
-     "correction": "While organoids can form distinct regional identities like cortical layers, they do so in a simplified, disorganized manner compared to a real human brain."
-    }
+    "Misconception: Microcephaly organoids are fully functioning miniature brains with identical symptoms to a human patient. Fact: They are simplified 3D tissue models that only replicate specific aspects of early brain development, not thoughts or consciousness."
    ],
    "knowledge_check": [
     {
-     "question": "What guides stem cells to form specific brain regions?",
-     "answer": "Chemical signals or morphogen gradients that act as positional cues."
+     "question": "What is microcephaly?",
+     "answer": "A condition characterized by a significantly smaller brain and head size."
     },
     {
-     "question": "Do organoids form brain regions in the exact same layout every time?",
-     "answer": "No, self-organization can vary, leading to differences in regional layout across batches."
+     "question": "How do scientists create microcephaly organoids?",
+     "answer": "By taking cells from a patient with the condition, turning them into stem cells, and growing them into 3D brain models."
     },
     {
-     "question": "Why is regional identity important for organoid intelligence?",
-     "answer": "Different computing tasks might eventually require specific specialized brain regions to process information correctly."
+     "question": "What is one reason progenitor cells run out early in microcephaly models?",
+     "answer": "They may exit the cell cycle prematurely, stopping their multiplication too soon."
     }
    ],
-   "exercise": "Draw a simple circle representing an organoid. Label two opposite sides with different hypothetical chemical signals (e.g., Signal A and Signal B) and write down how cells in the middle might interpret a mix of both.",
-   "summary": "Brain organoids achieve regional identity by letting stem cells respond to chemical gradients, turning on specific genes that build distinct localized structures.",
-   "next_lesson": "Day 12: Guiding cell fate and differentiation with specific molecular pathways.",
+   "exercise": "List two differences you would expect to see when comparing a healthy control brain organoid to one grown from microcephaly stem cells over a multi-week period.",
+   "summary": "Cerebral organoids built from patient-derived cells offer a window into developmental disorders like microcephaly, helping researchers see how early cell division problems lead to smaller tissue structures.",
+   "next_lesson": "Day 13: Modeling neurodevelopmental conditions like autism using cerebral organoids.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how to quantify brainwave rhythms by calculating and interpreting band power within specific EEG frequency ranges.",
-   "why_it_matters": "Raw brain waves are too chaotic to use directly in a BCI. Measuring the power, or strength, of specific frequency bands allows us to track cognitive states like relaxation or deep focus in real time.",
+   "objective": "Understand how to adjust brain signal measurements to a common scale and prevent artificial cheating in BCI machine learning models through proper separation of data.",
+   "why_it_matters": "If you let information from your test data leak into your training process, your BCI decoder will look brilliant in the laboratory but fail completely on new brain signals in the real world.",
    "prerequisites": [
-    "Basic familiarity with brainwave frequency bands (Delta, Theta, Alpha, Beta, Gamma)",
-    "Understanding that complex brain signals are made of mixed individual frequencies"
+    "Basic familiarity with machine learning classifiers from previous lessons",
+    "Understanding that brain features are represented as numerical values"
    ],
-   "simple_explanation": "Imagine listening to an orchestra. Instead of hearing just one loud noise, you want to know how loud the violins are compared to the drums. Band power is like a volume knob for a specific frequency range in your brainwaves, telling us how intensely the brain is producing a particular rhythm.",
+   "simple_explanation": "Feature scaling means adjusting different types of measurements so they share the same numerical range, preventing large numbers from overpowering small ones. Data leakage is an accidental mistake where the computer sneaks a peek at the testing answers before it finishes studying, resulting in overly optimistic performance scores.",
    "step_by_step": [
-    "Take a short slice of cleaned EEG data recorded from a single scalp electrode.",
-    "Apply a mathematical transform to separate that mixed signal into its individual frequency components.",
-    "Square the amplitude values of the frequencies that fall inside your target band (for example, Alpha waves from 8 to 12 Hertz).",
-    "Average those squared values together to get a single numerical score representing the total power for that band."
+    "Gather your extracted brain signal features into a dataset.",
+    "Calculate scaling parameters (like minimum and maximum values) using strictly the training portion of your data.",
+    "Apply those exact scaling parameters to both your training and testing sets independently.",
+    "Train your BCI decoder strictly on the scaled training data.",
+    "Evaluate the decoder on the untouched testing data to get an honest performance score."
    ],
-   "technical_depth": "Band power is mathematically derived by integrating the Power Spectral Density (PSD) over a defined frequency interval. In practical BCI applications, researchers often use Welch's method, which averages periodograms across overlapping windowed segments of data to reduce random noise variance in the power estimate.",
+   "technical_depth": "Scaling methods like Min-Max normalization or Z-score standardization adjust the mean and variance of feature distributions. Data leakage occurs when global operations\u2014such as computing the mean or standard deviation across the entire dataset, or performing feature selection\u2014are applied before splitting the data into training and testing partitions, allowing information from the test set to bias the model parameters.",
    "misconceptions": [
-    "Misconception: High band power means the brain is working harder. Correction: High power often reflects synchronized, idling states, such as the prominent Alpha rhythm seen when eyes are closed and relaxed.",
-    "Misconception: Band power is a fixed property of the brain. Correction: It fluctuates constantly depending on attention, sensory input, and cognitive load."
+    "Thinking data leakage only matters when dealing with massive datasets.",
+    "Believing that scaling the entire dataset at once is harmless because it does not change the order of values."
    ],
    "knowledge_check": [
     {
-     "question": "What does band power quantify?",
-     "answer": "The intensity or strength of a specific frequency range within an EEG signal."
+     "question": "Why do we need feature scaling in BCI machine learning?",
+     "answer": "To prevent features with larger numerical ranges from dominating features with smaller numerical ranges."
     },
     {
-     "question": "Why do we square amplitude values when calculating power?",
-     "answer": "Squaring amplitudes is proportional to signal power, reflecting the actual energy contribution of those frequencies."
+     "question": "What is data leakage?",
+     "answer": "An error where information from the testing subset accidentally influences the training process, causing fake high accuracy."
     },
     {
-     "question": "Does high alpha band power typically occur during active problem-solving or relaxed resting?",
-     "answer": "Relaxed resting with eyes closed."
+     "question": "When should you calculate your scaling parameters like mean or standard deviation?",
+     "answer": "Only on the training data, before applying them to the testing data."
     }
    ],
-   "exercise": "Write down a list of three everyday activities (e.g., sleeping, solving math problems, closing your eyes to rest). Predict which frequency band power will increase the most during each activity based on its known behavioral correlates.",
-   "summary": "Band power turns raw EEG frequency data into quantifiable energy metrics, providing a reliable numerical feature for tracking distinct brain states.",
-   "next_lesson": "Introduction to feature extraction and spatial filtering techniques like Common Spatial Patterns (CSP)",
+   "exercise": "Take a small list of fake brain feature numbers, calculate the scaling range using only the first half of the list, and apply it to scale both halves separately.",
+   "summary": "Proper scaling gives every brain feature an equal voice, while strict data partitioning prevents your BCI decoder from cheating and ensures it works on truly new data.",
+   "next_lesson": "Introduction to cross-validation strategies for robust BCI evaluation",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Debug a motor-control problem systematically",
-   "explanation": "When a motor fails to spin or behaves erratically in a robotics prototype, guessing and swapping random parts wastes precious lab time. A systematic debugging method splits the problem into smaller layers: power supply, control signals, driver electronics, and the motor itself. You verify each layer sequentially using a multimeter or indicator LEDs before moving to the next.",
-   "practical_example": "Imagine your DC wheelchair motor for a college robotics project suddenly stops moving. Instead of rewriting firmware immediately, you check the battery voltage with a multimeter, then check if the PWM signal from your microcontroller reaches the motor driver input pin, and finally check if the motor terminals receive voltage when a command is sent.",
-   "exercise": "List the four logical checkpoints you would test in order if a servo motor jerks uncontrollably instead of holding its target angle, and specify the tool used at each step.",
-   "model_answer": "1. Power supply (multimeter to check voltage drops under load). 2. Ground continuity (multimeter continuity mode to ensure common ground). 3. Control signal (oscilloscope or logic analyzer to check PWM/pulse integrity). 4. Motor/actuator hardware (check for mechanical jams or internal gear stripping).",
-   "why_it_works": "Breaking a complex hardware issue into a step-by-step diagnostic chain stops you from chasing false assumptions and pinpoints the exact point of failure.",
-   "improvement_tip": "Always check your ground connections first during hardware debugging, as missing or loose ground paths are the root cause of erratic motor behavior in over half of student prototypes.",
+   "topic": "Explain PID control with a practical robotics example",
+   "explanation": "PID stands for Proportional, Integral, and Derivative. It is a mathematical feedback loop used in robotics to keep a system at a target value. Proportional looks at the present error, making a correction proportional to how far off you are. Integral looks at past accumulated errors to fix steady-state offsets, like overcoming gravity on an arm. Derivative looks at the future trend or rate of change to slow down before overshooting the target.",
+   "practical_example": "Imagine a mobile robot trying to drive in a straight line along a corridor using an infrared distance sensor on the wall. If the robot drifts too close to the wall, the proportional term pushes it away. If it consistently drifts slightly left due to a heavy wheel, the integral term slowly builds up extra correction. The derivative term prevents the robot from violently swinging side to side by damping sudden steering adjustments.",
+   "exercise": "Write a short conceptual outline or pseudo-code function for a PID loop that controls a robot motor speed based on encoder feedback, showing where the P, I, and D terms are calculated from the error.",
+   "model_answer": "Calculate error as target_speed minus measured_speed. Proportional equals kp times error. Integral equals ki times accumulated error plus current error. Derivative equals kd times current error minus previous error. Output equals P plus I plus D. Save current error as previous error for the next loop cycle.",
+   "why_it_works": "Breaking the control loop into three distinct actions lets beginners understand how to tune a physical robot dynamically without guessing random motor PWM values.",
+   "improvement_tip": "When tuning a physical robot, always tune the Proportional term first until it oscillates slightly, then add Derivative to stop the shaking, and only add Integral if there is a persistent leftover error.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Prepare a short follow-up message after a genuine conversation",
-   "explanation": "After chatting with an engineer or recruiter on LinkedIn about a robotics, BCI, or embedded systems topic, sending a polite follow-up within a few days helps keep the connection alive without being pushy. Keep it brief and tie it back to something specific you discussed.",
-   "practical_example": "If you briefly discussed I2C communication debugging or EEG sensor noise filters with an industry mentor, your follow-up should reference that exact detail.",
-   "exercise": "Draft a short message to someone you recently spoke with online, thanking them for a specific piece of technical advice they shared regarding your embedded systems project.",
-   "model_answer": "Hi [Name], thank you again for sharing your experience with I2C pull-up resistor selection during our chat last week. I applied that tip to my STM32 sensor interface project, and it completely stabilized the data bus. Hope you are having a great week!",
-   "why_it_works": "It shows active listening, proves you actually applied their advice to a real hardware project, and avoids asking for immediate favors.",
-   "improvement_tip": "Send your follow-up only after you have made actual progress or tested the idea they suggested, rather than just messaging to say hello.",
+   "topic": "Audit a profile for unsupported claims and unclear wording",
+   "explanation": "Recruiters and hiring managers read many LinkedIn profiles and quickly lose trust when they see vague buzzwords or big claims that lack proof. For embedded systems, robotics, and BCI, saying you are an expert in artificial intelligence or advanced microcontrollers without mentioning the specific tool or project context looks suspicious. This session helps you check your profile for unsupported claims and replace them with clear, honest language.",
+   "practical_example": "Instead of writing 'Expert in all wireless communication protocols and advanced brain-computer interfaces,' write 'Implemented UART and SPI communication between an STM32 microcontroller and an EEG sensor for a university project.'",
+   "exercise": "Review your LinkedIn About section or project descriptions. Find one sentence that uses a general buzzword or a claim you cannot prove right now with a project link or lab report, and rewrite it to state the exact tool and task you actually worked on.",
+   "model_answer": "Original: 'Built cutting-edge autonomous robots that solve complex navigation problems.' Revised: 'Programmed an Arduino-based two-wheel robot using ultrasonic sensors to avoid obstacles during a college lab demonstration.'",
+   "why_it_works": "It replaces unproven adjectives with factual, specific engineering tasks. Technical recruiters prefer clear, honest descriptions of student projects over exaggerated claims.",
+   "improvement_tip": "If you cannot point to a specific line of code, schematic, or lab report to back up a skill or statement on your profile, remove it or rewrite it to focus on what you actually built.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
-   "focus": "Exploring how tiny lab-grown human brain tissues can be used for biological computing, learning, and memory studies.",
-   "explanation": "Traditional computers are hitting limits with energy and complex tasks. Researchers are looking at brain organoids\u2014miniature 3D brain-like tissues grown from stem cells\u2014because biological brains process information efficiently using very little energy. This paper introduces 'organoid intelligence' (OI) to build a new field combining biology and engineering to create living computers.",
-   "limits": "Brain organoids are still very simple compared to a real human brain, and scientists are still figuring out how to reliably train them and connect them to computers safely and ethically.",
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
+   "focus": "Research design and method for studying brain organoids in biocomputing.",
+   "explanation": "The study outlines a multidisciplinary approach using lab-grown human brain organoids combined with bioengineering tools like microfluidics and microelectrode arrays to record electrical signals, deliver stimuli, and explore learning and memory capabilities.",
+   "limits": "The text does not detail specific trial outcomes or quantitative performance numbers, focusing instead on a proposed framework and emerging technologies.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
    "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "Why this research exists: to solve the problem that earlier speech brain-computer interfaces were not accurate or fast enough to let paralyzed people talk using a large vocabulary.",
-   "explanation": "Before this study, technology could translate brain signals into words, but it made too many mistakes and could only use a very small list of words. This research was done to build a system that is much more accurate, handles a massive vocabulary, and comes closer to the speed of normal human conversation.",
-   "limits": "The abstract mentions early challenges with accuracy and vocabulary size, but does not detail all testing limits of the new system.",
+   "focus": "Research design and method",
+   "explanation": "The study used small brain implants to record electrical activity from single brain cells while a participant with paralysis tried to speak. This detailed brain data was then translated into text using computer models.",
+   "limits": "The provided text cuts off at the end, so specific details about all the methods used are partially limited to the abstract's summary.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "project_name": "navigation2",
-   "day": "2 of 3",
-   "theme": "How it works",
-   "explanation": "Based on the repository metadata and README file, Nav2 is the ROS 2 navigation framework written primarily in C++. It relies on a rich set of plugins, configuration guides, and official documentation to help robots move autonomously. It supports various ROS distributions like Humble and Jazzy, and is backed by multiple sponsors and open navigation services.",
+   "day": "3 of 3",
+   "phase": "Run it in simulation and engineering judgement",
+   "repository": "ros-navigation/navigation2",
+   "description": "The repository is the main ROS 2 Navigation Framework and System, written primarily in C++. It helps robots navigate autonomously.",
+   "simulation_and_testing_notes": "Based on the provided project files, the repository includes continuous integration workflows and build status badges for multiple ROS distributions (such as Humble, Jazzy, and Lyrical). This indicates that developers heavily rely on automated builds and testing rather than manual guesswork.",
+   "engineering_judgement": "Because the project is actively maintained, relies on C++, and integrates with major robotics and AI sponsors (like Nvidia, AMD, and Dexory), it is suitable for advanced robotics simulation. However, running it requires setting up a proper ROS 2 environment and compatible simulator (like Gazebo), which should be approached cautiously to avoid dependency conflicts.",
+   "small_challenge": "Try to find the documentation link for getting started in the README text and identify which ROS distribution matches your current system setup.",
+   "knowledge_check": "What is the primary programming language used in this navigation framework repository according to the metadata?",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
-   "small_challenge": "Explore the official documentation links provided in the README to find out how to set up your first robot configuration.",
-   "knowledge_check": "What primary programming language is used for the Navigation2 framework according to the metadata?",
    "verified_metadata": {
     "full_name": "ros-navigation/navigation2",
     "html_url": "https://github.com/ros-navigation/navigation2",
     "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-12-11T21:10:21Z",
+    "pushed_at": "2026-12-12T23:55:09Z",
     "language": "C++",
     "archived": false,
     "license": "NOASSERTION"
@@ -157,68 +157,86 @@
   "news": {
    "items": [
     {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+     "what": "Black Forest Labs acquired the robotics company mimic robotics.",
+     "who": "Black Forest Labs and mimic robotics.",
+     "how": "mimic robotics will now function as a specific robotics division within Black Forest Labs.",
+     "why": "Not stated in the source excerpt.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "The entities are merging to consolidate robotics operations.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Black Forest Labs acquires mimic robotics",
+     "published": "2026-12-11",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+     "what": "The robotics industry is facing challenges due to an overwhelming amount of data.",
+     "who": "The robotics industry.",
+     "how": "Infrastructure must be updated to process this data effectively for physical AI to grow.",
+     "why": "To allow the industry to scale.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Data management infrastructure is a current bottleneck for physical AI development.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "The hidden data problem holding back physical AI",
+     "published": "2026-12-12",
+     "source": "The Robot Report"
+    },
+    {
      "category": "Research",
-     "url": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
-     "what": "Developing resilient and energy-aware autonomous robots for long-duration operations across underwater, surface, and aerial settings.",
-     "who": "Nina Mahmoudian, a Professor of Mechanical Engineering at Purdue University, in a discussion with Claire.",
-     "how": "The approach combines machine learning, adaptive control, mission planning, and multi-robot teamwork. Background (general knowledge): Adaptive control enables robotic systems to adjust their movements dynamically when faced with changing environmental conditions.",
-     "why": "To improve endurance and operational resilience for robotic systems on extended autonomous missions.",
+     "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
+     "what": "Researchers are creating wearable robotic limbs to assist users with daily tasks.",
+     "who": "Researchers.",
+     "how": "Developing additional limbs that users can wear to hold items or help when their hands are busy.",
+     "why": "To provide extra support for tasks like holding doors or managing items while carrying things.",
      "limits": "Not stated in the source excerpt.",
-     "learn": "Integrating machine learning with adaptive control and multi-robot coordination helps autonomous vehicles handle complex, long-term deployments across diverse environments.",
-     "title": "Robot Talk Episode 174 \u2013 Resilient aquatic robots, with Nina Mahmoudian",
-     "published": "2026-12-11",
-     "source": "Robohub",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
-    },
-    {
-     "category": "Product",
-     "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
-     "what": "HaiPick Climb, an automated storage and retrieval system using tall mobile robots to pick warehouse bins.",
-     "who": "Hai Robotics.",
-     "how": "Tall mobile robots move through tight aisles to reach and retrieve bins up to 12 meters (39.4 feet) high. Background (general knowledge): Automated storage and retrieval systems maximize warehouse density by using vertical space and reducing the width needed for aisles.",
-     "why": "To provide a simplified automated system for retrieving bins from tall warehouse shelving.",
-     "limits": "Not stated in the source excerpt.",
-     "learn": "Compact, high-reaching mobile robots can navigate narrow paths to automate storage and retrieval at significant vertical heights.",
-     "title": "How Hai Robotics doubled its contracted robots in three months",
-     "published": "2026-12-11",
-     "source": "The Robot Report",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
-    },
-    {
-     "category": "Deployment",
-     "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
-     "what": "Expanding mobile robots originally made for growers into industrial areas like rail yards and car lots.",
-     "who": "Burro.",
-     "how": "The company is deploying its robots in new outdoor industrial spaces and using simulation software to test them across various conditions. Background (general knowledge): Simulation tools allow developers to validate robot navigation and obstacle avoidance safely in virtual recreations of real-world sites.",
-     "why": "To adapt and test mobile robots for a broader range of working environments beyond agricultural fields.",
-     "limits": "Not stated in the source excerpt.",
-     "learn": "Robotics providers can use simulation testing to help expand existing outdoor mobile robots into new commercial industries.",
-     "title": "Burro\u2019s mobile robots finding new fields of work",
+     "learn": "Wearable robotics aim to augment human physical capabilities in everyday scenarios.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
      "published": "2026-12-09",
-     "source": "The Robot Report",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "source": "Robohub"
     }
    ]
   },
   "jobs": {
    "items": [
     {
-     "title": "Cloud Systems Engineer (f/m/d)",
+     "title": "Computer Vision Intern - Monocular Depth Estimation",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-10",
+     "location": "Paris",
+     "published": "2026-12-12",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/ventoo-ag/cloud-systems-engineer-zurich-134629",
-     "company": "Ventoo AG"
+     "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
+     "company": "Signal Processing Engineer (RF Processing & Analytics)"
     },
     {
-     "title": "Automation Engineer / Elektrotechniker Anlagenbau (100%) Nr. MW",
+     "title": "Test Automation Engineer (f/m/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Altdorf",
-     "published": "2026-12-10",
+     "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+     "published": "2026-12-12",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/excellent-go4/automation-engineer-elektrotechniker-anlagenbau-100-nr-mw-altdorf-188149",
-     "company": "Excellent Go4"
+     "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
+     "company": "ecosio"
+    },
+    {
+     "title": "QA Automation Engineer - BeReal",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-12-12",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
+     "company": "BeReal"
+    },
+    {
+     "title": "IoT Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Basel, Basel-Stadt, Switzerland",
+     "published": "2026-12-12",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/iot-engineer-basel-51932",
+     "company": "SkyCell AG"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
