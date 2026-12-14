@@ -1,242 +1,246 @@
 {
  "v": 2,
- "date": "2026-12-13",
- "generated_at": "2026-12-13T15:12:29.036891+05:30",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T14:36:16.893983+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how scientists use cerebral organoids to study microcephaly, a condition marked by smaller brain size.",
-   "why_it_matters": "Using human living tissue models lets researchers safely study human-specific developmental disorders that do not show up the same way in animal models.",
+   "objective": "Understand the current physical and structural limitations of brain organoids, specifically focusing on why they lack full maturity, show high batch-to-batch variability, and miss integrated body systems.",
+   "why_it_matters": "Before using living tissue for biological computing or medical testing, we must understand its flaws. Knowing what organoids lack prevents us from overestimating their current capabilities and guides future engineering fixes.",
    "prerequisites": [
-    "Basic knowledge of how brain organoids grow from stem cells",
-    "Understanding that stem cells divide to multiply before turning into specialized cells"
+    "Basic knowledge of 3D cell culture and nutrient diffusion limits",
+    "Understanding of how stem cells differentiate into specialized brain cells",
+    "Familiarity with how neurons form networks and fire electrical signals"
    ],
-   "simple_explanation": "Microcephaly is a condition where a person's head and brain are significantly smaller than typical. By growing tiny 3D brain models from stem cells donated by patients with microcephaly, researchers can watch how the tissue develops differently in real time compared to standard organoids.",
+   "simple_explanation": "Growing a mini-brain in a dish is incredible, but it is far from a real human brain. First, organoid cells stay stuck in an immature, embryonic state rather than fully growing up. Second, because they grow mostly on their own, no two organoids turn out exactly alike, making experiments hard to replicate. Finally, they lack crucial supporting systems like a blood supply, an immune defense, and connections to the rest of the body.",
    "step_by_step": [
-    "Obtain skin or blood cells from a patient with microcephaly and reprogram them back into flexible stem cells.",
-    "Guide these stem cells to grow into cerebral organoids using standard 3D culture methods.",
-    "Observe the growth process under microscopes to track how fast the cells divide and whether the overall tissue structure shrinks compared to healthy controls.",
-    "Analyze the cellular layers to see if neural progenitor cells are dying too early or turning into specialized neurons prematurely."
+    "Examine maturity: Look at gene activity and cell shapes to see that lab-grown neurons resemble fetal tissue rather than adult brain cells.",
+    "Analyze variability: Compare multiple organoids grown from the same batch to see how random cell placement creates different internal structures.",
+    "Identify missing systems: Map out what is absent in a standard dish, such as blood vessels to deliver deep oxygen and immune cells to clear out waste."
    ],
-   "technical_depth": "Microcephaly organoids often show disrupted proliferation kinetics in neural progenitor cells. Premature cell cycle exit depletes the stem cell pool early, leaving fewer progenitor cells available to generate the normal complement of neurons, which directly translates to reduced tissue volume.",
+   "technical_depth": "From a developmental biology perspective, human neurodevelopment takes years of tightly regulated signaling cascades and sensory inputs. Organoids lack the mechanical forces and systemic hormonal environments of a real womb or body. Consequently, they stall at mid-fetal gene expression profiles. Furthermore, stochastic (random) cell division during early self-assembly leads to structural heterogeneity, meaning every organoid develops unique local architectures. Without vascularization, cells in the center inevitably undergo necrosis, restricting maximum viable tissue size and complexity.",
    "misconceptions": [
-    "Misconception: Microcephaly organoids are fully functioning miniature brains with identical symptoms to a human patient. Fact: They are simplified 3D tissue models that only replicate specific aspects of early brain development, not thoughts or consciousness."
+    "Misconception: Organoids are just miniature, fully functioning human brains in a dish. Reality: They are simplified collections of brain cell types lacking organized lobes, sensory input, and consciousness.",
+    "Misconception: All organoids from the same batch are identical copies. Reality: Self-assembly is inherently messy, meaning structural differences between organoids are common."
    ],
    "knowledge_check": [
     {
-     "question": "What is microcephaly?",
-     "answer": "A condition characterized by a significantly smaller brain and head size."
+     "question": "What developmental stage do most current brain organoids resemble?",
+     "answer": "Fetal or embryonic development."
     },
     {
-     "question": "How do scientists create microcephaly organoids?",
-     "answer": "By taking cells from a patient with the condition, turning them into stem cells, and growing them into 3D brain models."
+     "question": "Why do organoids show high variability?",
+     "answer": "Because self-assembly relies on random cell movement and local environmental quirks, making every growth process unique."
     },
     {
-     "question": "What is one reason progenitor cells run out early in microcephaly models?",
-     "answer": "They may exit the cell cycle prematurely, stopping their multiplication too soon."
+     "question": "What major physical system is missing from standard organoid cultures that causes inner cell death?",
+     "answer": "A vascular system (blood vessels)."
     }
    ],
-   "exercise": "List two differences you would expect to see when comparing a healthy control brain organoid to one grown from microcephaly stem cells over a multi-week period.",
-   "summary": "Cerebral organoids built from patient-derived cells offer a window into developmental disorders like microcephaly, helping researchers see how early cell division problems lead to smaller tissue structures.",
-   "next_lesson": "Day 13: Modeling neurodevelopmental conditions like autism using cerebral organoids.",
+   "exercise": "Draw a simple diagram comparing a real human brain with a lab-grown organoid. Label three missing features in the organoid (such as blood vessels, sensory nerves, and adult neural circuits) and write a single sentence for each explaining why its absence limits biological computing.",
+   "summary": "Brain organoids are powerful tools, but they struggle with arrested fetal-stage maturity, unpredictable structural variability, and a total lack of supporting body systems like blood vessels.",
+   "next_lesson": "Day 14: Ethical considerations in organoid intelligence: consciousness, moral status, and data privacy.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how to adjust brain signal measurements to a common scale and prevent artificial cheating in BCI machine learning models through proper separation of data.",
-   "why_it_matters": "If you let information from your test data leak into your training process, your BCI decoder will look brilliant in the laboratory but fail completely on new brain signals in the real world.",
+   "objective": "Understand how to divide brain-computer interface data into training, validation, and testing sets to measure true decoding performance.",
+   "why_it_matters": "Without proper data partitioning, a brain-computer interface decoder can memorize the training session rather than learning actual neural patterns, leading to complete failure when used by a new user or on a new day.",
    "prerequisites": [
-    "Basic familiarity with machine learning classifiers from previous lessons",
-    "Understanding that brain features are represented as numerical values"
+    "Basic familiarity with machine learning classifiers like Support Vector Machines.",
+    "Understanding that brain signals contain considerable individual variability."
    ],
-   "simple_explanation": "Feature scaling means adjusting different types of measurements so they share the same numerical range, preventing large numbers from overpowering small ones. Data leakage is an accidental mistake where the computer sneaks a peek at the testing answers before it finishes studying, resulting in overly optimistic performance scores.",
+   "simple_explanation": "Imagine studying for a major exam using a practice book. If the final test uses the exact same questions from the practice book, you might get a high score simply by memorizing the answers instead of understanding the subject. To know if you truly understand, you need a brand new set of questions. In brain-computer interface development, dividing our data into separate piles ensures our decoder is genuinely learning neural intent rather than cheating.",
    "step_by_step": [
-    "Gather your extracted brain signal features into a dataset.",
-    "Calculate scaling parameters (like minimum and maximum values) using strictly the training portion of your data.",
-    "Apply those exact scaling parameters to both your training and testing sets independently.",
-    "Train your BCI decoder strictly on the scaled training data.",
-    "Evaluate the decoder on the untouched testing data to get an honest performance score."
+    "Collect a continuous recording of brain activity while a user performs various tasks.",
+    "Slice the continuous data into distinct trials or epochs matching specific events.",
+    "Set aside a large portion of these trials as the training set to teach the classifier patterns.",
+    "Set aside a smaller portion as the validation set to tune settings during development.",
+    "Lock away the final portion as the test set, touching it only once at the very end to gauge real-world performance."
    ],
-   "technical_depth": "Scaling methods like Min-Max normalization or Z-score standardization adjust the mean and variance of feature distributions. Data leakage occurs when global operations\u2014such as computing the mean or standard deviation across the entire dataset, or performing feature selection\u2014are applied before splitting the data into training and testing partitions, allowing information from the test set to bias the model parameters.",
+   "technical_depth": "Data splits must respect the temporal or session-based nature of electrophysiological recordings. Randomly shuffling individual time-samples across a continuous recording leaks temporal dependencies due to high autocorrelation in neural signals. Instead, splitting must occur at the block, trial, or whole-session level to accurately simulate real-world deployment where future brain states are unseen.",
    "misconceptions": [
-    "Thinking data leakage only matters when dealing with massive datasets.",
-    "Believing that scaling the entire dataset at once is harmless because it does not change the order of values."
+    "Misconception: Shuffling all data points randomly before splitting is always safe. Reality: Doing this with time-series brain data causes data leakage because adjacent samples share nearly identical values."
    ],
    "knowledge_check": [
     {
-     "question": "Why do we need feature scaling in BCI machine learning?",
-     "answer": "To prevent features with larger numerical ranges from dominating features with smaller numerical ranges."
+     "question": "Why shouldn't we evaluate a BCI decoder using the exact same data it was trained on?",
+     "answer": "It leads to memorization or overfitting, giving a false sense of high accuracy that fails on new data."
     },
     {
-     "question": "What is data leakage?",
-     "answer": "An error where information from the testing subset accidentally influences the training process, causing fake high accuracy."
+     "question": "What is the primary purpose of a test set?",
+     "answer": "To provide a final, unbiased evaluation of how well the decoder generalizes to completely unseen data."
     },
     {
-     "question": "When should you calculate your scaling parameters like mean or standard deviation?",
-     "answer": "Only on the training data, before applying them to the testing data."
+     "question": "Why is random sample shuffling dangerous for continuous EEG or neural recordings?",
+     "answer": "High temporal correlation between adjacent time points causes information leakage between splits."
     }
    ],
-   "exercise": "Take a small list of fake brain feature numbers, calculate the scaling range using only the first half of the list, and apply it to scale both halves separately.",
-   "summary": "Proper scaling gives every brain feature an equal voice, while strict data partitioning prevents your BCI decoder from cheating and ensures it works on truly new data.",
-   "next_lesson": "Introduction to cross-validation strategies for robust BCI evaluation",
+   "exercise": "Take a hypothetical dataset of 100 recorded BCI trials. Write down how you would distribute them into training, validation, and test piles, ensuring you keep entire trials intact rather than splitting individual trials in half.",
+   "summary": "Dividing BCI datasets into training, validation, and test partitions safeguards against memorization, ensuring our models generalize effectively to unfamiliar neural data.",
+   "next_lesson": "Introduction to overfitting and underfitting in BCI models",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Explain PID control with a practical robotics example",
-   "explanation": "PID stands for Proportional, Integral, and Derivative. It is a mathematical feedback loop used in robotics to keep a system at a target value. Proportional looks at the present error, making a correction proportional to how far off you are. Integral looks at past accumulated errors to fix steady-state offsets, like overcoming gravity on an arm. Derivative looks at the future trend or rate of change to slow down before overshooting the target.",
-   "practical_example": "Imagine a mobile robot trying to drive in a straight line along a corridor using an infrared distance sensor on the wall. If the robot drifts too close to the wall, the proportional term pushes it away. If it consistently drifts slightly left due to a heavy wheel, the integral term slowly builds up extra correction. The derivative term prevents the robot from violently swinging side to side by damping sudden steering adjustments.",
-   "exercise": "Write a short conceptual outline or pseudo-code function for a PID loop that controls a robot motor speed based on encoder feedback, showing where the P, I, and D terms are calculated from the error.",
-   "model_answer": "Calculate error as target_speed minus measured_speed. Proportional equals kp times error. Integral equals ki times accumulated error plus current error. Derivative equals kd times current error minus previous error. Output equals P plus I plus D. Save current error as previous error for the next loop cycle.",
-   "why_it_works": "Breaking the control loop into three distinct actions lets beginners understand how to tune a physical robot dynamically without guessing random motor PWM values.",
-   "improvement_tip": "When tuning a physical robot, always tune the Proportional term first until it oscillates slightly, then add Derivative to stop the shaking, and only add Integral if there is a persistent leftover error.",
+   "topic": "Explain an encoder and calculate wheel speed",
+   "explanation": "An encoder is a sensor attached to a motor shaft that tracks rotation. As the shaft spins, the encoder generates a series of digital pulses. By counting these pulses over a specific time window and knowing the number of pulses per full rotation, you can determine how fast the motor is spinning and how far your robot has traveled.",
+   "practical_example": "Imagine building a line-following robot for an engineering college competition in India. To know if your wheels are slipping or moving at the correct velocity, you count the encoder pulses coming from your DC gear motor every 100 milliseconds.",
+   "exercise": "Write a short C function or calculation logic to find wheel speed in RPM (Revolutions Per Minute). Assume your encoder produces 360 pulses per full rotation, and your microcontroller counts 1800 pulses in a 1-second sample window.",
+   "model_answer": "First, find rotations per second: 1800 pulses divided by 360 pulses per rotation equals 5 rotations per second. Next, convert to RPM by multiplying by 60 seconds: 5 times 60 equals 300 RPM.",
+   "why_it_works": "Dividing the total counted pulses by the pulses-per-revolution gives you the exact fraction of a turn completed. Multiplying that by 60 scales the rate from per-second to per-minute, which is the standard unit for motor speed.",
+   "improvement_tip": "Be mindful of overflow if your pulse counter variable is too small, and use hardware timer interrupts to ensure your sampling time window is exact.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Audit a profile for unsupported claims and unclear wording",
-   "explanation": "Recruiters and hiring managers read many LinkedIn profiles and quickly lose trust when they see vague buzzwords or big claims that lack proof. For embedded systems, robotics, and BCI, saying you are an expert in artificial intelligence or advanced microcontrollers without mentioning the specific tool or project context looks suspicious. This session helps you check your profile for unsupported claims and replace them with clear, honest language.",
-   "practical_example": "Instead of writing 'Expert in all wireless communication protocols and advanced brain-computer interfaces,' write 'Implemented UART and SPI communication between an STM32 microcontroller and an EEG sensor for a university project.'",
-   "exercise": "Review your LinkedIn About section or project descriptions. Find one sentence that uses a general buzzword or a claim you cannot prove right now with a project link or lab report, and rewrite it to state the exact tool and task you actually worked on.",
-   "model_answer": "Original: 'Built cutting-edge autonomous robots that solve complex navigation problems.' Revised: 'Programmed an Arduino-based two-wheel robot using ultrasonic sensors to avoid obstacles during a college lab demonstration.'",
-   "why_it_works": "It replaces unproven adjectives with factual, specific engineering tasks. Technical recruiters prefer clear, honest descriptions of student projects over exaggerated claims.",
-   "improvement_tip": "If you cannot point to a specific line of code, schematic, or lab report to back up a skill or statement on your profile, remove it or rewrite it to focus on what you actually built.",
+   "topic": "Write an honest headline focused on embedded systems and robotics",
+   "explanation": "Your LinkedIn headline is the first thing recruiters see under your name. As a beginner engineering student, avoid fake titles like 'Embedded Systems Expert' or 'Robotics Guru.' Instead, use an honest, clear headline that states your current student status, your core interests like microcontrollers or sensor integration, and your goal to secure an internship in India.",
+   "practical_example": "Instead of writing 'Robotics Expert | AI Enthusiast', write 'Electronics Engineering Student | Learning Embedded C, STM32, and ROS | Seeking Robotics & Embedded Systems Internships'",
+   "exercise": "Draft your own 3-part headline on a piece of paper: your current degree or major, two actual hardware or software tools you are actively learning, and your goal of finding an internship.",
+   "model_answer": "B.Tech ECE Student | Building Firmware in C and Python | Looking for Embedded Systems & BCI Internships",
+   "why_it_works": "It immediately tells the recruiter what you study, what you actually know how to touch or code, and what role you want, without making any exaggerated claims.",
+   "improvement_tip": "Do not copy buzzwords from random profiles; only include tools and languages you have used in at least one college lab or personal project.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
-   "focus": "Research design and method for studying brain organoids in biocomputing.",
-   "explanation": "The study outlines a multidisciplinary approach using lab-grown human brain organoids combined with bioengineering tools like microfluidics and microelectrode arrays to record electrical signals, deliver stimuli, and explore learning and memory capabilities.",
-   "limits": "The text does not detail specific trial outcomes or quantitative performance numbers, focusing instead on a proposed framework and emerging technologies.",
+   "focus": "Day 3 focuses on the results, data, and figures showing how brain organoids are grown, stimulated, and measured in the lab.",
+   "explanation": "Based on the provided abstract, researchers have successfully developed standardized 3D brain organoids that contain high cell density, glial cells, and myelin. They use microfluidic systems to keep these organoids alive and healthy over time, and special 3D microelectrode arrays to record their electrical signals.",
+   "limits": "The abstract outlines the tools and goals for measuring learning and memory, but does not provide specific numerical data, graphs, or detailed experimental results.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
    "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "Research design and method",
-   "explanation": "The study used small brain implants to record electrical activity from single brain cells while a participant with paralysis tried to speak. This detailed brain data was then translated into text using computer models.",
-   "limits": "The provided text cuts off at the end, so specific details about all the methods used are partially limited to the abstract's summary.",
+   "focus": "Examining the results and key performance figures of the speech brain-computer interface.",
+   "explanation": "The study achieved a 9.1 percent word error rate for a 50-word vocabulary and a 23.8 percent error rate for a 125,000-word vocabulary. The system translated attempted speech into text at a speed of 62 words per minute, which is significantly faster than prior records and closer to natural conversation speeds.",
+   "limits": "The data is based on a single study participant with paralysis due to amyotrophic lateral sclerosis.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "day": "3 of 3",
-   "phase": "Run it in simulation and engineering judgement",
-   "repository": "ros-navigation/navigation2",
-   "description": "The repository is the main ROS 2 Navigation Framework and System, written primarily in C++. It helps robots navigate autonomously.",
-   "simulation_and_testing_notes": "Based on the provided project files, the repository includes continuous integration workflows and build status badges for multiple ROS distributions (such as Humble, Jazzy, and Lyrical). This indicates that developers heavily rely on automated builds and testing rather than manual guesswork.",
-   "engineering_judgement": "Because the project is actively maintained, relies on C++, and integrates with major robotics and AI sponsors (like Nvidia, AMD, and Dexory), it is suitable for advanced robotics simulation. However, running it requires setting up a proper ROS 2 environment and compatible simulator (like Gazebo), which should be approached cautiously to avoid dependency conflicts.",
-   "small_challenge": "Try to find the documentation link for getting started in the README text and identify which ROS distribution matches your current system setup.",
-   "knowledge_check": "What is the primary programming language used in this navigation framework repository according to the metadata?",
+   "investigation_day": "1 of 3",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "project_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+   "overview": "This repository provides Robot Operating System (ROS) software packages designed for the TurtleBot3 robot, which is primarily written in C++ and uses the Apache-2.0 license.",
+   "related_projects": [
+    "turtlebot3_msgs",
+    "turtlebot3_simulations",
+    "turtlebot3_manipulation",
+    "turtlebot3_applications",
+    "turtlebot3_machine_learning",
+    "turtlebot3_autorace"
+   ],
+   "learning_resources": [
+    "Official ROBOTIS e-Manual for TurtleBot3",
+    "ROBOTIS TurtleBot3 YouTube Playlist",
+    "ROBOTIS Community Forum on Discord"
+   ],
+   "beginner_friendly_explanation": "Imagine TurtleBot3 as a small robot kit that uses a special operating system for robots called ROS. This GitHub repository contains the basic programming code and tools needed to make the robot move, sense its environment, and perform tasks.",
+   "small_challenge": "Browse the list of related projects in the README excerpt and identify which repository is used for simulations.",
+   "knowledge_check": {
+    "question": "What is the primary programming language of this repository according to the metadata?",
+    "options": [
+     "Python",
+     "C++",
+     "Java",
+     "JavaScript"
+    ],
+    "correct_answer": "C++"
+   },
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
-    "full_name": "ros-navigation/navigation2",
-    "html_url": "https://github.com/ros-navigation/navigation2",
-    "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-12-12T23:55:09Z",
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-10T05:34:36Z",
     "language": "C++",
     "archived": false,
-    "license": "NOASSERTION"
-   }
+    "license": "Apache-2.0"
+   },
+   "day": "1 of 3"
   },
   "news": {
    "items": [
     {
      "category": "Business",
-     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
-     "what": "Black Forest Labs acquired the robotics company mimic robotics.",
-     "who": "Black Forest Labs and mimic robotics.",
-     "how": "mimic robotics will now function as a specific robotics division within Black Forest Labs.",
-     "why": "Not stated in the source excerpt.",
-     "limits": "Not stated in the source excerpt.",
-     "learn": "The entities are merging to consolidate robotics operations.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Black Forest Labs acquires mimic robotics",
-     "published": "2026-12-11",
-     "source": "The Robot Report"
+     "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+     "what": "A patent infringement lawsuit filed by Teradyne Robotics against the company Dobot.",
+     "who": "Teradyne Robotics, Shenzhen Dobot, Dobot Europe, Diatom, LW Learningwellsw, and Dobotnu.",
+     "how": "The legal action targets the companies named in the suit regarding collaborative robot (cobot) technology patents. Background (general knowledge): Cobots are robots designed to work alongside humans in shared workspaces.",
+     "why": "To address disputes regarding intellectual property rights in the robotics industry.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Legal conflicts over patent rights are a common occurrence in the competitive robotics market.",
+     "title": "Teradyne Robotics sues China\u2019s Dobot over cobot patents",
+     "published": "2026-12-10",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
-     "category": "Industry view",
-     "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-     "what": "The robotics industry is facing challenges due to an overwhelming amount of data.",
-     "who": "The robotics industry.",
-     "how": "Infrastructure must be updated to process this data effectively for physical AI to grow.",
-     "why": "To allow the industry to scale.",
-     "limits": "Not stated in the source excerpt.",
-     "learn": "Data management infrastructure is a current bottleneck for physical AI development.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "The hidden data problem holding back physical AI",
-     "published": "2026-12-12",
-     "source": "The Robot Report"
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+     "what": "Clinical usage of the Monarch surgical robot for treating kidney stones.",
+     "who": "Johnson & Johnson (J&J) and a medical surgeon.",
+     "how": "The robot performed a procedure that resulted in the patient being discharged quickly and becoming stone-free. Background (general knowledge): Surgical robots assist surgeons by providing enhanced control and visualization during minimally invasive procedures.",
+     "why": "To provide a successful surgical outcome for a patient suffering from kidney stones.",
+     "limits": "The source only provides a single surgeon's positive perspective.",
+     "learn": "Robotic platforms like Monarch are being successfully applied to specific urological procedures.",
+     "title": "A surgeon\u2019s take on J&J\u2019s Monarch robot for kidney stones",
+     "published": "2026-12-09",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
      "category": "Research",
-     "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
-     "what": "Researchers are creating wearable robotic limbs to assist users with daily tasks.",
-     "who": "Researchers.",
-     "how": "Developing additional limbs that users can wear to hold items or help when their hands are busy.",
-     "why": "To provide extra support for tasks like holding doors or managing items while carrying things.",
-     "limits": "Not stated in the source excerpt.",
-     "learn": "Wearable robotics aim to augment human physical capabilities in everyday scenarios.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
-     "published": "2026-12-09",
-     "source": "Robohub"
+     "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+     "what": "The technical difficulty of automating cataract surgery with robots.",
+     "who": "Not stated in the source excerpt",
+     "how": "The process demands a level of precision that is currently difficult for robotic technology to achieve. Background (general knowledge): Micro-surgery requires extreme stability and sub-millimeter accuracy, pushing the limits of current robotic sensors and mechanical actuators.",
+     "why": "To highlight the challenges developers face when attempting to introduce automation to delicate eye surgeries.",
+     "limits": "The source explains that the task is difficult but does not detail specific ongoing research solutions.",
+     "learn": "Surgical precision requirements are a significant barrier to the widespread adoption of robotics in eye surgery.",
+     "title": "Why cataract surgery is an eye-opening challenge for robots",
+     "published": "2026-12-12",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
    ]
   },
   "jobs": {
    "items": [
     {
-     "title": "Computer Vision Intern - Monocular Depth Estimation",
+     "title": "Embedded Software Entwickler (m/w/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Paris",
-     "published": "2026-12-12",
+     "location": "Rostock",
+     "published": "2026-12-13",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/computer-vision-intern-monocular-depth-estimation-paris-307164",
-     "company": "Signal Processing Engineer (RF Processing & Analytics)"
+     "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/embedded-software-entwickler-rostock-264530",
+     "company": "ANGEHEUERT GmbH"
     },
     {
-     "title": "Test Automation Engineer (f/m/d)",
+     "title": "Embedded Software Entwickler (m/w/d) C++",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-     "published": "2026-12-12",
+     "location": "Rostock",
+     "published": "2026-12-13",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
-     "company": "ecosio"
-    },
-    {
-     "title": "QA Automation Engineer - BeReal",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Paris",
-     "published": "2026-12-12",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
-     "company": "BeReal"
-    },
-    {
-     "title": "IoT Engineer",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Basel, Basel-Stadt, Switzerland",
-     "published": "2026-12-12",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/skycell-ag/iot-engineer-basel-51932",
-     "company": "SkyCell AG"
+     "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/embedded-software-entwickler-c-rostock-275862",
+     "company": "ANGEHEUERT GmbH Personalberatung"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",

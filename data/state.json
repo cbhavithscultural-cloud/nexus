@@ -1,20 +1,20 @@
 {
- "oi": 12,
- "bci": 12,
+ "oi": 13,
+ "bci": 13,
  "po": [
   2,
-  3
+  4
  ],
  "pb": [
   2,
-  3
+  4
  ],
  "gh": [
   4,
-  1
+  2
  ],
- "ip": 12,
- "li": 12,
+ "ip": 13,
+ "li": 13,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -142,6 +142,9 @@
   "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
   "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
   "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-  "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/"
+  "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
+  "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+  "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+  "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/"
  ]
 }
