@@ -1,0 +1,212 @@
+{
+ "v": 2,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T20:34:12.938553+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-3.1-flash-lite:Extra data: line 10 column 4 (char 747); gemini-flash-lite-latest:Extra data: line 10 column 4 (char 701); gemini-3.5-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high deman",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how we physically interface with organoids to detect their internal electrical chatter using specialized sensor hardware.",
+   "why_it_matters": "To use organoids as biological computers, we need a reliable 'language' to translate their cellular activity into digital data that human systems can process.",
+   "prerequisites": "Basic understanding of how neurons generate electrical spikes (action potentials) and the concept of chemical-to-electrical signal transduction.",
+   "simple_explanation": "Think of an electrode array like a microphone grid placed in a busy room. Since individual neurons are tiny, we use a substrate embedded with many miniature metal 'ears' (electrodes). When a cell near an electrode fires an electrical pulse, the electrode captures the tiny change in voltage, allowing us to 'hear' the activity patterns of the organoid.",
+   "step_by_step": [
+    "Fabrication: Scientists embed tiny metallic sensors, often made of platinum or gold, into a glass or silicon plate.",
+    "Seeding: The organoid is placed directly onto this plate so that the cells touch the sensors.",
+    "Recording: As ions flow across neuron membranes, they create small electrical fields; the sensors detect these fields as raw voltage changes.",
+    "Amplification: Because the signal from a single cell is extremely faint, it is sent to an amplifier to boost it.",
+    "Digitization: An analog-to-digital converter turns these voltage fluctuations into binary data that a computer can store and analyze."
+   ],
+   "technical_depth": "We focus on extracellular field potentials rather than intracellular recordings. The electrode detects the sum of local ionic currents flowing through the extracellular space. Challenges include signal-to-noise ratio, as multiple neurons near one sensor can cause overlapping signals (spike sorting).",
+   "misconceptions": "A common mistake is thinking the electrode 'injects' electricity into the cell. In standard passive recording, the electrode merely acts as a high-sensitivity voltmeter measuring existing environment changes.",
+   "knowledge_check": [
+    {
+     "question": "What is the primary difference between intracellular and extracellular recording?",
+     "answer": "Intracellular recording requires entering the cell membrane with a needle, while extracellular recording detects electrical signals from outside the cell membrane."
+    },
+    {
+     "question": "Why is signal amplification necessary?",
+     "answer": "The electrical impulses produced by neurons are incredibly weak (microvolts), making them too small to be read accurately by standard computer ports without boosting."
+    },
+    {
+     "question": "What is 'spike sorting'?",
+     "answer": "The process of using algorithms to distinguish between the electrical signals of multiple individual neurons that are all being picked up by the same single electrode."
+    }
+   ],
+   "exercise": "Draw a diagram showing a single neuron and a nearby electrode. Label the 'Synaptic Cleft', the 'Electrode', and the 'Amplifier'. Explain where the voltage jump actually happens (the membrane).",
+   "summary": "Electrode arrays are the essential hardware interface for brain-on-a-chip technology, turning biological electrical events into computer-readable digital signals via passive voltage monitoring.",
+   "next_lesson": "Day 15: Introduction to closed-loop stimulation and how we can influence organoid behavior.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how BCI systems make final decisions by separating brain signal patterns into distinct categories using decision boundaries.",
+   "why_it_matters": "Raw neural features are useless unless the computer can correctly label them, such as deciding if a user is thinking 'move left' or 'move right'.",
+   "prerequisites": "Familiarity with feature extraction and the concept of a training dataset.",
+   "simple_explanation": "Classification is the art of drawing a line in a graph. If you plot brain activity patterns (like alpha wave power), the classifier draws a boundary; anything on one side is 'Action A', and anything on the other is 'Action B'.",
+   "step_by_step": [
+    "Thresholding: Setting a simple numeric cutoff (e.g., if signal > 5 microvolts, activate).",
+    "LDA (Linear Discriminant Analysis): Finding a straight line that best separates two groups by maximizing the distance between their centers.",
+    "SVM (Support Vector Machine): Finding the widest possible 'road' or gap between the two closest data points from different classes to improve accuracy."
+   ],
+   "technical_depth": "LDA assumes data follows a normal distribution and looks for the best projection line to minimize within-class variance. SVM focuses on 'support vectors'\u2014the data points closest to the decision boundary\u2014to define the margin that separates classes, offering robustness against outliers.",
+   "misconceptions": "Thinking that a classifier is 'intelligent'. It is purely a mathematical optimization process that relies entirely on the quality of the input features provided to it.",
+   "knowledge_check": [
+    {
+     "question": "What is the main difference between a threshold and LDA?",
+     "answer": "A threshold uses only one dimension of data, whereas LDA can look at many features simultaneously to find a complex boundary."
+    },
+    {
+     "question": "Why does SVM look for a 'wide margin'?",
+     "answer": "A wider margin reduces the risk of misclassifying new data points that might sit near the boundary."
+    },
+    {
+     "question": "Can a classifier work if the input features are noisy?",
+     "answer": "Technically yes, but noisy inputs usually lead to poor boundaries and high error rates."
+    }
+   ],
+   "exercise": "On a piece of paper, draw two clusters of dots representing 'Relaxed' vs 'Focused' brain states. Draw a line that separates them, then try to draw a second line that maximizes the empty space between the nearest dots of both groups.",
+   "summary": "Classification uses mathematical decision boundaries\u2014ranging from simple thresholds to optimized SVM margins\u2014to turn processed neural features into binary BCI commands.",
+   "next_lesson": "Introduction to performance metrics: Accuracy, Precision, Recall, and F1-score",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Understanding IMU sensors: Bias vs. Noise",
+   "explanation": "An Inertial Measurement Unit (IMU) is a sensor bundle, usually an accelerometer and gyroscope, that tracks how a device moves and tilts in 3D space. 'Bias' is a constant offset; even when the sensor is perfectly still, it might report a non-zero value, like a scale that shows 1kg when nothing is on it. 'Noise' represents random, fast fluctuations in the data caused by internal electronics or environmental interference, making the readings jittery.",
+   "practical_example": "Imagine a quadcopter drone sitting on a flat floor. The IMU should read zero angular velocity. If it reports a constant 2-degree-per-second rotation, that is the 'bias'. If the reading fluctuates rapidly between -0.5 and +0.5 degrees per second while the drone is stationary, that is 'noise'.",
+   "exercise": "If you are coding a stabilization algorithm for a robot, you need to process the raw IMU data. How would you handle bias compared to noise in your software?",
+   "model_answer": "To handle bias, you perform a calibration routine while the robot is stationary to calculate the average error and subtract that constant value from all future readings. To handle noise, you implement a filter, such as a moving average or a low-pass filter, to smooth out the rapid, jittery signal spikes.",
+   "why_it_works": "Subtracting bias fixes long-term drift that would otherwise cause your robot to veer off course. Filtering noise prevents your control loop from over-reacting to fake, high-frequency signals, leading to smoother motor responses.",
+   "improvement_tip": "When preparing for an interview, explain that bias can change with temperature. Mention that high-quality IMUs often have internal temperature sensors to help compensate for these shifts dynamically.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Drafting an About section using evidence-based narratives",
+   "explanation": "Instead of using empty buzzwords like 'passionate learner' or 'robotics expert,' use your About section to link your technical interests to the tangible projects you have actually built. Show recruiters how you apply your skills by describing the 'what' and 'how' of your technical journey.",
+   "practical_example": "Instead of saying 'I have deep expertise in embedded C,' say 'I spent three weeks debugging a sensor-fusion firmware issue on an ARM Cortex-M4 by writing a custom UART driver to monitor real-time data packets.'",
+   "exercise": "Identify one specific technical problem you solved in a recent lab or personal project. Write two sentences describing the challenge and the specific tool or method you used to resolve it.",
+   "model_answer": "I recently navigated a communication failure between an EEG headset and my microcontroller. To fix this, I analyzed the data stream using an oscilloscope to verify signal timing and rewrote the interrupt handler, which stabilized the incoming neural data flow.",
+   "why_it_works": "It demonstrates your technical process, shows you know how to use specific test equipment like an oscilloscope, and proves you understand hardware communication protocols without claiming to be an expert.",
+   "improvement_tip": "Read your current draft and delete any word that could be replaced by a link to a project or a specific technical tool. If you can't point to a project that proves the claim, remove the sentence.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+   "focus": "Engineering brain organoids for biological computing and the associated ethical considerations.",
+   "explanation": "Researchers are creating tiny, lab-grown 3D brain-like structures using stem cells. They aim to use these structures to study learning and memory and eventually use them as biological computers that interact with sensors and machines.",
+   "limits": "The research is in its early stages. It remains uncertain if these organoids can truly perform complex computing or replicate human-level cognition. The development also requires significant advancements in how we grow and communicate with these tissues.",
+   "check": "This summary is based strictly on the provided abstract and confirms high confidence.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "4 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "A high-performance speech neuroprosthesis",
+   "focus": "Engineering and ethical considerations of brain-computer interfaces (BCIs) for speech restoration.",
+   "explanation": "The researchers built a system that translates brain signals into text for people who cannot speak. By placing sensors on the brain, the system interprets the electrical activity of neurons when the person tries to talk, allowing them to communicate much faster than older methods.",
+   "limits": "The technology requires invasive brain surgery, which carries medical risks. There are also significant ethical concerns regarding patient privacy, data security of brain signals, and ensuring that users maintain control over how their interpreted thoughts are used.",
+   "check": "High confidence based on the provided abstract and general knowledge of BCI engineering and ethics.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "4 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "github": {
+   "investigation_day": 2,
+   "topic": "How the TurtleBot3 project works",
+   "summary": "The TurtleBot3 repository functions as a collection of software packages designed for the Robot Operating System (ROS). It acts as the central control interface that allows the physical robot hardware to communicate with computer programs. It coordinates essential tasks like motion control, sensor data processing, and hardware interaction by linking to specialized drivers and secondary packages for tasks like simulation, machine learning, and robotic arm manipulation.",
+   "technologies_involved": [
+    "ROS (Robot Operating System)",
+    "C++",
+    "Dynamixel SDK for motor control"
+   ],
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "explanation_source": "Verified via provided repository metadata and README structure",
+   "external_knowledge": "It is common for robotics projects using ROS to structure their architecture by separating low-level hardware drivers from high-level navigation and behavior software.",
+   "mini_challenge": "Explore the list of related repositories in the README and identify which one you think manages the robot's ability to 'see' its environment using laser sensors.",
+   "knowledge_check": "What is the primary role of the TurtleBot3 repository in relation to the robot's hardware?",
+   "verified_metadata": {
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-10T05:34:36Z",
+    "language": "C++",
+    "archived": false,
+    "license": "Apache-2.0"
+   },
+   "day": "2 of 3"
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+     "what": "A patent infringement lawsuit filed by Teradyne Robotics against the company Dobot.",
+     "who": "Teradyne Robotics, Shenzhen Dobot, Dobot Europe, Diatom, LW Learningwellsw, and Dobotnu.",
+     "how": "The legal action targets the companies named in the suit regarding collaborative robot (cobot) technology patents. Background (general knowledge): Cobots are robots designed to work alongside humans in shared workspaces.",
+     "why": "To address disputes regarding intellectual property rights in the robotics industry.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Legal conflicts over patent rights are a common occurrence in the competitive robotics market.",
+     "title": "Teradyne Robotics sues China\u2019s Dobot over cobot patents",
+     "published": "2026-12-10",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+     "what": "Clinical usage of the Monarch surgical robot for treating kidney stones.",
+     "who": "Johnson & Johnson (J&J) and a medical surgeon.",
+     "how": "The robot performed a procedure that resulted in the patient being discharged quickly and becoming stone-free. Background (general knowledge): Surgical robots assist surgeons by providing enhanced control and visualization during minimally invasive procedures.",
+     "why": "To provide a successful surgical outcome for a patient suffering from kidney stones.",
+     "limits": "The source only provides a single surgeon's positive perspective.",
+     "learn": "Robotic platforms like Monarch are being successfully applied to specific urological procedures.",
+     "title": "A surgeon\u2019s take on J&J\u2019s Monarch robot for kidney stones",
+     "published": "2026-12-09",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+     "what": "The technical difficulty of automating cataract surgery with robots.",
+     "who": "Not stated in the source excerpt",
+     "how": "The process demands a level of precision that is currently difficult for robotic technology to achieve. Background (general knowledge): Micro-surgery requires extreme stability and sub-millimeter accuracy, pushing the limits of current robotic sensors and mechanical actuators.",
+     "why": "To highlight the challenges developers face when attempting to introduce automation to delicate eye surgeries.",
+     "limits": "The source explains that the task is difficult but does not detail specific ongoing research solutions.",
+     "learn": "Surgical precision requirements are a significant barrier to the widespread adoption of robotics in eye surgery.",
+     "title": "Why cataract surgery is an eye-opening challenge for robots",
+     "published": "2026-12-12",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Test Automation Engineer UiPath/Tosca",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-14",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692",
+     "company": "Infometis AG"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

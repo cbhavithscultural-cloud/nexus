@@ -1,170 +1,141 @@
 {
  "v": 2,
- "date": "2026-12-14",
- "generated_at": "2026-12-14T15:32:39.459326+05:30",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T20:34:12.938553+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-3.1-flash-lite:Extra data: line 10 column 4 (char 747); gemini-flash-lite-latest:Extra data: line 10 column 4 (char 701); gemini-3.5-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high deman",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand the current physical and structural limitations of brain organoids, specifically focusing on why they lack full maturity, show high batch-to-batch variability, and miss integrated body systems.",
-   "why_it_matters": "Before using living tissue for biological computing or medical testing, we must understand its flaws. Knowing what organoids lack prevents us from overestimating their current capabilities and guides future engineering fixes.",
-   "prerequisites": [
-    "Basic knowledge of 3D cell culture and nutrient diffusion limits",
-    "Understanding of how stem cells differentiate into specialized brain cells",
-    "Familiarity with how neurons form networks and fire electrical signals"
-   ],
-   "simple_explanation": "Growing a mini-brain in a dish is incredible, but it is far from a real human brain. First, organoid cells stay stuck in an immature, embryonic state rather than fully growing up. Second, because they grow mostly on their own, no two organoids turn out exactly alike, making experiments hard to replicate. Finally, they lack crucial supporting systems like a blood supply, an immune defense, and connections to the rest of the body.",
+   "objective": "Understand how we physically interface with organoids to detect their internal electrical chatter using specialized sensor hardware.",
+   "why_it_matters": "To use organoids as biological computers, we need a reliable 'language' to translate their cellular activity into digital data that human systems can process.",
+   "prerequisites": "Basic understanding of how neurons generate electrical spikes (action potentials) and the concept of chemical-to-electrical signal transduction.",
+   "simple_explanation": "Think of an electrode array like a microphone grid placed in a busy room. Since individual neurons are tiny, we use a substrate embedded with many miniature metal 'ears' (electrodes). When a cell near an electrode fires an electrical pulse, the electrode captures the tiny change in voltage, allowing us to 'hear' the activity patterns of the organoid.",
    "step_by_step": [
-    "Examine maturity: Look at gene activity and cell shapes to see that lab-grown neurons resemble fetal tissue rather than adult brain cells.",
-    "Analyze variability: Compare multiple organoids grown from the same batch to see how random cell placement creates different internal structures.",
-    "Identify missing systems: Map out what is absent in a standard dish, such as blood vessels to deliver deep oxygen and immune cells to clear out waste."
+    "Fabrication: Scientists embed tiny metallic sensors, often made of platinum or gold, into a glass or silicon plate.",
+    "Seeding: The organoid is placed directly onto this plate so that the cells touch the sensors.",
+    "Recording: As ions flow across neuron membranes, they create small electrical fields; the sensors detect these fields as raw voltage changes.",
+    "Amplification: Because the signal from a single cell is extremely faint, it is sent to an amplifier to boost it.",
+    "Digitization: An analog-to-digital converter turns these voltage fluctuations into binary data that a computer can store and analyze."
    ],
-   "technical_depth": "From a developmental biology perspective, human neurodevelopment takes years of tightly regulated signaling cascades and sensory inputs. Organoids lack the mechanical forces and systemic hormonal environments of a real womb or body. Consequently, they stall at mid-fetal gene expression profiles. Furthermore, stochastic (random) cell division during early self-assembly leads to structural heterogeneity, meaning every organoid develops unique local architectures. Without vascularization, cells in the center inevitably undergo necrosis, restricting maximum viable tissue size and complexity.",
-   "misconceptions": [
-    "Misconception: Organoids are just miniature, fully functioning human brains in a dish. Reality: They are simplified collections of brain cell types lacking organized lobes, sensory input, and consciousness.",
-    "Misconception: All organoids from the same batch are identical copies. Reality: Self-assembly is inherently messy, meaning structural differences between organoids are common."
-   ],
+   "technical_depth": "We focus on extracellular field potentials rather than intracellular recordings. The electrode detects the sum of local ionic currents flowing through the extracellular space. Challenges include signal-to-noise ratio, as multiple neurons near one sensor can cause overlapping signals (spike sorting).",
+   "misconceptions": "A common mistake is thinking the electrode 'injects' electricity into the cell. In standard passive recording, the electrode merely acts as a high-sensitivity voltmeter measuring existing environment changes.",
    "knowledge_check": [
     {
-     "question": "What developmental stage do most current brain organoids resemble?",
-     "answer": "Fetal or embryonic development."
+     "question": "What is the primary difference between intracellular and extracellular recording?",
+     "answer": "Intracellular recording requires entering the cell membrane with a needle, while extracellular recording detects electrical signals from outside the cell membrane."
     },
     {
-     "question": "Why do organoids show high variability?",
-     "answer": "Because self-assembly relies on random cell movement and local environmental quirks, making every growth process unique."
+     "question": "Why is signal amplification necessary?",
+     "answer": "The electrical impulses produced by neurons are incredibly weak (microvolts), making them too small to be read accurately by standard computer ports without boosting."
     },
     {
-     "question": "What major physical system is missing from standard organoid cultures that causes inner cell death?",
-     "answer": "A vascular system (blood vessels)."
+     "question": "What is 'spike sorting'?",
+     "answer": "The process of using algorithms to distinguish between the electrical signals of multiple individual neurons that are all being picked up by the same single electrode."
     }
    ],
-   "exercise": "Draw a simple diagram comparing a real human brain with a lab-grown organoid. Label three missing features in the organoid (such as blood vessels, sensory nerves, and adult neural circuits) and write a single sentence for each explaining why its absence limits biological computing.",
-   "summary": "Brain organoids are powerful tools, but they struggle with arrested fetal-stage maturity, unpredictable structural variability, and a total lack of supporting body systems like blood vessels.",
-   "next_lesson": "Day 14: Ethical considerations in organoid intelligence: consciousness, moral status, and data privacy.",
+   "exercise": "Draw a diagram showing a single neuron and a nearby electrode. Label the 'Synaptic Cleft', the 'Electrode', and the 'Amplifier'. Explain where the voltage jump actually happens (the membrane).",
+   "summary": "Electrode arrays are the essential hardware interface for brain-on-a-chip technology, turning biological electrical events into computer-readable digital signals via passive voltage monitoring.",
+   "next_lesson": "Day 15: Introduction to closed-loop stimulation and how we can influence organoid behavior.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how to divide brain-computer interface data into training, validation, and testing sets to measure true decoding performance.",
-   "why_it_matters": "Without proper data partitioning, a brain-computer interface decoder can memorize the training session rather than learning actual neural patterns, leading to complete failure when used by a new user or on a new day.",
-   "prerequisites": [
-    "Basic familiarity with machine learning classifiers like Support Vector Machines.",
-    "Understanding that brain signals contain considerable individual variability."
-   ],
-   "simple_explanation": "Imagine studying for a major exam using a practice book. If the final test uses the exact same questions from the practice book, you might get a high score simply by memorizing the answers instead of understanding the subject. To know if you truly understand, you need a brand new set of questions. In brain-computer interface development, dividing our data into separate piles ensures our decoder is genuinely learning neural intent rather than cheating.",
+   "objective": "Understand how BCI systems make final decisions by separating brain signal patterns into distinct categories using decision boundaries.",
+   "why_it_matters": "Raw neural features are useless unless the computer can correctly label them, such as deciding if a user is thinking 'move left' or 'move right'.",
+   "prerequisites": "Familiarity with feature extraction and the concept of a training dataset.",
+   "simple_explanation": "Classification is the art of drawing a line in a graph. If you plot brain activity patterns (like alpha wave power), the classifier draws a boundary; anything on one side is 'Action A', and anything on the other is 'Action B'.",
    "step_by_step": [
-    "Collect a continuous recording of brain activity while a user performs various tasks.",
-    "Slice the continuous data into distinct trials or epochs matching specific events.",
-    "Set aside a large portion of these trials as the training set to teach the classifier patterns.",
-    "Set aside a smaller portion as the validation set to tune settings during development.",
-    "Lock away the final portion as the test set, touching it only once at the very end to gauge real-world performance."
+    "Thresholding: Setting a simple numeric cutoff (e.g., if signal > 5 microvolts, activate).",
+    "LDA (Linear Discriminant Analysis): Finding a straight line that best separates two groups by maximizing the distance between their centers.",
+    "SVM (Support Vector Machine): Finding the widest possible 'road' or gap between the two closest data points from different classes to improve accuracy."
    ],
-   "technical_depth": "Data splits must respect the temporal or session-based nature of electrophysiological recordings. Randomly shuffling individual time-samples across a continuous recording leaks temporal dependencies due to high autocorrelation in neural signals. Instead, splitting must occur at the block, trial, or whole-session level to accurately simulate real-world deployment where future brain states are unseen.",
-   "misconceptions": [
-    "Misconception: Shuffling all data points randomly before splitting is always safe. Reality: Doing this with time-series brain data causes data leakage because adjacent samples share nearly identical values."
-   ],
+   "technical_depth": "LDA assumes data follows a normal distribution and looks for the best projection line to minimize within-class variance. SVM focuses on 'support vectors'\u2014the data points closest to the decision boundary\u2014to define the margin that separates classes, offering robustness against outliers.",
+   "misconceptions": "Thinking that a classifier is 'intelligent'. It is purely a mathematical optimization process that relies entirely on the quality of the input features provided to it.",
    "knowledge_check": [
     {
-     "question": "Why shouldn't we evaluate a BCI decoder using the exact same data it was trained on?",
-     "answer": "It leads to memorization or overfitting, giving a false sense of high accuracy that fails on new data."
+     "question": "What is the main difference between a threshold and LDA?",
+     "answer": "A threshold uses only one dimension of data, whereas LDA can look at many features simultaneously to find a complex boundary."
     },
     {
-     "question": "What is the primary purpose of a test set?",
-     "answer": "To provide a final, unbiased evaluation of how well the decoder generalizes to completely unseen data."
+     "question": "Why does SVM look for a 'wide margin'?",
+     "answer": "A wider margin reduces the risk of misclassifying new data points that might sit near the boundary."
     },
     {
-     "question": "Why is random sample shuffling dangerous for continuous EEG or neural recordings?",
-     "answer": "High temporal correlation between adjacent time points causes information leakage between splits."
+     "question": "Can a classifier work if the input features are noisy?",
+     "answer": "Technically yes, but noisy inputs usually lead to poor boundaries and high error rates."
     }
    ],
-   "exercise": "Take a hypothetical dataset of 100 recorded BCI trials. Write down how you would distribute them into training, validation, and test piles, ensuring you keep entire trials intact rather than splitting individual trials in half.",
-   "summary": "Dividing BCI datasets into training, validation, and test partitions safeguards against memorization, ensuring our models generalize effectively to unfamiliar neural data.",
-   "next_lesson": "Introduction to overfitting and underfitting in BCI models",
+   "exercise": "On a piece of paper, draw two clusters of dots representing 'Relaxed' vs 'Focused' brain states. Draw a line that separates them, then try to draw a second line that maximizes the empty space between the nearest dots of both groups.",
+   "summary": "Classification uses mathematical decision boundaries\u2014ranging from simple thresholds to optimized SVM margins\u2014to turn processed neural features into binary BCI commands.",
+   "next_lesson": "Introduction to performance metrics: Accuracy, Precision, Recall, and F1-score",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Explain an encoder and calculate wheel speed",
-   "explanation": "An encoder is a sensor attached to a motor shaft that tracks rotation. As the shaft spins, the encoder generates a series of digital pulses. By counting these pulses over a specific time window and knowing the number of pulses per full rotation, you can determine how fast the motor is spinning and how far your robot has traveled.",
-   "practical_example": "Imagine building a line-following robot for an engineering college competition in India. To know if your wheels are slipping or moving at the correct velocity, you count the encoder pulses coming from your DC gear motor every 100 milliseconds.",
-   "exercise": "Write a short C function or calculation logic to find wheel speed in RPM (Revolutions Per Minute). Assume your encoder produces 360 pulses per full rotation, and your microcontroller counts 1800 pulses in a 1-second sample window.",
-   "model_answer": "First, find rotations per second: 1800 pulses divided by 360 pulses per rotation equals 5 rotations per second. Next, convert to RPM by multiplying by 60 seconds: 5 times 60 equals 300 RPM.",
-   "why_it_works": "Dividing the total counted pulses by the pulses-per-revolution gives you the exact fraction of a turn completed. Multiplying that by 60 scales the rate from per-second to per-minute, which is the standard unit for motor speed.",
-   "improvement_tip": "Be mindful of overflow if your pulse counter variable is too small, and use hardware timer interrupts to ensure your sampling time window is exact.",
+   "topic": "Understanding IMU sensors: Bias vs. Noise",
+   "explanation": "An Inertial Measurement Unit (IMU) is a sensor bundle, usually an accelerometer and gyroscope, that tracks how a device moves and tilts in 3D space. 'Bias' is a constant offset; even when the sensor is perfectly still, it might report a non-zero value, like a scale that shows 1kg when nothing is on it. 'Noise' represents random, fast fluctuations in the data caused by internal electronics or environmental interference, making the readings jittery.",
+   "practical_example": "Imagine a quadcopter drone sitting on a flat floor. The IMU should read zero angular velocity. If it reports a constant 2-degree-per-second rotation, that is the 'bias'. If the reading fluctuates rapidly between -0.5 and +0.5 degrees per second while the drone is stationary, that is 'noise'.",
+   "exercise": "If you are coding a stabilization algorithm for a robot, you need to process the raw IMU data. How would you handle bias compared to noise in your software?",
+   "model_answer": "To handle bias, you perform a calibration routine while the robot is stationary to calculate the average error and subtract that constant value from all future readings. To handle noise, you implement a filter, such as a moving average or a low-pass filter, to smooth out the rapid, jittery signal spikes.",
+   "why_it_works": "Subtracting bias fixes long-term drift that would otherwise cause your robot to veer off course. Filtering noise prevents your control loop from over-reacting to fake, high-frequency signals, leading to smoother motor responses.",
+   "improvement_tip": "When preparing for an interview, explain that bias can change with temperature. Mention that high-quality IMUs often have internal temperature sensors to help compensate for these shifts dynamically.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Write an honest headline focused on embedded systems and robotics",
-   "explanation": "Your LinkedIn headline is the first thing recruiters see under your name. As a beginner engineering student, avoid fake titles like 'Embedded Systems Expert' or 'Robotics Guru.' Instead, use an honest, clear headline that states your current student status, your core interests like microcontrollers or sensor integration, and your goal to secure an internship in India.",
-   "practical_example": "Instead of writing 'Robotics Expert | AI Enthusiast', write 'Electronics Engineering Student | Learning Embedded C, STM32, and ROS | Seeking Robotics & Embedded Systems Internships'",
-   "exercise": "Draft your own 3-part headline on a piece of paper: your current degree or major, two actual hardware or software tools you are actively learning, and your goal of finding an internship.",
-   "model_answer": "B.Tech ECE Student | Building Firmware in C and Python | Looking for Embedded Systems & BCI Internships",
-   "why_it_works": "It immediately tells the recruiter what you study, what you actually know how to touch or code, and what role you want, without making any exaggerated claims.",
-   "improvement_tip": "Do not copy buzzwords from random profiles; only include tools and languages you have used in at least one college lab or personal project.",
+   "topic": "Drafting an About section using evidence-based narratives",
+   "explanation": "Instead of using empty buzzwords like 'passionate learner' or 'robotics expert,' use your About section to link your technical interests to the tangible projects you have actually built. Show recruiters how you apply your skills by describing the 'what' and 'how' of your technical journey.",
+   "practical_example": "Instead of saying 'I have deep expertise in embedded C,' say 'I spent three weeks debugging a sensor-fusion firmware issue on an ARM Cortex-M4 by writing a custom UART driver to monitor real-time data packets.'",
+   "exercise": "Identify one specific technical problem you solved in a recent lab or personal project. Write two sentences describing the challenge and the specific tool or method you used to resolve it.",
+   "model_answer": "I recently navigated a communication failure between an EEG headset and my microcontroller. To fix this, I analyzed the data stream using an oscilloscope to verify signal timing and rewrote the interrupt handler, which stabilized the incoming neural data flow.",
+   "why_it_works": "It demonstrates your technical process, shows you know how to use specific test equipment like an oscilloscope, and proves you understand hardware communication protocols without claiming to be an expert.",
+   "improvement_tip": "Read your current draft and delete any word that could be replaced by a link to a project or a specific technical tool. If you can't point to a project that proves the claim, remove the sentence.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
-   "focus": "Day 3 focuses on the results, data, and figures showing how brain organoids are grown, stimulated, and measured in the lab.",
-   "explanation": "Based on the provided abstract, researchers have successfully developed standardized 3D brain organoids that contain high cell density, glial cells, and myelin. They use microfluidic systems to keep these organoids alive and healthy over time, and special 3D microelectrode arrays to record their electrical signals.",
-   "limits": "The abstract outlines the tools and goals for measuring learning and memory, but does not provide specific numerical data, graphs, or detailed experimental results.",
-   "check": "high",
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+   "focus": "Engineering brain organoids for biological computing and the associated ethical considerations.",
+   "explanation": "Researchers are creating tiny, lab-grown 3D brain-like structures using stem cells. They aim to use these structures to study learning and memory and eventually use them as biological computers that interact with sensors and machines.",
+   "limits": "The research is in its early stages. It remains uncertain if these organoids can truly perform complex computing or replicate human-level cognition. The development also requires significant advancements in how we grow and communicate with these tissues.",
+   "check": "This summary is based strictly on the provided abstract and confirms high confidence.",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "Examining the results and key performance figures of the speech brain-computer interface.",
-   "explanation": "The study achieved a 9.1 percent word error rate for a 50-word vocabulary and a 23.8 percent error rate for a 125,000-word vocabulary. The system translated attempted speech into text at a speed of 62 words per minute, which is significantly faster than prior records and closer to natural conversation speeds.",
-   "limits": "The data is based on a single study participant with paralysis due to amyotrophic lateral sclerosis.",
-   "check": "high",
+   "paper": "A high-performance speech neuroprosthesis",
+   "focus": "Engineering and ethical considerations of brain-computer interfaces (BCIs) for speech restoration.",
+   "explanation": "The researchers built a system that translates brain signals into text for people who cannot speak. By placing sensors on the brain, the system interprets the electrical activity of neurons when the person tries to talk, allowing them to communicate much faster than older methods.",
+   "limits": "The technology requires invasive brain surgery, which carries medical risks. There are also significant ethical concerns regarding patient privacy, data security of brain signals, and ensuring that users maintain control over how their interpreted thoughts are used.",
+   "check": "High confidence based on the provided abstract and general knowledge of BCI engineering and ethics.",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "investigation_day": "1 of 3",
-   "project_name": "ROBOTIS-GIT/turtlebot3",
-   "project_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
-   "overview": "This repository provides Robot Operating System (ROS) software packages designed for the TurtleBot3 robot, which is primarily written in C++ and uses the Apache-2.0 license.",
-   "related_projects": [
-    "turtlebot3_msgs",
-    "turtlebot3_simulations",
-    "turtlebot3_manipulation",
-    "turtlebot3_applications",
-    "turtlebot3_machine_learning",
-    "turtlebot3_autorace"
+   "investigation_day": 2,
+   "topic": "How the TurtleBot3 project works",
+   "summary": "The TurtleBot3 repository functions as a collection of software packages designed for the Robot Operating System (ROS). It acts as the central control interface that allows the physical robot hardware to communicate with computer programs. It coordinates essential tasks like motion control, sensor data processing, and hardware interaction by linking to specialized drivers and secondary packages for tasks like simulation, machine learning, and robotic arm manipulation.",
+   "technologies_involved": [
+    "ROS (Robot Operating System)",
+    "C++",
+    "Dynamixel SDK for motor control"
    ],
-   "learning_resources": [
-    "Official ROBOTIS e-Manual for TurtleBot3",
-    "ROBOTIS TurtleBot3 YouTube Playlist",
-    "ROBOTIS Community Forum on Discord"
-   ],
-   "beginner_friendly_explanation": "Imagine TurtleBot3 as a small robot kit that uses a special operating system for robots called ROS. This GitHub repository contains the basic programming code and tools needed to make the robot move, sense its environment, and perform tasks.",
-   "small_challenge": "Browse the list of related projects in the README excerpt and identify which repository is used for simulations.",
-   "knowledge_check": {
-    "question": "What is the primary programming language of this repository according to the metadata?",
-    "options": [
-     "Python",
-     "C++",
-     "Java",
-     "JavaScript"
-    ],
-    "correct_answer": "C++"
-   },
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "explanation_source": "Verified via provided repository metadata and README structure",
+   "external_knowledge": "It is common for robotics projects using ROS to structure their architecture by separating low-level hardware drivers from high-level navigation and behavior software.",
+   "mini_challenge": "Explore the list of related repositories in the README and identify which one you think manages the robot's ability to 'see' its environment using laser sensors.",
+   "knowledge_check": "What is the primary role of the TurtleBot3 repository in relation to the robot's hardware?",
    "verified_metadata": {
     "full_name": "ROBOTIS-GIT/turtlebot3",
     "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
@@ -174,7 +145,7 @@
     "archived": false,
     "license": "Apache-2.0"
    },
-   "day": "1 of 3"
+   "day": "2 of 3"
   },
   "news": {
    "items": [
@@ -225,22 +196,13 @@
   "jobs": {
    "items": [
     {
-     "title": "Embedded Software Entwickler (m/w/d)",
+     "title": "Test Automation Engineer UiPath/Tosca",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Rostock",
-     "published": "2026-12-13",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-14",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/embedded-software-entwickler-rostock-264530",
-     "company": "ANGEHEUERT GmbH"
-    },
-    {
-     "title": "Embedded Software Entwickler (m/w/d) C++",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Rostock",
-     "published": "2026-12-13",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/embedded-software-entwickler-c-rostock-275862",
-     "company": "ANGEHEUERT GmbH Personalberatung"
+     "url": "https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692",
+     "company": "Infometis AG"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
