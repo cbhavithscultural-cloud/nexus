@@ -1,0 +1,243 @@
+{
+ "v": 2,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T14:48:24.436976+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): model returned no usable items",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Learn how to read raster plots and understand basic neural activity data from brain organoids.",
+   "why_it_matters": "Raster plots turn invisible biological electricity into a clear picture, allowing scientists to see when and how lab-grown brain tissue fires signals.",
+   "prerequisites": [
+    "Basic familiarity with multielectrode arrays (MEAs) and how they record electrical voltage.",
+    "Understanding that neurons communicate using rapid electrical spikes."
+   ],
+   "simple_explanation": "Imagine a musical score where every note is a single electrical pop from a neuron. A raster plot is a chart that displays these pops over time. Each row represents a different recording electrode, and every tick mark or dot represents an electrical spike fired by a cell near that electrode.",
+   "step_by_step": [
+    "Collect raw voltage data from the multiple microscopic sensors touching the organoid.",
+    "Run a computer filter to spot sharp, tall voltage spikes that stand for cell firings, ignoring background noise.",
+    "Assign a horizontal row on a graph to each specific electrode sensor.",
+    "Plot a vertical tick mark at the exact millisecond a spike occurs, creating a pattern that reveals group activity over time."
+   ],
+   "technical_depth": "Raster plots visually organize spike train data into a two-dimensional matrix where the x-axis represents time and the y-axis represents channel or neuron index. While they do not show the shape or amplitude of individual waveforms, they excel at highlighting population-level patterns like synchronized network bursts or rhythmic oscillations across the living tissue.",
+   "misconceptions": [
+    "Misconception: Each tick mark on a raster plot represents a single whole neuron. Reality: One electrode often picks up signals from multiple nearby cells, or a single cell's spike might spread across adjacent sensors.",
+    "Misconception: Raster plots show how strong a signal is. Reality: They only show the exact timing of when a spike happened, not its height or electrical power."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What do the x-axis and y-axis typically represent on a raster plot?",
+     "answer": "The x-axis represents time, and the y-axis represents the specific electrode channel or neuron."
+    },
+    {
+     "question": "Does a single tick mark show the precise shape of a voltage wave?",
+     "answer": "No, a tick mark only notes the exact moment a spike occurred, stripping away waveform shape details."
+    },
+    {
+     "question": "Why might multiple ticks appear in a vertical line across many rows simultaneously?",
+     "answer": "It indicates a synchronized network burst where many parts of the organoid fire electrical spikes at the same time."
+    }
+   ],
+   "exercise": "Draw a blank grid with 3 rows (representing 3 electrodes) and a timeline from 0 to 10 seconds. Place random tick marks to simulate a quiet period, then cluster several vertical lines together around second 5 to simulate a synchronized burst of activity.",
+   "summary": "Raster plots provide a straightforward visual map of neural spike timings across multiple sensors, making it easy to spot patterns, rhythms, and group bursts in organoid data.",
+   "next_lesson": "Day 16: Analyzing spike frequency, bursts, and network synchronization metrics.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how confusion matrices, accuracy, and balanced metrics reveal the true performance of a BCI classifier, especially when certain brain states occur much more often than others.",
+   "why_it_matters": "If your BCI tries to detect a rare intent\u2014like an emergency stop signal\u2014a naive accuracy score can look deceptively high simply by guessing the common state. Balanced metrics and confusion matrices ensure your device is truly listening to all intended commands.",
+   "prerequisites": [
+    "Basic understanding of BCI classification and binary outcomes",
+    "Familiarity with the concept of training and test sets"
+   ],
+   "simple_explanation": "Imagine a grid that tallies up every time your brain-computer interface guessed right or wrong. This grid is a confusion matrix. While overall accuracy gives a single percentage of correct guesses, balanced metrics correct for situations where one brain command happens way more often than another, giving you an honest report card.",
+   "step_by_step": [
+    "Step 1: Collect predictions from your BCI test set and line them up against what the user actually intended.",
+    "Step 2: Build a four-box grid (confusion matrix) counting True Positives, True Negatives, False Positives, and False Negatives.",
+    "Step 3: Calculate standard accuracy by dividing total correct predictions by all predictions.",
+    "Step 4: Calculate balanced accuracy by finding the average accuracy achieved for each individual class, neutralizing class imbalance."
+   ],
+   "technical_depth": "Standard accuracy is defined as (TP + TN) / (TP + TN + FP + FN). When dataset classes are heavily skewed\u2014for instance, 95 percent resting state and 5 percent movement intent\u2014a dummy classifier predicting rest achieves 95 percent accuracy while being completely useless for movement. Balanced accuracy resolves this by averaging the recall of each individual class, expressed as (Sensitivity + Specificity) / 2 in binary cases.",
+   "misconceptions": [
+    "Misconception: A high accuracy score always means a reliable BCI model.",
+    "Correction: High accuracy can be entirely misleading if your dataset has an uneven distribution of commands."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the primary purpose of a confusion matrix?",
+     "answer": "To break down correct and incorrect predictions class by class rather than giving a single lumped score."
+    },
+    {
+     "question": "Why can standard accuracy be deceptive in BCI evaluations?",
+     "answer": "It can be inflated by imbalanced datasets where one class appears much more frequently than another."
+    },
+    {
+     "question": "How does balanced accuracy handle uneven data classes?",
+     "answer": "It averages the performance rates of each individual class so that rare commands carry equal weight in the final score."
+    }
+   ],
+   "exercise": "Take a hypothetical BCI test log of 100 trials where the user attempted a left-hand movement 10 times and a rest state 90 times. Your model guessed 'rest' for every single trial. Draw a 2x2 confusion matrix, calculate the standard accuracy, calculate the balanced accuracy, and write down why they differ so drastically.",
+   "summary": "Confusion matrices provide a transparent breakdown of BCI classification errors, while balanced metrics ensure that rare but vital neural intents are not masked by majority class dominance.",
+   "next_lesson": "Introduction to receiver operating characteristic (ROC) curves and area under the curve (AUC)",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Write a concise technical email to an internship recruiter",
+   "explanation": "When applying for robotics, BCI, or embedded systems internships in India, hiring managers and recruiters are busy engineers or HR professionals who skim through dozens of emails daily. A strong technical email must respect their time by getting straight to the point. It should state the specific role you are targeting, highlight one or two relevant hands-on hardware or firmware projects, link directly to your code or documentation, and clearly specify your availability.",
+   "practical_example": "Instead of sending a long paragraph about your academic background, write: 'Subject: Embedded Firmware Intern Application - [Your Name] - [College Name]. Hi Team, I am an undergraduate engineering student building open-source STM32 motor controllers and reading EEG sensor signals via SPI. I am writing to apply for the Embedded Systems Internship for Summer. My GitHub profile (github.com/username) includes a bare-metal C project implementing circular buffers for UART sensor logging. I am available for a six-month full-time internship starting in June.'",
+   "exercise": "Draft a short email template to a robotics startup recruiter in Bengaluru, introducing yourself as an engineering student, mentioning a specific project (like an IMU balancing robot or an I2C sensor interface), and linking to your code repository.",
+   "model_answer": "Subject: Robotics Internship Application - [Your Name] - [Your College]. Dear Hiring Team, I am a final-year electrical engineering student specializing in hardware-software integration. I built a self-balancing robot using an IMU and a PID loop implemented in C on an ESP32 microcontroller (link to repo). I would love to contribute to your mobile robotics team as an intern this summer. Thank you for your time.",
+   "why_it_works": "It puts the most important details\u2014role, core technical skill, and a proof-of-work link\u2014in the first three sentences, making it effortless for a recruiter to evaluate your technical fit instantly.",
+   "improvement_tip": "Avoid vague phrases like 'passionate about robotics'; instead, name the exact microcontrollers, communication protocols, or tools you have successfully used in your projects.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Describe a robotics project using problem, design, test and result",
+   "explanation": "When writing about a project on LinkedIn, organizing your text into four clear steps\u2014problem, design, test, and result\u2014makes it easy for engineering recruiters to understand what you built. Instead of writing a confusing paragraph of text, show them the challenge you faced, how you planned your hardware or software fix, how you checked if it worked, and what the final outcome was.",
+   "practical_example": "For a line-following robot project, state the problem (the robot drifted off curves at high speeds), the design (added a PID control loop in C on an Arduino), the test (ran trials on a track with sharp 90-degree turns), and the result (reduced track completion time by tracking error adjustments).",
+   "exercise": "Pick one college lab project or personal build related to robotics, BCI, or embedded systems. Write four single sentences following the structure: Problem, Design, Test, and Result, using only facts from your actual work.",
+   "model_answer": "Problem: Our Bluetooth-controlled wheeled robot kept losing connection when motors drew peak current. Design: Added a separate 5V regulator circuit to isolate the microcontroller power supply from motor noise. Test: Measured voltage drops with a multimeter while running motors at maximum speed. Result: Maintained a stable wireless connection without microcontroller reboots during operation.",
+   "why_it_works": "It guides the recruiter through your engineering workflow step by step, proving you can identify a technical flaw, plan a sensible fix, verify it with tools, and achieve a working system.",
+   "improvement_tip": "Keep your design step focused on the core engineering choice rather than listing every single generic component you used.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+   "focus": "Exploring the use of human brain organoids grown in labs to create a new type of biological computing and study learning and memory.",
+   "explanation": "Researchers are combining stem cell science, bioengineering, and advanced computer interfaces to grow 3D brain organoids. By using microfluidic systems and special sensor arrays, they aim to train these living tissues using electrical signals and connect them to computers and real-world devices.",
+   "limits": "The text notes that these are early-stage developments, and the long-term computational potential and ethical responsibilities are still being explored.",
+   "check": {
+    "question_1": "What are brain organoids mainly made from?",
+    "answer_1": "Human stem cells.",
+    "question_2": "What technology is used to record electrical signals from the organoids?",
+    "answer_2": "3D microelectrode arrays.",
+    "question_3": "What is the primary goal of organoid intelligence (OI)?",
+    "answer_3": "To create a form of genuine biological computing and study learning and memory in a lab setting.",
+    "confidence": "high"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "5 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Decoding brain signals from attempted speech into readable text using tiny brain sensors.",
+   "explanation": "This study helped a person with paralysis communicate much faster and with a larger vocabulary than ever before by translating their brain activity into written words.",
+   "limits": "The approach was tested with a single participant, and the error rate increases when using a massive vocabulary compared to a small one.",
+   "check": {
+    "question_1": "What main problem does this research try to solve?",
+    "answer_1": "It aims to restore fast communication for people with paralysis who cannot speak clearly.",
+    "question_2": "How do the researchers measure success?",
+    "answer_2": "They measure how fast the system works in words per minute and how accurate it is using word error rates.",
+    "question_3": "What is one major takeaway for the future?",
+    "answer_3": "Brain-computer interfaces are getting closer to the speed of natural human conversation."
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "5 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "github": {
+   "day": "3 of 3",
+   "title": "Run it in simulation and engineering judgement",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "repository_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+   "explanation": "On this final day of our project investigation, we look at how the software connects to virtual simulations and the wider ecosystem of tools. The project relies primarily on C++ and is actively maintained. The documentation lists many related helper projects, such as simulation packages, drivers, and machine learning add-ons, which help developers test robot behaviors safely on a computer before using real hardware.",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "simulation_note": "Based on the available project metadata and readme details, simulation packages like turtlebot3_simulations are part of the broader ecosystem linked in the documentation, allowing virtual testing.",
+   "engineering_judgement": "Using simulation tools is a safe and practical way to test robot control logic without risking damage to physical robot parts.",
+   "small_challenge": "Explore the official documentation link provided in the README to find out which simulation environments are recommended for testing TurtleBot3.",
+   "knowledge_check": {
+    "question": "What is one major benefit of using a simulation package like turtlebot3_simulations before deploying code to physical hardware?",
+    "options": [
+     "It allows you to test robot behaviors safely without risking physical damage.",
+     "It completely eliminates the need to ever write C++ code.",
+     "It automatically builds physical robots overnight."
+    ],
+    "answer": "It allows you to test robot behaviors safely without risking physical damage."
+   },
+   "verified_metadata": {
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-16T09:07:57Z",
+    "language": "C++",
+    "archived": false,
+    "license": "Apache-2.0"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+     "what": "A patent infringement lawsuit filed by Teradyne Robotics against the company Dobot.",
+     "who": "Teradyne Robotics, Shenzhen Dobot, Dobot Europe, Diatom, LW Learningwellsw, and Dobotnu.",
+     "how": "The legal action targets the companies named in the suit regarding collaborative robot (cobot) technology patents. Background (general knowledge): Cobots are robots designed to work alongside humans in shared workspaces.",
+     "why": "To address disputes regarding intellectual property rights in the robotics industry.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Legal conflicts over patent rights are a common occurrence in the competitive robotics market.",
+     "title": "Teradyne Robotics sues China\u2019s Dobot over cobot patents",
+     "published": "2026-12-10",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+     "what": "Clinical usage of the Monarch surgical robot for treating kidney stones.",
+     "who": "Johnson & Johnson (J&J) and a medical surgeon.",
+     "how": "The robot performed a procedure that resulted in the patient being discharged quickly and becoming stone-free. Background (general knowledge): Surgical robots assist surgeons by providing enhanced control and visualization during minimally invasive procedures.",
+     "why": "To provide a successful surgical outcome for a patient suffering from kidney stones.",
+     "limits": "The source only provides a single surgeon's positive perspective.",
+     "learn": "Robotic platforms like Monarch are being successfully applied to specific urological procedures.",
+     "title": "A surgeon\u2019s take on J&J\u2019s Monarch robot for kidney stones",
+     "published": "2026-12-09",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+     "what": "The technical difficulty of automating cataract surgery with robots.",
+     "who": "Not stated in the source excerpt",
+     "how": "The process demands a level of precision that is currently difficult for robotic technology to achieve. Background (general knowledge): Micro-surgery requires extreme stability and sub-millimeter accuracy, pushing the limits of current robotic sensors and mechanical actuators.",
+     "why": "To highlight the challenges developers face when attempting to introduce automation to delicate eye surgeries.",
+     "limits": "The source explains that the task is difficult but does not detail specific ongoing research solutions.",
+     "learn": "Surgical precision requirements are a significant barrier to the widespread adoption of robotics in eye surgery.",
+     "title": "Why cataract surgery is an eye-opening challenge for robots",
+     "published": "2026-12-12",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "AI Systems & Automation Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Switzerland",
+     "published": "2026-12-15",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
+     "company": "Jobgether"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

@@ -1,151 +1,182 @@
 {
  "v": 2,
- "date": "2026-12-15",
- "generated_at": "2026-12-15T21:36:00.801998+05:30",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T14:48:24.436976+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "failed (kept previous): gemini-flash-lite-latest:Extra data: line 10 column 4 (char 886); gemini-3.5-flash-lite:503 {   \"error\": {     \"code\": 503,     \"message\": \"This model is currently experiencing high demand. Sp; gemini-3.5-flash-lite:Extra data: line 10 column 4 (char",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): model returned no usable items",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how we physically interface with organoids to detect their internal electrical chatter using specialized sensor hardware.",
-   "why_it_matters": "To use organoids as biological computers, we need a reliable 'language' to translate their cellular activity into digital data that human systems can process.",
-   "prerequisites": "Basic understanding of how neurons generate electrical spikes (action potentials) and the concept of chemical-to-electrical signal transduction.",
-   "simple_explanation": "Think of an electrode array like a microphone grid placed in a busy room. Since individual neurons are tiny, we use a substrate embedded with many miniature metal 'ears' (electrodes). When a cell near an electrode fires an electrical pulse, the electrode captures the tiny change in voltage, allowing us to 'hear' the activity patterns of the organoid.",
-   "step_by_step": [
-    "Fabrication: Scientists embed tiny metallic sensors, often made of platinum or gold, into a glass or silicon plate.",
-    "Seeding: The organoid is placed directly onto this plate so that the cells touch the sensors.",
-    "Recording: As ions flow across neuron membranes, they create small electrical fields; the sensors detect these fields as raw voltage changes.",
-    "Amplification: Because the signal from a single cell is extremely faint, it is sent to an amplifier to boost it.",
-    "Digitization: An analog-to-digital converter turns these voltage fluctuations into binary data that a computer can store and analyze."
+   "objective": "Learn how to read raster plots and understand basic neural activity data from brain organoids.",
+   "why_it_matters": "Raster plots turn invisible biological electricity into a clear picture, allowing scientists to see when and how lab-grown brain tissue fires signals.",
+   "prerequisites": [
+    "Basic familiarity with multielectrode arrays (MEAs) and how they record electrical voltage.",
+    "Understanding that neurons communicate using rapid electrical spikes."
    ],
-   "technical_depth": "We focus on extracellular field potentials rather than intracellular recordings. The electrode detects the sum of local ionic currents flowing through the extracellular space. Challenges include signal-to-noise ratio, as multiple neurons near one sensor can cause overlapping signals (spike sorting).",
-   "misconceptions": "A common mistake is thinking the electrode 'injects' electricity into the cell. In standard passive recording, the electrode merely acts as a high-sensitivity voltmeter measuring existing environment changes.",
+   "simple_explanation": "Imagine a musical score where every note is a single electrical pop from a neuron. A raster plot is a chart that displays these pops over time. Each row represents a different recording electrode, and every tick mark or dot represents an electrical spike fired by a cell near that electrode.",
+   "step_by_step": [
+    "Collect raw voltage data from the multiple microscopic sensors touching the organoid.",
+    "Run a computer filter to spot sharp, tall voltage spikes that stand for cell firings, ignoring background noise.",
+    "Assign a horizontal row on a graph to each specific electrode sensor.",
+    "Plot a vertical tick mark at the exact millisecond a spike occurs, creating a pattern that reveals group activity over time."
+   ],
+   "technical_depth": "Raster plots visually organize spike train data into a two-dimensional matrix where the x-axis represents time and the y-axis represents channel or neuron index. While they do not show the shape or amplitude of individual waveforms, they excel at highlighting population-level patterns like synchronized network bursts or rhythmic oscillations across the living tissue.",
+   "misconceptions": [
+    "Misconception: Each tick mark on a raster plot represents a single whole neuron. Reality: One electrode often picks up signals from multiple nearby cells, or a single cell's spike might spread across adjacent sensors.",
+    "Misconception: Raster plots show how strong a signal is. Reality: They only show the exact timing of when a spike happened, not its height or electrical power."
+   ],
    "knowledge_check": [
     {
-     "question": "What is the primary difference between intracellular and extracellular recording?",
-     "answer": "Intracellular recording requires entering the cell membrane with a needle, while extracellular recording detects electrical signals from outside the cell membrane."
+     "question": "What do the x-axis and y-axis typically represent on a raster plot?",
+     "answer": "The x-axis represents time, and the y-axis represents the specific electrode channel or neuron."
     },
     {
-     "question": "Why is signal amplification necessary?",
-     "answer": "The electrical impulses produced by neurons are incredibly weak (microvolts), making them too small to be read accurately by standard computer ports without boosting."
+     "question": "Does a single tick mark show the precise shape of a voltage wave?",
+     "answer": "No, a tick mark only notes the exact moment a spike occurred, stripping away waveform shape details."
     },
     {
-     "question": "What is 'spike sorting'?",
-     "answer": "The process of using algorithms to distinguish between the electrical signals of multiple individual neurons that are all being picked up by the same single electrode."
+     "question": "Why might multiple ticks appear in a vertical line across many rows simultaneously?",
+     "answer": "It indicates a synchronized network burst where many parts of the organoid fire electrical spikes at the same time."
     }
    ],
-   "exercise": "Draw a diagram showing a single neuron and a nearby electrode. Label the 'Synaptic Cleft', the 'Electrode', and the 'Amplifier'. Explain where the voltage jump actually happens (the membrane).",
-   "summary": "Electrode arrays are the essential hardware interface for brain-on-a-chip technology, turning biological electrical events into computer-readable digital signals via passive voltage monitoring.",
-   "next_lesson": "Day 15: Introduction to closed-loop stimulation and how we can influence organoid behavior.",
+   "exercise": "Draw a blank grid with 3 rows (representing 3 electrodes) and a timeline from 0 to 10 seconds. Place random tick marks to simulate a quiet period, then cluster several vertical lines together around second 5 to simulate a synchronized burst of activity.",
+   "summary": "Raster plots provide a straightforward visual map of neural spike timings across multiple sensors, making it easy to spot patterns, rhythms, and group bursts in organoid data.",
+   "next_lesson": "Day 16: Analyzing spike frequency, bursts, and network synchronization metrics.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how BCI systems make final decisions by separating brain signal patterns into distinct categories using decision boundaries.",
-   "why_it_matters": "Raw neural features are useless unless the computer can correctly label them, such as deciding if a user is thinking 'move left' or 'move right'.",
-   "prerequisites": "Familiarity with feature extraction and the concept of a training dataset.",
-   "simple_explanation": "Classification is the art of drawing a line in a graph. If you plot brain activity patterns (like alpha wave power), the classifier draws a boundary; anything on one side is 'Action A', and anything on the other is 'Action B'.",
-   "step_by_step": [
-    "Thresholding: Setting a simple numeric cutoff (e.g., if signal > 5 microvolts, activate).",
-    "LDA (Linear Discriminant Analysis): Finding a straight line that best separates two groups by maximizing the distance between their centers.",
-    "SVM (Support Vector Machine): Finding the widest possible 'road' or gap between the two closest data points from different classes to improve accuracy."
+   "objective": "Understand how confusion matrices, accuracy, and balanced metrics reveal the true performance of a BCI classifier, especially when certain brain states occur much more often than others.",
+   "why_it_matters": "If your BCI tries to detect a rare intent\u2014like an emergency stop signal\u2014a naive accuracy score can look deceptively high simply by guessing the common state. Balanced metrics and confusion matrices ensure your device is truly listening to all intended commands.",
+   "prerequisites": [
+    "Basic understanding of BCI classification and binary outcomes",
+    "Familiarity with the concept of training and test sets"
    ],
-   "technical_depth": "LDA assumes data follows a normal distribution and looks for the best projection line to minimize within-class variance. SVM focuses on 'support vectors'\u2014the data points closest to the decision boundary\u2014to define the margin that separates classes, offering robustness against outliers.",
-   "misconceptions": "Thinking that a classifier is 'intelligent'. It is purely a mathematical optimization process that relies entirely on the quality of the input features provided to it.",
+   "simple_explanation": "Imagine a grid that tallies up every time your brain-computer interface guessed right or wrong. This grid is a confusion matrix. While overall accuracy gives a single percentage of correct guesses, balanced metrics correct for situations where one brain command happens way more often than another, giving you an honest report card.",
+   "step_by_step": [
+    "Step 1: Collect predictions from your BCI test set and line them up against what the user actually intended.",
+    "Step 2: Build a four-box grid (confusion matrix) counting True Positives, True Negatives, False Positives, and False Negatives.",
+    "Step 3: Calculate standard accuracy by dividing total correct predictions by all predictions.",
+    "Step 4: Calculate balanced accuracy by finding the average accuracy achieved for each individual class, neutralizing class imbalance."
+   ],
+   "technical_depth": "Standard accuracy is defined as (TP + TN) / (TP + TN + FP + FN). When dataset classes are heavily skewed\u2014for instance, 95 percent resting state and 5 percent movement intent\u2014a dummy classifier predicting rest achieves 95 percent accuracy while being completely useless for movement. Balanced accuracy resolves this by averaging the recall of each individual class, expressed as (Sensitivity + Specificity) / 2 in binary cases.",
+   "misconceptions": [
+    "Misconception: A high accuracy score always means a reliable BCI model.",
+    "Correction: High accuracy can be entirely misleading if your dataset has an uneven distribution of commands."
+   ],
    "knowledge_check": [
     {
-     "question": "What is the main difference between a threshold and LDA?",
-     "answer": "A threshold uses only one dimension of data, whereas LDA can look at many features simultaneously to find a complex boundary."
+     "question": "What is the primary purpose of a confusion matrix?",
+     "answer": "To break down correct and incorrect predictions class by class rather than giving a single lumped score."
     },
     {
-     "question": "Why does SVM look for a 'wide margin'?",
-     "answer": "A wider margin reduces the risk of misclassifying new data points that might sit near the boundary."
+     "question": "Why can standard accuracy be deceptive in BCI evaluations?",
+     "answer": "It can be inflated by imbalanced datasets where one class appears much more frequently than another."
     },
     {
-     "question": "Can a classifier work if the input features are noisy?",
-     "answer": "Technically yes, but noisy inputs usually lead to poor boundaries and high error rates."
+     "question": "How does balanced accuracy handle uneven data classes?",
+     "answer": "It averages the performance rates of each individual class so that rare commands carry equal weight in the final score."
     }
    ],
-   "exercise": "On a piece of paper, draw two clusters of dots representing 'Relaxed' vs 'Focused' brain states. Draw a line that separates them, then try to draw a second line that maximizes the empty space between the nearest dots of both groups.",
-   "summary": "Classification uses mathematical decision boundaries\u2014ranging from simple thresholds to optimized SVM margins\u2014to turn processed neural features into binary BCI commands.",
-   "next_lesson": "Introduction to performance metrics: Accuracy, Precision, Recall, and F1-score",
+   "exercise": "Take a hypothetical BCI test log of 100 trials where the user attempted a left-hand movement 10 times and a rest state 90 times. Your model guessed 'rest' for every single trial. Draw a 2x2 confusion matrix, calculate the standard accuracy, calculate the balanced accuracy, and write down why they differ so drastically.",
+   "summary": "Confusion matrices provide a transparent breakdown of BCI classification errors, while balanced metrics ensure that rare but vital neural intents are not masked by majority class dominance.",
+   "next_lesson": "Introduction to receiver operating characteristic (ROC) curves and area under the curve (AUC)",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Understanding IMU sensors: Bias vs. Noise",
-   "explanation": "An Inertial Measurement Unit (IMU) is a sensor bundle, usually an accelerometer and gyroscope, that tracks how a device moves and tilts in 3D space. 'Bias' is a constant offset; even when the sensor is perfectly still, it might report a non-zero value, like a scale that shows 1kg when nothing is on it. 'Noise' represents random, fast fluctuations in the data caused by internal electronics or environmental interference, making the readings jittery.",
-   "practical_example": "Imagine a quadcopter drone sitting on a flat floor. The IMU should read zero angular velocity. If it reports a constant 2-degree-per-second rotation, that is the 'bias'. If the reading fluctuates rapidly between -0.5 and +0.5 degrees per second while the drone is stationary, that is 'noise'.",
-   "exercise": "If you are coding a stabilization algorithm for a robot, you need to process the raw IMU data. How would you handle bias compared to noise in your software?",
-   "model_answer": "To handle bias, you perform a calibration routine while the robot is stationary to calculate the average error and subtract that constant value from all future readings. To handle noise, you implement a filter, such as a moving average or a low-pass filter, to smooth out the rapid, jittery signal spikes.",
-   "why_it_works": "Subtracting bias fixes long-term drift that would otherwise cause your robot to veer off course. Filtering noise prevents your control loop from over-reacting to fake, high-frequency signals, leading to smoother motor responses.",
-   "improvement_tip": "When preparing for an interview, explain that bias can change with temperature. Mention that high-quality IMUs often have internal temperature sensors to help compensate for these shifts dynamically.",
+   "topic": "Write a concise technical email to an internship recruiter",
+   "explanation": "When applying for robotics, BCI, or embedded systems internships in India, hiring managers and recruiters are busy engineers or HR professionals who skim through dozens of emails daily. A strong technical email must respect their time by getting straight to the point. It should state the specific role you are targeting, highlight one or two relevant hands-on hardware or firmware projects, link directly to your code or documentation, and clearly specify your availability.",
+   "practical_example": "Instead of sending a long paragraph about your academic background, write: 'Subject: Embedded Firmware Intern Application - [Your Name] - [College Name]. Hi Team, I am an undergraduate engineering student building open-source STM32 motor controllers and reading EEG sensor signals via SPI. I am writing to apply for the Embedded Systems Internship for Summer. My GitHub profile (github.com/username) includes a bare-metal C project implementing circular buffers for UART sensor logging. I am available for a six-month full-time internship starting in June.'",
+   "exercise": "Draft a short email template to a robotics startup recruiter in Bengaluru, introducing yourself as an engineering student, mentioning a specific project (like an IMU balancing robot or an I2C sensor interface), and linking to your code repository.",
+   "model_answer": "Subject: Robotics Internship Application - [Your Name] - [Your College]. Dear Hiring Team, I am a final-year electrical engineering student specializing in hardware-software integration. I built a self-balancing robot using an IMU and a PID loop implemented in C on an ESP32 microcontroller (link to repo). I would love to contribute to your mobile robotics team as an intern this summer. Thank you for your time.",
+   "why_it_works": "It puts the most important details\u2014role, core technical skill, and a proof-of-work link\u2014in the first three sentences, making it effortless for a recruiter to evaluate your technical fit instantly.",
+   "improvement_tip": "Avoid vague phrases like 'passionate about robotics'; instead, name the exact microcontrollers, communication protocols, or tools you have successfully used in your projects.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Drafting an About section using evidence-based narratives",
-   "explanation": "Instead of using empty buzzwords like 'passionate learner' or 'robotics expert,' use your About section to link your technical interests to the tangible projects you have actually built. Show recruiters how you apply your skills by describing the 'what' and 'how' of your technical journey.",
-   "practical_example": "Instead of saying 'I have deep expertise in embedded C,' say 'I spent three weeks debugging a sensor-fusion firmware issue on an ARM Cortex-M4 by writing a custom UART driver to monitor real-time data packets.'",
-   "exercise": "Identify one specific technical problem you solved in a recent lab or personal project. Write two sentences describing the challenge and the specific tool or method you used to resolve it.",
-   "model_answer": "I recently navigated a communication failure between an EEG headset and my microcontroller. To fix this, I analyzed the data stream using an oscilloscope to verify signal timing and rewrote the interrupt handler, which stabilized the incoming neural data flow.",
-   "why_it_works": "It demonstrates your technical process, shows you know how to use specific test equipment like an oscilloscope, and proves you understand hardware communication protocols without claiming to be an expert.",
-   "improvement_tip": "Read your current draft and delete any word that could be replaced by a link to a project or a specific technical tool. If you can't point to a project that proves the claim, remove the sentence.",
+   "topic": "Describe a robotics project using problem, design, test and result",
+   "explanation": "When writing about a project on LinkedIn, organizing your text into four clear steps\u2014problem, design, test, and result\u2014makes it easy for engineering recruiters to understand what you built. Instead of writing a confusing paragraph of text, show them the challenge you faced, how you planned your hardware or software fix, how you checked if it worked, and what the final outcome was.",
+   "practical_example": "For a line-following robot project, state the problem (the robot drifted off curves at high speeds), the design (added a PID control loop in C on an Arduino), the test (ran trials on a track with sharp 90-degree turns), and the result (reduced track completion time by tracking error adjustments).",
+   "exercise": "Pick one college lab project or personal build related to robotics, BCI, or embedded systems. Write four single sentences following the structure: Problem, Design, Test, and Result, using only facts from your actual work.",
+   "model_answer": "Problem: Our Bluetooth-controlled wheeled robot kept losing connection when motors drew peak current. Design: Added a separate 5V regulator circuit to isolate the microcontroller power supply from motor noise. Test: Measured voltage drops with a multimeter while running motors at maximum speed. Result: Maintained a stable wireless connection without microcontroller reboots during operation.",
+   "why_it_works": "It guides the recruiter through your engineering workflow step by step, proving you can identify a technical flaw, plan a sensible fix, verify it with tools, and achieve a working system.",
+   "improvement_tip": "Keep your design step focused on the core engineering choice rather than listing every single generic component you used.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
-   "focus": "Engineering brain organoids for biological computing and the associated ethical considerations.",
-   "explanation": "Researchers are creating tiny, lab-grown 3D brain-like structures using stem cells. They aim to use these structures to study learning and memory and eventually use them as biological computers that interact with sensors and machines.",
-   "limits": "The research is in its early stages. It remains uncertain if these organoids can truly perform complex computing or replicate human-level cognition. The development also requires significant advancements in how we grow and communicate with these tissues.",
-   "check": "This summary is based strictly on the provided abstract and confirms high confidence.",
+   "focus": "Exploring the use of human brain organoids grown in labs to create a new type of biological computing and study learning and memory.",
+   "explanation": "Researchers are combining stem cell science, bioengineering, and advanced computer interfaces to grow 3D brain organoids. By using microfluidic systems and special sensor arrays, they aim to train these living tissues using electrical signals and connect them to computers and real-world devices.",
+   "limits": "The text notes that these are early-stage developments, and the long-term computational potential and ethical responsibilities are still being explored.",
+   "check": {
+    "question_1": "What are brain organoids mainly made from?",
+    "answer_1": "Human stem cells.",
+    "question_2": "What technology is used to record electrical signals from the organoids?",
+    "answer_2": "3D microelectrode arrays.",
+    "question_3": "What is the primary goal of organoid intelligence (OI)?",
+    "answer_3": "To create a form of genuine biological computing and study learning and memory in a lab setting.",
+    "confidence": "high"
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "4 of 5",
+   "day": "5 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "A high-performance speech neuroprosthesis",
-   "focus": "Engineering and ethical considerations of brain-computer interfaces (BCIs) for speech restoration.",
-   "explanation": "The researchers built a system that translates brain signals into text for people who cannot speak. By placing sensors on the brain, the system interprets the electrical activity of neurons when the person tries to talk, allowing them to communicate much faster than older methods.",
-   "limits": "The technology requires invasive brain surgery, which carries medical risks. There are also significant ethical concerns regarding patient privacy, data security of brain signals, and ensuring that users maintain control over how their interpreted thoughts are used.",
-   "check": "High confidence based on the provided abstract and general knowledge of BCI engineering and ethics.",
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Decoding brain signals from attempted speech into readable text using tiny brain sensors.",
+   "explanation": "This study helped a person with paralysis communicate much faster and with a larger vocabulary than ever before by translating their brain activity into written words.",
+   "limits": "The approach was tested with a single participant, and the error rate increases when using a massive vocabulary compared to a small one.",
+   "check": {
+    "question_1": "What main problem does this research try to solve?",
+    "answer_1": "It aims to restore fast communication for people with paralysis who cannot speak clearly.",
+    "question_2": "How do the researchers measure success?",
+    "answer_2": "They measure how fast the system works in words per minute and how accurate it is using word error rates.",
+    "question_3": "What is one major takeaway for the future?",
+    "answer_3": "Brain-computer interfaces are getting closer to the speed of natural human conversation."
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "4 of 5",
+   "day": "5 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "investigation_day": 2,
-   "topic": "How the TurtleBot3 project works",
-   "summary": "The TurtleBot3 repository functions as a collection of software packages designed for the Robot Operating System (ROS). It acts as the central control interface that allows the physical robot hardware to communicate with computer programs. It coordinates essential tasks like motion control, sensor data processing, and hardware interaction by linking to specialized drivers and secondary packages for tasks like simulation, machine learning, and robotic arm manipulation.",
-   "technologies_involved": [
-    "ROS (Robot Operating System)",
-    "C++",
-    "Dynamixel SDK for motor control"
-   ],
+   "day": "3 of 3",
+   "title": "Run it in simulation and engineering judgement",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "repository_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+   "explanation": "On this final day of our project investigation, we look at how the software connects to virtual simulations and the wider ecosystem of tools. The project relies primarily on C++ and is actively maintained. The documentation lists many related helper projects, such as simulation packages, drivers, and machine learning add-ons, which help developers test robot behaviors safely on a computer before using real hardware.",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
-   "explanation_source": "Verified via provided repository metadata and README structure",
-   "external_knowledge": "It is common for robotics projects using ROS to structure their architecture by separating low-level hardware drivers from high-level navigation and behavior software.",
-   "mini_challenge": "Explore the list of related repositories in the README and identify which one you think manages the robot's ability to 'see' its environment using laser sensors.",
-   "knowledge_check": "What is the primary role of the TurtleBot3 repository in relation to the robot's hardware?",
+   "simulation_note": "Based on the available project metadata and readme details, simulation packages like turtlebot3_simulations are part of the broader ecosystem linked in the documentation, allowing virtual testing.",
+   "engineering_judgement": "Using simulation tools is a safe and practical way to test robot control logic without risking damage to physical robot parts.",
+   "small_challenge": "Explore the official documentation link provided in the README to find out which simulation environments are recommended for testing TurtleBot3.",
+   "knowledge_check": {
+    "question": "What is one major benefit of using a simulation package like turtlebot3_simulations before deploying code to physical hardware?",
+    "options": [
+     "It allows you to test robot behaviors safely without risking physical damage.",
+     "It completely eliminates the need to ever write C++ code.",
+     "It automatically builds physical robots overnight."
+    ],
+    "answer": "It allows you to test robot behaviors safely without risking physical damage."
+   },
    "verified_metadata": {
     "full_name": "ROBOTIS-GIT/turtlebot3",
     "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
     "description": "ROS packages for Turtlebot3",
-    "pushed_at": "2026-12-10T05:34:36Z",
+    "pushed_at": "2026-12-16T09:07:57Z",
     "language": "C++",
     "archived": false,
     "license": "Apache-2.0"
-   },
-   "day": "2 of 3"
+   }
   },
   "news": {
    "items": [
@@ -196,13 +227,13 @@
   "jobs": {
    "items": [
     {
-     "title": "Test Automation Engineer UiPath/Tosca",
+     "title": "AI Systems & Automation Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-14",
+     "location": "Switzerland",
+     "published": "2026-12-15",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/infometis-ag/test-automation-engineer-uipath-tosca-zurich-333692",
-     "company": "Infometis AG"
+     "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-systems-automation-engineer-switzerland-454101",
+     "company": "Jobgether"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
