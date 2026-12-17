@@ -1,20 +1,20 @@
 {
- "oi": 16,
- "bci": 16,
+ "oi": 17,
+ "bci": 17,
  "po": [
   3,
-  2
+  3
  ],
  "pb": [
   3,
-  2
+  3
  ],
  "gh": [
   5,
-  2
+  3
  ],
- "ip": 16,
- "li": 16,
+ "ip": 17,
+ "li": 17,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -148,6 +148,9 @@
   "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
   "https://spectrum.ieee.org/ping-pong-humanoid-robot",
   "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
-  "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/"
+  "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+  "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+  "https://robohub.org/robots-in-society-business-and-culture-november-2026/",
+  "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo"
  ]
 }

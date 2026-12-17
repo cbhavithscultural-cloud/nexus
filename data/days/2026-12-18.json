@@ -1,0 +1,244 @@
+{
+ "v": 2,
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T05:17:43.422363+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how closed-loop experiments work by connecting real-time brain organoid observation, instant computer response, and outcome measurement into a continuous loop.",
+   "why_it_matters": "Real-time interactive loops let researchers test how living neural tissue adapts to feedback on the fly, moving science beyond passive viewing into active learning and rehabilitation studies.",
+   "prerequisites": [
+    "Basic knowledge of multielectrode arrays (recording electrical signals)",
+    "Understanding of stimulation (injecting electrical cues)",
+    "Familiarity with open-loop versus closed-loop concepts"
+   ],
+   "simple_explanation": "Imagine playing a video game where the screen changes instantly based on how fast your heart beats. A closed-loop experiment does something similar for a brain organoid. The computer listens to the organoid's electrical chatter, instantly decides if a certain rule is met, and immediately sends a tiny electrical nudge back. It then measures how the tissue changes its behavior in response. This creates an ongoing conversation between living cells and computer code.",
+   "step_by_step": [
+    "Step 1: Observe. The multielectrode array listens to spontaneous electrical spikes from the organoid in real time.",
+    "Step 2: Process. A connected computer algorithm checks if the incoming data matches a specific trigger condition, such as a burst of high-frequency firing.",
+    "Step 3: Respond. If the condition is met, the system instantly delivers a precise, mild electrical pulse back to a specific electrode.",
+    "Step 4: Measure. The system records the immediate aftermath to see if the organoid's firing rate, pattern, or synchronization shifts because of the feedback."
+   ],
+   "technical_depth": "In closed-loop engineering, minimizing latency (the delay between detection and stimulation) is critical. If the delay is too long, the biological network fails to associate the stimulation with its own preceding activity, breaking the learning loop. Systems typically aim for millisecond-level processing. The feedback rule can be deterministic (if X happens, stimulate Y) or adaptive, where the stimulation pattern evolves based on ongoing network state updates.",
+   "misconceptions": [
+    {
+     "misconception": "Closed-loop systems read the organoid's thoughts or intentions.",
+     "correction": "They only detect crude electrical firing patterns and voltage spikes, not thoughts, feelings, or semantic meanings."
+    },
+    {
+     "misconception": "Feedback happens instantly without any computer processing time.",
+     "correction": "Every step requires signal amplification, digital conversion, algorithm evaluation, and stimulus generation, which takes a few milliseconds."
+    }
+   ],
+   "knowledge_check": [
+    {
+     "question": "What are the three main actions that make up a closed-loop experiment?",
+     "answer": "Observe, respond, and measure."
+    },
+    {
+     "question": "Why is low latency important in a closed-loop setup?",
+     "answer": "Low latency ensures the tissue links the feedback stimulus to its own recent activity, which is necessary for adaptive response."
+    },
+    {
+     "question": "Does a closed-loop experiment interpret the semantic meaning of a neural signal?",
+     "answer": "No, it only tracks basic electrical metrics like spike timing, frequency, or bursts."
+    }
+   ],
+   "exercise": "Draw a flowchart on paper illustrating a closed-loop experiment. Label the three main stages (Observe, Respond, Measure) and write one sentence explaining how a computer decision connects the observation step to the response step.",
+   "summary": "Closed-loop experiments turn passive observation into an interactive dialogue by letting computers listen to organoid activity, evaluate rules in real time, and deliver rapid feedback stimulation to measure behavioral changes.",
+   "next_lesson": "Day 18: Translating neural spikes into meaningful computational inputs and outputs.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand event-related potentials (ERPs) from first principles and learn how the P300 brain wave powers attention-based communication systems.",
+   "why_it_matters": "Unlike motor imagery or continuous rhythm control, the P300 paradigm allows individuals to select items on a screen simply by focusing their attention on flashing options, offering an accessible communication channel for users with severe physical impairments.",
+   "prerequisites": [
+    "Basic knowledge of EEG recording and how electrodes capture electrical voltage changes over time.",
+    "Understanding that brain signals contain background noise that must be averaged out to reveal hidden patterns."
+   ],
+   "simple_explanation": "When your brain instantly recognizes something unexpected, important, or targeted, it produces a distinct positive voltage bump about three-tenths of a second later. By flashing a grid of letters or choices and watching for this specific brain wave, a computer can figure out exactly which option you are focusing on.",
+   "step_by_step": [
+    "Present the user with a grid of choices, such as letters or icons.",
+    "Randomly flash or highlight individual rows and columns in rapid succession.",
+    "Instruct the user to silently count how many times their target choice flashes while ignoring all others.",
+    "Record the continuous EEG signals from scalp electrodes, particularly focusing on parietal and occipital regions.",
+    "Extract small time windows of EEG data following each flash and average them together to cancel out background neural noise.",
+    "Identify the flash that triggers a prominent positive deflection roughly 300 milliseconds afterward and select the corresponding choice."
+   ],
+   "technical_depth": "An event-related potential (ERP) is a time-locked voltage fluctuation embedded within ongoing EEG, reflecting synchronized postsynaptic potentials triggered by a specific sensory or cognitive event. Because single-trial ERPs are heavily masked by high-amplitude background EEG and physiological noise, signal averaging across multiple repetitions is traditionally required to improve the signal-to-noise ratio. The P300 wave specifically represents a late positive component that scales with stimulus rarity, task relevance, and user attention allocation.",
+   "misconceptions": [
+    {
+     "misconception": "The P300 wave occurs immediately when a stimulus appears.",
+     "correction": "It is a delayed response, typically peaking around 300 to 500 milliseconds after the stimulus is presented."
+    },
+    {
+     "misconception": "You need to physically move or press a button to generate a P300.",
+     "correction": "It is purely cognitive; simply paying mental attention to the target item is enough to elicit the response."
+    }
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does ERP stand for in the context of brain-computer interfaces?",
+     "answer": "Event-related potential."
+    },
+    {
+     "question": "Roughly how many milliseconds after a rare target stimulus does a P300 wave typically peak?",
+     "answer": "Around 300 milliseconds."
+    },
+    {
+     "question": "Why is signal averaging often used with P300-based systems?",
+     "answer": "To cancel out background EEG noise and reveal the hidden time-locked voltage response."
+    }
+   ],
+   "exercise": "Design a simple experiment layout for a spelling grid. List how many rows and columns you would use, how you would instruct a participant to select the letter 'A', and why rapid flashing requires multiple repetitions to ensure accurate spelling.",
+   "summary": "Event-related potentials capture time-locked brain responses, and the P300 paradigm utilizes the brain's reaction to rare, attended stimuli to create reliable, gaze-independent selection systems.",
+   "next_lesson": "Introduction to feature extraction and classification algorithms specifically tailored for P300 spellers.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Review a datasheet and find voltage, current and timing limits",
+   "explanation": "A datasheet is the official instruction manual provided by a semiconductor manufacturer for an electronic component, such as a microcontroller, motor driver, or analog front-end for a BCI device. For hardware and embedded internships, you must learn to locate 'Absolute Maximum Ratings' to prevent destroying components with overvoltage or overcurrent, and 'Electrical Characteristics' for normal operating bounds. Timing limits tell you how fast signals can change or how long a chip needs to boot up before reading valid data.",
+   "practical_example": "Imagine you are wiring an STM32 microcontroller or a brain-computer interface amplifier chip. You open the manufacturer PDF and look for the 'Absolute Maximum Ratings' table. You check VCC to ensure you never supply 5V to a 3.3V logic pin, and you look at the maximum output current per pin (e.g., 20mA) so you do not fry the chip by directly powering a heavy load or LED without a resistor.",
+   "exercise": "Suppose an interview task asks you to evaluate a motor driver datasheet for a small mobile robot project. Find the three critical limit categories you must check before connecting a 12V battery and a DC motor to the driver IC.",
+   "model_answer": "1. Maximum supply voltage (VCC) to ensure the 12V battery does not exceed the chip tolerance. 2. Continuous output current rating to ensure the motor current draw under load is lower than the limit. 3. Maximum switching frequency or rise/fall timing limits to check if your PWM signal speed is compatible with the internal gates.",
+   "why_it_works": "Checking these three limits protects your prototype from smoke, thermal shutdown, or erratic logic behavior. It shows engineering maturity during lab tests and internship interviews.",
+   "improvement_tip": "Do not just read the summary page; always flip straight to the tables near the middle of the document where real electrical limits and timing diagrams are defined.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Choose skills that can be demonstrated with projects or coursework",
+   "explanation": "Many engineering students list generic software tools on their LinkedIn profiles without showing any proof. For robotics, BCI, and embedded systems internships in India, hiring managers only trust skills that are backed by a tangible project, lab assignment, or coursework. Instead of listing every tool you have ever heard of, pick skills that you can directly link to a GitHub repository, circuit diagram, or university lab report.",
+   "practical_example": "Instead of listing general terms like 'Programming' or 'AI' on your profile, choose specific, demonstrable skills like 'C Programming for STM32' or 'OpenCV for Line Following' because you wrote the firmware for a wheeled robot or built a vision script for a college lab.",
+   "exercise": "Review the skills currently listed on your LinkedIn profile. Remove any skill that you cannot immediately prove with a link to a project README, a GitHub repository, or a specific graded college coursework lab.",
+   "model_answer": "Skills section update: Retained 'Embedded C', 'STM32 Microcontrollers', and 'PCB Design (KiCad)' because each is tied to my semester-long microcontroller lab project and GitHub repository. Removed 'IoT Expert' and 'Advanced Robotics' since I lack a completed project to back them up.",
+   "why_it_works": "Engineering recruiters in India look for evidence over empty keywords. When every listed skill maps directly to a visible project or coursework proof point, it builds instant trust and shows you are honest about your current beginner skill level.",
+   "improvement_tip": "If you want to add a new skill like ROS2 or EEG signal filtering to your profile, build a tiny prototype or complete a hands-on coursework assignment first, then add the skill alongside that specific proof.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly",
+   "focus": "Research design and method",
+   "explanation": "The study used human stem cells and grew them in a 3D gel structure to support tissue growth. This allowed the cells to form complex structures that resemble parts of the developing human brain, specifically to study a condition called microcephaly where the brain is smaller than usual.",
+   "limits": "Since the abstract was not available in the metadata, specific details about the exact laboratory methods and measurements rely on general knowledge of this type of organoid research.",
+   "check": "medium",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "2 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
+   "focus": "Research design and method for studying brain-computer interfaces (BCIs).",
+   "explanation": "Since the official abstract text was empty, general knowledge of this seminal paper indicates it reviews how brain signals are translated into computer commands. It typically outlines the core components of a BCI system: signal acquisition, feature extraction, translation algorithm, and device output.",
+   "limits": "The Crossref metadata did not include an abstract, so this summary relies on general knowledge of the paper's widely known framework rather than specific text from the abstract field.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "2 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "project_name": "moveit/moveit2",
+   "investigation_day": 2,
+   "investigation_focus": "How it works",
+   "beginner_explanation": "MoveIt 2 acts as a software toolkit for robotic arms and manipulation tasks, built specifically to run on top of ROS 2 (Robot Operating System 2). Based on the provided project files, it organizes its workflow by separating active development on a main branch from stable releases tied to specific ROS distributions (like Humble or Jazzy). Developers can install it either through pre-compiled binary packages or by building the source code locally, and it relies on automated testing to check formatting and code coverage.",
+   "source_basis": "The explanation is strictly derived from the provided README excerpt and repository metadata, such as branch policies, installation links, and continuous integration badges.",
+   "general_knowledge_used": "General knowledge was used to briefly describe ROS 2 and robotic manipulation platforms in a beginner-friendly way, without inventing any specific code execution steps.",
+   "small_challenge": "Look at the branch policy table in the text. What is the main difference in how breaking changes are handled between the 'main' branch and stable release branches like 'humble' or 'jazzy'?",
+   "knowledge_check": "According to the text, is MoveIt 2 designed to work with ROS 1 or ROS 2?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "moveit/moveit2",
+    "html_url": "https://github.com/moveit/moveit2",
+    "description": ":robot: MoveIt for ROS 2",
+    "pushed_at": "2026-12-17T01:33:58Z",
+    "language": "C++",
+    "archived": false,
+    "license": "BSD-3-Clause"
+   },
+   "day": "2 of 3"
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Deployment",
+     "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+     "what": "The transition of embodied AI from research demonstrations to practical use in manufacturing.",
+     "who": "TARSBOT",
+     "how": "By moving robot AI models away from specialized demo tasks like household chores and onto actual factory production lines. Background (general knowledge): Embodied AI refers to artificial intelligence models that control physical robotic bodies to interact with the environment.",
+     "why": "To apply advanced AI capabilities to real-world industrial production tasks.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The field is shifting from high-profile stage performances to functional, long-term industrial applications.",
+     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+     "published": "2026-12-15",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/robots-in-society-business-and-culture-november-2026/",
+     "what": "Testing the movement of human-shaped robots with wheels and learned control systems.",
+     "who": "Not stated in the source excerpt",
+     "how": "Using a learned controller to manage a humanoid robot equipped with wheels. Background (general knowledge): Learned controllers are AI systems trained on data rather than programmed with manual instructions.",
+     "why": "To study how robots balance and move in different environments.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Robotics is moving from specialized factory tools to becoming a more common part of social and public life.",
+     "title": "Robots in society, business and culture: November 2026",
+     "published": "2026-12-16",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+     "what": "Outdoor testing of the Kangaroo robot.",
+     "who": "PAL Robotics",
+     "how": "Moving the robot from a controlled laboratory setting to outdoor surfaces like pavement and grass.",
+     "why": "To test the robot's mobility and performance in real-world ground conditions.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Robotics development often involves validating lab-tested platforms in varied outdoor environments.",
+     "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+     "published": "2026-12-11",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "SPS-Programmierer / Elektrotechniker m/w/d",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Barbing",
+     "published": "2026-12-17",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/hawe-micro-fluid-gmbh/sps-programmierer-elektrotechniker-barbing-91264",
+     "company": "HAWE Micro Fluid GmbH"
+    },
+    {
+     "title": "Marketing Automation Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "London",
+     "published": "2026-12-17",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-58241",
+     "company": "Privateequityinsights"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
