@@ -1,0 +1,269 @@
+{
+ "v": 2,
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:03:23.895984+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand the fundamental differences and complementary roles between stimulating neural cultures and recording from them in Organoid Intelligence.",
+   "why_it_matters": "To communicate with a living biological computer, scientists must both listen to what the cells are doing (recording) and talk back to them (stimulation). Balancing these two actions allows us to understand neural language and eventually guide organoid learning.",
+   "prerequisites": [
+    "Basic knowledge of multielectrode arrays (MEAs) as hardware interfaces.",
+    "Understanding that neurons communicate using electrical voltage changes."
+   ],
+   "simple_explanation": "Imagine talking to a group of people in a room. Recording is like sitting quietly with a microphone to listen to their conversation. Stimulation is like shouting a specific word to see how they react. In organoid intelligence, recording lets us observe spontaneous brain activity, while stimulation lets us poke the network with tiny electric currents to see how it responds.",
+   "step_by_step": [
+    "Step 1: Understand recording as a passive process. Electrodes act as listeners, detecting the tiny voltage spikes generated when nearby neurons fire.",
+    "Step 2: Understand stimulation as an active process. A tiny electrical pulse is sent through an electrode into the tissue to force nearby cell membranes to depolarize and fire a spike.",
+    "Step 3: Recognize the engineering challenge. Because stimulation sends a large electrical wave through the hardware, it temporarily blinds or overwhelms the recording system, requiring clever signal filtering.",
+    "Step 4: Combine both actions into a loop. Record baseline activity, apply a controlled stimulus, and record the resulting changes to map out how the network processes information."
+   ],
+   "technical_depth": "Recording relies on high-impedance microelectrodes capturing extracellular field potentials (micro-volts scale). Stimulation requires passing safe, charge-balanced electrical current pulses (typically nano-amperes to micro-amperes) through the same or adjacent electrodes. A major technical hurdle is the 'stimulation artifact'\u2014a massive voltage spike in the recording equipment caused by the stimulus itself, which masks immediate neural responses and requires blanking circuits or software filtering to resolve.",
+   "misconceptions": [
+    {
+     "misconception": "Stimulation and recording happen at the exact same millisecond on the same electrode without interference.",
+     "correction": "True simultaneous recording and stimulation on a single channel is extremely difficult because the outgoing stimulus signal drowns out the incoming biological signal."
+    },
+    {
+     "misconception": "Stimulating an organoid programs complex thoughts or memories directly.",
+     "correction": "Stimulation only sends basic electrical jolts or patterns; the organoid's internal wiring determines how that signal spreads, much like dropping a pebble in water."
+    }
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the primary difference between recording and stimulation?",
+     "answer": "Recording is passive listening to electrical signals produced by the organoid, while stimulation is actively sending electrical current into the organoid."
+    },
+    {
+     "question": "Why does a stimulation event cause a temporary problem for the recording system?",
+     "answer": "It creates a large electrical artifact or wave that overpowers the sensitive recording equipment, creating a blind spot called a stimulation artifact."
+    },
+    {
+     "question": "How do scientists ensure stimulation does not damage the living tissue?",
+     "answer": "They use carefully controlled, charge-balanced currents to prevent harmful electrochemical reactions at the electrode-tissue interface."
+    }
+   ],
+   "exercise": "Draw a simple diagram showing a multielectrode array connected to an organoid. Label one electrode as a 'Recorder' listening to a spontaneous spike, and label another electrode as a 'Stimulator' sending a pulse into the tissue. Write down one reason why keeping these signals distinct is an engineering challenge.",
+   "summary": "Stimulation and recording are the two foundational tools for two-way communication with neural cultures. Recording passively monitors electrical output, while stimulation actively inputs signals, creating a dynamic dialogue essential for brain-on-a-chip research.",
+   "next_lesson": "Day 17: Designing open-loop versus closed-loop experimental paradigms.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand motor imagery and common experimental protocols used in brain-computer interfaces.",
+   "why_it_matters": "Motor imagery allows users to control devices using only thoughts of movement without physical action, forming the foundation of non-muscular communication systems.",
+   "prerequisites": [
+    "Basic knowledge of EEG signals and brain rhythms",
+    "Understanding that brainwaves change when we plan or imagine movements"
+   ],
+   "simple_explanation": "Motor imagery means imagining moving a body part, like a hand or foot, without actually moving it. When you picture closing your left hand, specific regions of your brain activate in a way that creates detectable electrical patterns on the scalp, which a BCI can translate into a computer command.",
+   "step_by_step": [
+    "Rest phase: The user sits quietly and relaxes while clearing their mind.",
+    "Cue phase: A visual or auditory prompt appears on a screen, telling the user which action to imagine (for example, an arrow pointing left).",
+    "Imagery phase: The user vividly imagines performing the movement for a few seconds without tensing their actual muscles.",
+    "Feedback phase: The BCI system analyzes the brain data, attempts to decode the imagery, and moves a cursor or provides another form of feedback to show the result."
+   ],
+   "technical_depth": "Motor imagery triggers event-related desynchronization (ERD) and event-related synchronization (ERS) in sensory-motor areas. Specifically, sensorimotor rhythms (such as mu and beta rhythms) decrease in power over the hemisphere opposite to the imagined limb movement, providing a clear spectral feature for classification algorithms.",
+   "misconceptions": [
+    "Thinking that motor imagery requires subtle muscle twitches to work (good BCI protocols check for muscle activity to ensure control is truly neural).",
+    "Believing that just looking at a moving object produces the same brain pattern as imagining moving it."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does motor imagery involve?",
+     "answer": "Imagining a physical movement without actually executing it."
+    },
+    {
+     "question": "What typical brain wave changes occur during motor imagery in sensorimotor areas?",
+     "answer": "A decrease in power known as event-related desynchronization (ERD)."
+    },
+    {
+     "question": "Why is a rest phase included in an experimental protocol?",
+     "answer": "To establish a baseline measurement before the user begins imagining a movement."
+    }
+   ],
+   "exercise": "Design a simple four-trial experiment on paper: map out a timeline for a single trial that includes a 2-second warning, a 1-second cue indicating a right-hand movement, a 3-second imagination window, and a 2-second break.",
+   "summary": "Motor imagery lets users drive BCI systems through imagined movements, relying on structured protocols of cues, mental execution, and immediate system feedback.",
+   "next_lesson": "Introduction to sensorimotor rhythm (SMR) extraction and mu/beta band modulation",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Practice a behavioural question using a truthful STAR answer",
+   "explanation": "During internship interviews for robotics, BCI, and embedded systems, technical skills are only half the battle. Interviewers use behavioural questions to check how you handle mistakes, teamwork, or tight deadlines. The STAR method stands for Situation, Task, Action, and Result. It provides a simple, structured way to tell a true story about your past student projects or lab work without rambling or making things up.",
+   "practical_example": "Imagine an interviewer asks: Tell me about a time your hardware prototype failed right before a college demo. Using STAR, you set the Scene (Situation), explain your specific goal (Task), describe what troubleshooting steps you took (Action), and state the honest outcome, such as finding a loose wire and learning to secure connections better (Result).",
+   "exercise": "Think of a real challenge you faced in a college lab, robotics club, or personal microcontroller project. Write down four bullet points following the STAR format (Situation, Task, Action, Result) focusing strictly on your actual contribution.",
+   "model_answer": "In our college robotics club lab, our line-follower robot kept veering off the track during practice runs (Situation). My task was to fix the sensor reading errors before our campus tech fest evaluation (Task). I systematically checked the analog sensor outputs using a multimeter, rewrote a small section of the C filtering code to smooth out noisy readings, and secured the loose jumper wires (Action). As a result, the robot stayed on track during the final evaluation, and I learned the importance of strain relief on wiring harnesses (Result).",
+   "why_it_works": "It stays completely truthful, avoids exaggerating results, uses plain language, and highlights problem-solving steps relevant to embedded development instead of generic teamwork buzzwords.",
+   "improvement_tip": "Focus heavily on the 'Action' section by highlighting what you personally did, using terms like 'I measured', 'I wrote', or 'I tested', rather than 'we did'.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Improve a GitHub README so a recruiter can reproduce the project",
+   "explanation": "When an engineering recruiter clicks your GitHub link from LinkedIn, they want to see if your code actually works and if they can run it themselves. A strong README acts like a user manual for your hardware, firmware, or BCI setup. Instead of just dumping code files, you need to clearly state what hardware is required, how to wire it up, and the exact steps to build and flash the firmware.",
+   "practical_example": "If you built an ESP32-based mobile robot, your README shouldn't just contain a folder of .ino files. It needs a wiring pinout table (e.g., motor driver IN1 to GPIO 14), a list of required Arduino libraries, and clear instructions on how to install the dependencies and flash the board.",
+   "exercise": "Take one of your existing GitHub repositories for a robotics or embedded project and outline a new README structure with three required sections: Hardware Requirements, Pin Connections, and Setup Steps.",
+   "model_answer": "1. Hardware Requirements: ESP32 development board, L298N motor driver, 2x DC motors, 7.4V LiPo battery. 2. Pin Connections: Connect motor driver ENA to ESP32 pin 25; IN1 to pin 26; IN2 to pin 27. 3. Setup Steps: Clone this repository, open the project folder in the Arduino IDE, install the ESP32 board package version 2.0.11, select your correct COM port, and click Upload.",
+   "why_it_works": "It removes all guesswork for the recruiter or hiring engineer. By providing explicit hardware lists and wiring guides, you prove that your project is real, tested, and built with professional engineering clarity.",
+   "improvement_tip": "Always include a brief troubleshooting note at the bottom of your README for common setup errors, such as checking baud rates or missing USB driver dependencies.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly (Lancaster 2013)",
+   "focus": "Growing tiny, three-dimensional brain-like structures in the lab using human stem cells to study early brain growth and disorders like microcephaly.",
+   "explanation": "Scientists wanted a better way to study the human brain because animals like mice do not always develop brains the way humans do. By growing human stem cells in a special gel, the cells naturally organize themselves into different regions of the brain, allowing researchers to watch how a human brain develops and see what goes wrong in conditions where the brain stays smaller than usual.",
+   "limits": "Since the official abstract text was missing from the database, this explanation is based on general knowledge of the well-known study rather than the exact text provided.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
+   "focus": "Why brain-computer interfaces (BCIs) are needed and what problems they aim to solve.",
+   "explanation": "Many people have severe physical disabilities that make it hard or impossible to move their muscles or speak. This research exists to explore technology that lets these individuals communicate and control devices using only their brain signals, bypassing the normal pathway of nerves and muscles.",
+   "limits": "The provided metadata did not include an abstract, so this explanation is based on general scientific knowledge about the paper and its authors.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "project_name": "moveit/moveit2",
+   "repository_url": "https://github.com/moveit/moveit2",
+   "description": "A software platform used for motion planning in robotics, specifically built for ROS 2 (Robot Operating System 2). It helps developers create commercial applications, test designs, and compare algorithms.",
+   "primary_language": "C++",
+   "license": "BSD-3-Clause",
+   "status": "Active and not archived",
+   "key_findings": [
+    "The project is the ROS 2 update of the original MoveIt motion planning framework.",
+    "It supports multiple ROS 2 distributions through specific branches like main, humble, and jazzy.",
+    "Development is primarily guided by PickNik Inc, with support from a global community and past European Union funding initiatives."
+   ],
+   "beginner_friendly_summary": "Think of this project as a toolkit for robotic arms and systems. Just like a human brain plans how to reach out and grab an object without hitting obstacles, MoveIt provides the code and algorithms that allow a robot to plan its movements safely in a 3D space.",
+   "small_challenge": "Explore the repository's documentation links provided in the README to find out how to install MoveIt 2 using binary packages versus building it from source.",
+   "knowledge_check": "What robotic framework does this repository target instead of the older ROS 1 version?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "moveit/moveit2",
+    "html_url": "https://github.com/moveit/moveit2",
+    "description": ":robot: MoveIt for ROS 2",
+    "pushed_at": "2026-12-17T01:33:58Z",
+    "language": "C++",
+    "archived": false,
+    "license": "BSD-3-Clause"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Research",
+     "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+     "what": "A humanoid robot achieved the ability to play table tennis using only its onboard cameras.",
+     "who": "Not stated in the source excerpt",
+     "how": "The robot tracks and reacts to the game entirely through onboard cameras. Background (general knowledge): High-speed tasks like table tennis typically rely on external motion capture systems to track the ball and paddles, making self-contained onboard perception technically challenging.",
+     "why": "This approach could drastically cut deployment costs and allow humanoid robots to operate in diverse settings like disaster areas, warehouses, or homes.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+     "published": "2026-12-16",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Product",
+     "url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+     "what": "A software tool called OmniCore RobotDriver was introduced to allow developers to control industrial robots and gather motion data.",
+     "who": "ABB",
+     "how": "It enables programming in C++, Python, and ROS 2 to control the robots and gather movement data for training artificial intelligence models.",
+     "why": "To make it easier for AI developers to program ABB robots and train new AI models using real robot movement data.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "ABB wants AI developers to put its robots to work",
+     "published": "2026-12-15",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/",
+     "what": "Identical mobile manipulator robots are performing both trailer unloading and palletizing duties.",
+     "who": "Saddle Creek and Pixmo",
+     "how": "Using uniform mobile manipulator units to handle multiple warehouse steps interchangeably. Background (general knowledge): Warehouse automation often uses separate specialized machines for unloading trucks and stacking pallets, whereas versatile mobile manipulators can switch tasks as needed.",
+     "why": "To create a flexible robotic workforce capable of tackling multiple logistics tasks with the same hardware.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
+     "published": "2026-12-15",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Machine Learning Engineer Intern - Computer Vision",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-16",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/machine-learning-engineer-intern-computer-vision-lausanne-175412",
+     "company": "Harmattan Ai"
+    },
+    {
+     "title": "Forward Deployed Robotics Engineer \u2013 Hardware, Software & Customer Installations (m/f/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich",
+     "published": "2026-12-16",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-467774",
+     "company": "Batch Robotics GmbH"
+    },
+    {
+     "title": "IT Systems Engineer (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich",
+     "published": "2026-12-16",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/abalon-group/it-systems-engineer-munich-357316",
+     "company": "ABALON Group"
+    },
+    {
+     "title": "Flight Test Engineer (All genders)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Berlin",
+     "published": "2026-12-16",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/skdse/flight-test-engineer-all-genders-berlin-343163",
+     "company": "Skdse"
+    },
+    {
+     "title": "Responsable de site Adjoint(e) (H/F) - Port Louis Edouard Heriot",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lyon, Auvergne-Rh\u00f4ne-Alpes, France",
+     "published": "2026-12-16",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/getlink/responsable-de-site-adjointe-h-f-port-louis-edouard-heriot-lyon-54841",
+     "company": "Getlink"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
