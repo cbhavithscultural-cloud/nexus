@@ -1,0 +1,254 @@
+{
+ "v": 2,
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T05:20:20.574060+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how scientists define and recognize learning in living biological tissue, specifically lab-grown brain cells.",
+   "why_it_matters": "Before we can train an organoid to compute or solve problems, we must be able to prove whether its neural network is genuinely adapting its behavior based on experience, rather than just reacting randomly.",
+   "prerequisites": [
+    "Basic familiarity with how brain cells communicate via electrical spikes.",
+    "Understanding that organoid networks can receive computer feedback stimulation."
+   ],
+   "simple_explanation": "In everyday life, learning means changing what you do based on past experience. For a living cluster of brain cells, learning means its electrical firing patterns change in a lasting way because of the stimulation or rewards it received earlier.",
+   "step_by_step": [
+    "Define a baseline: Record how the organoid naturally fires electrical signals before any training begins.",
+    "Apply experience: Deliver a specific pattern of electrical pulses or feedback whenever the tissue produces a desired electrical pattern.",
+    "Test for persistence: Remove the immediate prompt and check if the tissue's firing pattern has permanently shifted toward that successful behavior."
+   ],
+   "technical_depth": "In neuroscience, biological learning relies on neuroplasticity\u2014principally synaptic plasticity like long-term potentiation (LTP), where connections between neurons strengthen with repeated activation. In organoids, proving true learning requires showing that changes in spike timing or network synchronization outlast the immediate stimulus, rather than fading away instantly as temporary fatigue or excitation.",
+   "misconceptions": [
+    "Misconception: Any change in organoid activity means it has learned.",
+    "Correction: Simple fatigue, chemical shifts in the culture broth, or random electrical drift can alter spikes without any underlying learning taking place."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the core definition of learning in a biological system?",
+     "answer": "A lasting change in behavior or neural response caused by experience."
+    },
+    {
+     "question": "Why is recording a baseline important before trying to teach an organoid?",
+     "answer": "It provides a comparison point to prove that any later changes are actually due to the training experience rather than random background activity."
+    },
+    {
+     "question": "What cellular mechanism usually underlies learning in neural tissue?",
+     "answer": "Synaptic plasticity, such as long-term potentiation, which strengthens connections between active cells."
+    }
+   ],
+   "exercise": "Design a simple observation log: write down three distinct ways a living tissue might change its electrical output over time, and label which one represents true learning versus temporary fatigue.",
+   "summary": "Defining biological learning requires proving that neural activity changes permanently due to past experience, distinguishing true plasticity from temporary chemical or physical fluctuations.",
+   "next_lesson": "Day 19: Measuring adaptation and plasticity over time in neural cultures.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand steady-state visual evoked potentials (SSVEPs) and how the human brain naturally responds to flashing lights.",
+   "why_it_matters": "SSVEP forms the basis of some of the fastest and most reliable brain-computer interfaces, allowing users to type or control devices simply by looking at flickering targets on a screen.",
+   "prerequisites": [
+    "Basic knowledge of how EEG records electrical brain activity from the scalp.",
+    "Understanding that the brain processes visual stimuli in the back of the head (the occipital lobe)."
+   ],
+   "simple_explanation": "When you look at something flashing at a specific speed\u2014say, twelve times a second\u2014your brain's visual processing center automatically starts electrical activity matching that exact same rhythm. By measuring your brainwaves and checking which flicker frequency is showing up most strongly, a BCI can instantly figure out which button or icon you are looking at.",
+   "step_by_step": [
+    "Place visual targets on a screen, each flickering at a distinct, constant frequency (e.g., 10 Hz, 12 Hz, 15 Hz).",
+    "Ask the user to gaze directly at one specific target while ignoring the others.",
+    "Record EEG signals from electrodes placed over the back of the user's head (the occipital region).",
+    "Analyze the frequency content of the recorded brainwaves to find a spike matching one of the target flicker frequencies.",
+    "Translate the detected frequency into a matching system command, like moving a cursor or selecting a letter."
+   ],
+   "technical_depth": "SSVEPs are periodic responses generated in the visual cortex when a subject views a light source modulated at frequencies roughly above 6 Hz. Unlike the P300, which requires counting or rare events, SSVEP relies on the continuous entrainment of neural populations. Signal detection is commonly performed using spectral analysis tools such as the Fast Fourier Transform (FFT) or Canonical Correlation Analysis (CCA) to evaluate the signal-to-noise ratio at the stimulus frequencies.",
+   "misconceptions": [
+    "Misconception: The user has to blink along with the flashing light.",
+    "Fact: The user simply maintains a steady gaze at the target; the brain's rhythmic response happens automatically without conscious physical effort.",
+    "Misconception: SSVEP systems require extensive training before they work.",
+    "Fact: SSVEPs are largely user-independent and often work 'out of the box' with minimal calibration."
+   ],
+   "knowledge_check": [
+    {
+     "question": "Which area of the brain primarily generates SSVEP signals?",
+     "answer": "The visual cortex, located at the back of the head (occipital lobe)."
+    },
+    {
+     "question": "What happens to the brainwave frequency when a user looks at a light flickering at 12 Hz?",
+     "answer": "Neural activity in the visual cortex synchronizes to show a strong response component at 12 Hz."
+    },
+    {
+     "question": "Do SSVEP-based BCI systems generally require long user training periods?",
+     "answer": "No, they are typically calibration-free or require very little setup time compared to motor imagery."
+    }
+   ],
+   "exercise": "Design a simple layout for a computer screen with four visual selection buttons. Assign each button a unique flicker frequency between 8 Hz and 15 Hz, ensuring the frequencies are spaced far enough apart to avoid detection confusion in the software decoder.",
+   "summary": "Steady-state visual evoked potentials exploit the brain's natural tendency to match the rhythm of flickering visual stimuli, offering a high-speed, low-training method for controlling BCI applications.",
+   "next_lesson": "Introduction to Canonical Correlation Analysis (CCA) for detecting SSVEP frequencies.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Explain a Git commit, branch and pull request",
+   "explanation": "Git is a tool that tracks changes in your code, much like saving different versions of a firmware project. A 'commit' is a saved snapshot of your code at a specific time with a message describing what you changed. A 'branch' is an independent workspace copy, allowing you to test a new feature\u2014like adding an IMU filter\u2014without breaking your working main code. A 'pull request' is a formal request to merge your tested branch back into the main project so teammates can review it.",
+   "practical_example": "Imagine you are programming a wheeled mobile robot. Your main code works. You want to test a new PID speed controller. Instead of editing the main file directly, you create a new branch called 'pid-controller'. You write your code, make small commits as you fix bugs, and once the robot drives smoothly, you open a pull request to merge your changes into the main branch.",
+   "exercise": "Write out the three Git commands or steps you would use to: 1) Save a working snapshot of your motor driver code with a message, 2) Create and switch to a new branch named 'sensor-fix', and 3) Propose combining this branch back into the main code.",
+   "model_answer": "1) git commit -m 'Update motor driver PWM duty cycle' to save the current snapshot. 2) git checkout -b sensor-fix to create and switch to the new branch. 3) Open a pull request on your code hosting platform to merge 'sensor-fix' into the main branch.",
+   "why_it_works": "Using branches keeps experimental or broken code away from the stable main program, which is crucial when collaborating on hardware projects where multiple people write firmware.",
+   "improvement_tip": "Always write clear, descriptive commit messages like 'Fix I2C timeout bug' instead of vague ones like 'stuff works', so reviewers understand your hardware changes.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Write a respectful networking message asking for advice",
+   "explanation": "When reaching out to engineers or researchers in robotics, BCI, or embedded systems on LinkedIn, asking for a job directly often fails. Instead, ask for professional advice related to their specific work or a shared technical interest. This builds a genuine connection without pressure.",
+   "practical_example": "Messaging an embedded systems engineer at an Indian startup after reading their post about optimizing firmware for low-power microcontrollers.",
+   "exercise": "Draft a short LinkedIn message to an engineer whose project or post you genuinely admire, asking one specific question about their technical journey or tools.",
+   "model_answer": "Hi [Name], I'm an engineering student in India studying embedded systems. I read your recent post about debugging I2C communication issues on STM32 chips. I am currently working on a similar sensor interface project and found your insight on pull-up resistors very helpful. If you have a few minutes to spare this week, I would love to get your advice on how you approach testing firmware stability. No pressure at all, and thank you for sharing your work!",
+   "why_it_works": "It shows you actually read their content, connects to a real technical topic, asks for advice rather than a favor or job, and respects their time by keeping it brief.",
+   "improvement_tip": "Never copy-paste the same message to fifty people. Always change the specific detail to match the person's actual posts or projects.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly",
+   "focus": "Day 3 focuses on the results and figures, showing how grown stem cell clusters form brain-like regions and model the microcephaly condition.",
+   "explanation": "The study's figures show that these organoids develop distinct layers similar to early human brain tissue, including neural progenitor zones and outer regions with more mature neurons. By using cells from a patient with microcephaly, the researchers showed that the organoids grew significantly smaller, matching the condition seen in humans.",
+   "limits": "Since the Crossref abstract was empty, this explanation relies on general scientific knowledge of this specific 2013 Nature paper.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "3 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw 2002)",
+   "focus": "The main findings, data, and visual charts presented in the study regarding how well users can operate brain-computer interfaces.",
+   "explanation": "Because the provided metadata did not include an abstract, and specific internal figures cannot be verified without the full text, general knowledge indicates that studies of this type typically display charts showing user accuracy over time, learning curves as users practice, and brain signal patterns (like EEG waves) that change when a person intends to make a selection.",
+   "limits": "The exact numerical results, specific success rates, and details of the original figures cannot be provided safely without access to the full text.",
+   "check": "Low confidence regarding specific numbers and figure details due to missing abstract and full-text data.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "3 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day_of_investigation": "3 of 3",
+   "project_name": "moveit/moveit2",
+   "focus": "Run it in simulation and engineering judgement",
+   "repository_summary": "MoveIt 2 is a popular open-source motion planning framework built for ROS 2, primarily written in C++ and using the BSD-3-Clause license. It helps developers create commercial applications, test designs, and run algorithm benchmarks for robotic arms and systems.",
+   "simulation_and_testing": "While the project files and automated continuous integration badges show that builds, tests, and formatting checks are set up for various ROS distributions (like Jazzy and Humble), we did not physically execute the code in a local simulation environment.",
+   "engineering_judgement": "Based on the repository's active branch policies, CI workflows, and dedicated buildfarm status, the project is structured for steady maintenance alongside active rolling development. However, evaluating it for production requires confirming that your specific hardware and ROS distribution match their supported compatibility guidelines.",
+   "small_challenge": "Review the project's install guide or documentation links to identify which ROS 2 distributions are actively supported by the stable release branches.",
+   "knowledge_check": "True or false: This repository is archived and no longer accepts updates.",
+   "knowledge_check_answer": "False. The repository is actively maintained, uses active branches, and frequently updates its continuous integration workflows.",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "moveit/moveit2",
+    "html_url": "https://github.com/moveit/moveit2",
+    "description": ":robot: MoveIt for ROS 2",
+    "pushed_at": "2026-12-18T16:36:32Z",
+    "language": "C++",
+    "archived": false,
+    "license": "BSD-3-Clause"
+   },
+   "day": "3 of 3"
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+     "what": "Field testing Spot robots for last-mile delivery tasks.",
+     "who": "Boston Dynamics and Veho",
+     "how": "Human delivery drivers assist in teaching the robot navigation and delivery processes. Background (general knowledge): Last-mile delivery refers to the final step of moving goods from a hub to the customer's doorstep.",
+     "why": "To overcome economic and technical hurdles associated with last-mile delivery.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Collaborative training between humans and robots is being used to refine autonomous delivery systems.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Human delivery drivers are showing Spot the way",
+     "published": "2026-12-16",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+     "what": "Corporate financial performance and deployment growth.",
+     "who": "Agility Robotics",
+     "how": "Expanding deployments through eight new customer facility agreements signed throughout 2026.",
+     "why": "Not stated in the source excerpt",
+     "limits": "The company anticipates significant expenses compared to low current revenue.",
+     "learn": "Robotics companies may experience high operational costs while scaling physical deployments.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Agility Robotics expects $183M in expenses in 2026, with \u201cnegligible\u201d revenue",
+     "published": "2026-12-17",
+     "source": "The Robot Report"
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Software Test Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Remote job",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Softwareentwickler Embedded Systems (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Dresden",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-6891",
+     "company": "MY Humancapital GmbH"
+    },
+    {
+     "title": "Robotics & Calibration Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
+     "company": "CDDS AG"
+    },
+    {
+     "title": "IoT Embedded Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-186748",
+     "company": "MY Humancapital GmbH"
+    },
+    {
+     "title": "Test Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Rotterdam, Zuid-Holland, Nederland",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
+     "company": "Payter B.V."
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

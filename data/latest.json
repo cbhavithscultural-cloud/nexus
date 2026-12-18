@@ -1,240 +1,250 @@
 {
  "v": 2,
- "date": "2026-12-18",
- "generated_at": "2026-12-18T07:04:37.860366+05:30",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T05:20:20.574060+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how closed-loop experiments work by connecting real-time brain organoid observation, instant computer response, and outcome measurement into a continuous loop.",
-   "why_it_matters": "Real-time interactive loops let researchers test how living neural tissue adapts to feedback on the fly, moving science beyond passive viewing into active learning and rehabilitation studies.",
+   "objective": "Understand how scientists define and recognize learning in living biological tissue, specifically lab-grown brain cells.",
+   "why_it_matters": "Before we can train an organoid to compute or solve problems, we must be able to prove whether its neural network is genuinely adapting its behavior based on experience, rather than just reacting randomly.",
    "prerequisites": [
-    "Basic knowledge of multielectrode arrays (recording electrical signals)",
-    "Understanding of stimulation (injecting electrical cues)",
-    "Familiarity with open-loop versus closed-loop concepts"
+    "Basic familiarity with how brain cells communicate via electrical spikes.",
+    "Understanding that organoid networks can receive computer feedback stimulation."
    ],
-   "simple_explanation": "Imagine playing a video game where the screen changes instantly based on how fast your heart beats. A closed-loop experiment does something similar for a brain organoid. The computer listens to the organoid's electrical chatter, instantly decides if a certain rule is met, and immediately sends a tiny electrical nudge back. It then measures how the tissue changes its behavior in response. This creates an ongoing conversation between living cells and computer code.",
+   "simple_explanation": "In everyday life, learning means changing what you do based on past experience. For a living cluster of brain cells, learning means its electrical firing patterns change in a lasting way because of the stimulation or rewards it received earlier.",
    "step_by_step": [
-    "Step 1: Observe. The multielectrode array listens to spontaneous electrical spikes from the organoid in real time.",
-    "Step 2: Process. A connected computer algorithm checks if the incoming data matches a specific trigger condition, such as a burst of high-frequency firing.",
-    "Step 3: Respond. If the condition is met, the system instantly delivers a precise, mild electrical pulse back to a specific electrode.",
-    "Step 4: Measure. The system records the immediate aftermath to see if the organoid's firing rate, pattern, or synchronization shifts because of the feedback."
+    "Define a baseline: Record how the organoid naturally fires electrical signals before any training begins.",
+    "Apply experience: Deliver a specific pattern of electrical pulses or feedback whenever the tissue produces a desired electrical pattern.",
+    "Test for persistence: Remove the immediate prompt and check if the tissue's firing pattern has permanently shifted toward that successful behavior."
    ],
-   "technical_depth": "In closed-loop engineering, minimizing latency (the delay between detection and stimulation) is critical. If the delay is too long, the biological network fails to associate the stimulation with its own preceding activity, breaking the learning loop. Systems typically aim for millisecond-level processing. The feedback rule can be deterministic (if X happens, stimulate Y) or adaptive, where the stimulation pattern evolves based on ongoing network state updates.",
+   "technical_depth": "In neuroscience, biological learning relies on neuroplasticity\u2014principally synaptic plasticity like long-term potentiation (LTP), where connections between neurons strengthen with repeated activation. In organoids, proving true learning requires showing that changes in spike timing or network synchronization outlast the immediate stimulus, rather than fading away instantly as temporary fatigue or excitation.",
    "misconceptions": [
-    {
-     "misconception": "Closed-loop systems read the organoid's thoughts or intentions.",
-     "correction": "They only detect crude electrical firing patterns and voltage spikes, not thoughts, feelings, or semantic meanings."
-    },
-    {
-     "misconception": "Feedback happens instantly without any computer processing time.",
-     "correction": "Every step requires signal amplification, digital conversion, algorithm evaluation, and stimulus generation, which takes a few milliseconds."
-    }
+    "Misconception: Any change in organoid activity means it has learned.",
+    "Correction: Simple fatigue, chemical shifts in the culture broth, or random electrical drift can alter spikes without any underlying learning taking place."
    ],
    "knowledge_check": [
     {
-     "question": "What are the three main actions that make up a closed-loop experiment?",
-     "answer": "Observe, respond, and measure."
+     "question": "What is the core definition of learning in a biological system?",
+     "answer": "A lasting change in behavior or neural response caused by experience."
     },
     {
-     "question": "Why is low latency important in a closed-loop setup?",
-     "answer": "Low latency ensures the tissue links the feedback stimulus to its own recent activity, which is necessary for adaptive response."
+     "question": "Why is recording a baseline important before trying to teach an organoid?",
+     "answer": "It provides a comparison point to prove that any later changes are actually due to the training experience rather than random background activity."
     },
     {
-     "question": "Does a closed-loop experiment interpret the semantic meaning of a neural signal?",
-     "answer": "No, it only tracks basic electrical metrics like spike timing, frequency, or bursts."
+     "question": "What cellular mechanism usually underlies learning in neural tissue?",
+     "answer": "Synaptic plasticity, such as long-term potentiation, which strengthens connections between active cells."
     }
    ],
-   "exercise": "Draw a flowchart on paper illustrating a closed-loop experiment. Label the three main stages (Observe, Respond, Measure) and write one sentence explaining how a computer decision connects the observation step to the response step.",
-   "summary": "Closed-loop experiments turn passive observation into an interactive dialogue by letting computers listen to organoid activity, evaluate rules in real time, and deliver rapid feedback stimulation to measure behavioral changes.",
-   "next_lesson": "Day 18: Translating neural spikes into meaningful computational inputs and outputs.",
+   "exercise": "Design a simple observation log: write down three distinct ways a living tissue might change its electrical output over time, and label which one represents true learning versus temporary fatigue.",
+   "summary": "Defining biological learning requires proving that neural activity changes permanently due to past experience, distinguishing true plasticity from temporary chemical or physical fluctuations.",
+   "next_lesson": "Day 19: Measuring adaptation and plasticity over time in neural cultures.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand event-related potentials (ERPs) from first principles and learn how the P300 brain wave powers attention-based communication systems.",
-   "why_it_matters": "Unlike motor imagery or continuous rhythm control, the P300 paradigm allows individuals to select items on a screen simply by focusing their attention on flashing options, offering an accessible communication channel for users with severe physical impairments.",
+   "objective": "Understand steady-state visual evoked potentials (SSVEPs) and how the human brain naturally responds to flashing lights.",
+   "why_it_matters": "SSVEP forms the basis of some of the fastest and most reliable brain-computer interfaces, allowing users to type or control devices simply by looking at flickering targets on a screen.",
    "prerequisites": [
-    "Basic knowledge of EEG recording and how electrodes capture electrical voltage changes over time.",
-    "Understanding that brain signals contain background noise that must be averaged out to reveal hidden patterns."
+    "Basic knowledge of how EEG records electrical brain activity from the scalp.",
+    "Understanding that the brain processes visual stimuli in the back of the head (the occipital lobe)."
    ],
-   "simple_explanation": "When your brain instantly recognizes something unexpected, important, or targeted, it produces a distinct positive voltage bump about three-tenths of a second later. By flashing a grid of letters or choices and watching for this specific brain wave, a computer can figure out exactly which option you are focusing on.",
+   "simple_explanation": "When you look at something flashing at a specific speed\u2014say, twelve times a second\u2014your brain's visual processing center automatically starts electrical activity matching that exact same rhythm. By measuring your brainwaves and checking which flicker frequency is showing up most strongly, a BCI can instantly figure out which button or icon you are looking at.",
    "step_by_step": [
-    "Present the user with a grid of choices, such as letters or icons.",
-    "Randomly flash or highlight individual rows and columns in rapid succession.",
-    "Instruct the user to silently count how many times their target choice flashes while ignoring all others.",
-    "Record the continuous EEG signals from scalp electrodes, particularly focusing on parietal and occipital regions.",
-    "Extract small time windows of EEG data following each flash and average them together to cancel out background neural noise.",
-    "Identify the flash that triggers a prominent positive deflection roughly 300 milliseconds afterward and select the corresponding choice."
+    "Place visual targets on a screen, each flickering at a distinct, constant frequency (e.g., 10 Hz, 12 Hz, 15 Hz).",
+    "Ask the user to gaze directly at one specific target while ignoring the others.",
+    "Record EEG signals from electrodes placed over the back of the user's head (the occipital region).",
+    "Analyze the frequency content of the recorded brainwaves to find a spike matching one of the target flicker frequencies.",
+    "Translate the detected frequency into a matching system command, like moving a cursor or selecting a letter."
    ],
-   "technical_depth": "An event-related potential (ERP) is a time-locked voltage fluctuation embedded within ongoing EEG, reflecting synchronized postsynaptic potentials triggered by a specific sensory or cognitive event. Because single-trial ERPs are heavily masked by high-amplitude background EEG and physiological noise, signal averaging across multiple repetitions is traditionally required to improve the signal-to-noise ratio. The P300 wave specifically represents a late positive component that scales with stimulus rarity, task relevance, and user attention allocation.",
+   "technical_depth": "SSVEPs are periodic responses generated in the visual cortex when a subject views a light source modulated at frequencies roughly above 6 Hz. Unlike the P300, which requires counting or rare events, SSVEP relies on the continuous entrainment of neural populations. Signal detection is commonly performed using spectral analysis tools such as the Fast Fourier Transform (FFT) or Canonical Correlation Analysis (CCA) to evaluate the signal-to-noise ratio at the stimulus frequencies.",
    "misconceptions": [
-    {
-     "misconception": "The P300 wave occurs immediately when a stimulus appears.",
-     "correction": "It is a delayed response, typically peaking around 300 to 500 milliseconds after the stimulus is presented."
-    },
-    {
-     "misconception": "You need to physically move or press a button to generate a P300.",
-     "correction": "It is purely cognitive; simply paying mental attention to the target item is enough to elicit the response."
-    }
+    "Misconception: The user has to blink along with the flashing light.",
+    "Fact: The user simply maintains a steady gaze at the target; the brain's rhythmic response happens automatically without conscious physical effort.",
+    "Misconception: SSVEP systems require extensive training before they work.",
+    "Fact: SSVEPs are largely user-independent and often work 'out of the box' with minimal calibration."
    ],
    "knowledge_check": [
     {
-     "question": "What does ERP stand for in the context of brain-computer interfaces?",
-     "answer": "Event-related potential."
+     "question": "Which area of the brain primarily generates SSVEP signals?",
+     "answer": "The visual cortex, located at the back of the head (occipital lobe)."
     },
     {
-     "question": "Roughly how many milliseconds after a rare target stimulus does a P300 wave typically peak?",
-     "answer": "Around 300 milliseconds."
+     "question": "What happens to the brainwave frequency when a user looks at a light flickering at 12 Hz?",
+     "answer": "Neural activity in the visual cortex synchronizes to show a strong response component at 12 Hz."
     },
     {
-     "question": "Why is signal averaging often used with P300-based systems?",
-     "answer": "To cancel out background EEG noise and reveal the hidden time-locked voltage response."
+     "question": "Do SSVEP-based BCI systems generally require long user training periods?",
+     "answer": "No, they are typically calibration-free or require very little setup time compared to motor imagery."
     }
    ],
-   "exercise": "Design a simple experiment layout for a spelling grid. List how many rows and columns you would use, how you would instruct a participant to select the letter 'A', and why rapid flashing requires multiple repetitions to ensure accurate spelling.",
-   "summary": "Event-related potentials capture time-locked brain responses, and the P300 paradigm utilizes the brain's reaction to rare, attended stimuli to create reliable, gaze-independent selection systems.",
-   "next_lesson": "Introduction to feature extraction and classification algorithms specifically tailored for P300 spellers.",
+   "exercise": "Design a simple layout for a computer screen with four visual selection buttons. Assign each button a unique flicker frequency between 8 Hz and 15 Hz, ensuring the frequencies are spaced far enough apart to avoid detection confusion in the software decoder.",
+   "summary": "Steady-state visual evoked potentials exploit the brain's natural tendency to match the rhythm of flickering visual stimuli, offering a high-speed, low-training method for controlling BCI applications.",
+   "next_lesson": "Introduction to Canonical Correlation Analysis (CCA) for detecting SSVEP frequencies.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Review a datasheet and find voltage, current and timing limits",
-   "explanation": "A datasheet is the official instruction manual provided by a semiconductor manufacturer for an electronic component, such as a microcontroller, motor driver, or analog front-end for a BCI device. For hardware and embedded internships, you must learn to locate 'Absolute Maximum Ratings' to prevent destroying components with overvoltage or overcurrent, and 'Electrical Characteristics' for normal operating bounds. Timing limits tell you how fast signals can change or how long a chip needs to boot up before reading valid data.",
-   "practical_example": "Imagine you are wiring an STM32 microcontroller or a brain-computer interface amplifier chip. You open the manufacturer PDF and look for the 'Absolute Maximum Ratings' table. You check VCC to ensure you never supply 5V to a 3.3V logic pin, and you look at the maximum output current per pin (e.g., 20mA) so you do not fry the chip by directly powering a heavy load or LED without a resistor.",
-   "exercise": "Suppose an interview task asks you to evaluate a motor driver datasheet for a small mobile robot project. Find the three critical limit categories you must check before connecting a 12V battery and a DC motor to the driver IC.",
-   "model_answer": "1. Maximum supply voltage (VCC) to ensure the 12V battery does not exceed the chip tolerance. 2. Continuous output current rating to ensure the motor current draw under load is lower than the limit. 3. Maximum switching frequency or rise/fall timing limits to check if your PWM signal speed is compatible with the internal gates.",
-   "why_it_works": "Checking these three limits protects your prototype from smoke, thermal shutdown, or erratic logic behavior. It shows engineering maturity during lab tests and internship interviews.",
-   "improvement_tip": "Do not just read the summary page; always flip straight to the tables near the middle of the document where real electrical limits and timing diagrams are defined.",
+   "topic": "Explain a Git commit, branch and pull request",
+   "explanation": "Git is a tool that tracks changes in your code, much like saving different versions of a firmware project. A 'commit' is a saved snapshot of your code at a specific time with a message describing what you changed. A 'branch' is an independent workspace copy, allowing you to test a new feature\u2014like adding an IMU filter\u2014without breaking your working main code. A 'pull request' is a formal request to merge your tested branch back into the main project so teammates can review it.",
+   "practical_example": "Imagine you are programming a wheeled mobile robot. Your main code works. You want to test a new PID speed controller. Instead of editing the main file directly, you create a new branch called 'pid-controller'. You write your code, make small commits as you fix bugs, and once the robot drives smoothly, you open a pull request to merge your changes into the main branch.",
+   "exercise": "Write out the three Git commands or steps you would use to: 1) Save a working snapshot of your motor driver code with a message, 2) Create and switch to a new branch named 'sensor-fix', and 3) Propose combining this branch back into the main code.",
+   "model_answer": "1) git commit -m 'Update motor driver PWM duty cycle' to save the current snapshot. 2) git checkout -b sensor-fix to create and switch to the new branch. 3) Open a pull request on your code hosting platform to merge 'sensor-fix' into the main branch.",
+   "why_it_works": "Using branches keeps experimental or broken code away from the stable main program, which is crucial when collaborating on hardware projects where multiple people write firmware.",
+   "improvement_tip": "Always write clear, descriptive commit messages like 'Fix I2C timeout bug' instead of vague ones like 'stuff works', so reviewers understand your hardware changes.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Choose skills that can be demonstrated with projects or coursework",
-   "explanation": "Many engineering students list generic software tools on their LinkedIn profiles without showing any proof. For robotics, BCI, and embedded systems internships in India, hiring managers only trust skills that are backed by a tangible project, lab assignment, or coursework. Instead of listing every tool you have ever heard of, pick skills that you can directly link to a GitHub repository, circuit diagram, or university lab report.",
-   "practical_example": "Instead of listing general terms like 'Programming' or 'AI' on your profile, choose specific, demonstrable skills like 'C Programming for STM32' or 'OpenCV for Line Following' because you wrote the firmware for a wheeled robot or built a vision script for a college lab.",
-   "exercise": "Review the skills currently listed on your LinkedIn profile. Remove any skill that you cannot immediately prove with a link to a project README, a GitHub repository, or a specific graded college coursework lab.",
-   "model_answer": "Skills section update: Retained 'Embedded C', 'STM32 Microcontrollers', and 'PCB Design (KiCad)' because each is tied to my semester-long microcontroller lab project and GitHub repository. Removed 'IoT Expert' and 'Advanced Robotics' since I lack a completed project to back them up.",
-   "why_it_works": "Engineering recruiters in India look for evidence over empty keywords. When every listed skill maps directly to a visible project or coursework proof point, it builds instant trust and shows you are honest about your current beginner skill level.",
-   "improvement_tip": "If you want to add a new skill like ROS2 or EEG signal filtering to your profile, build a tiny prototype or complete a hands-on coursework assignment first, then add the skill alongside that specific proof.",
+   "topic": "Write a respectful networking message asking for advice",
+   "explanation": "When reaching out to engineers or researchers in robotics, BCI, or embedded systems on LinkedIn, asking for a job directly often fails. Instead, ask for professional advice related to their specific work or a shared technical interest. This builds a genuine connection without pressure.",
+   "practical_example": "Messaging an embedded systems engineer at an Indian startup after reading their post about optimizing firmware for low-power microcontrollers.",
+   "exercise": "Draft a short LinkedIn message to an engineer whose project or post you genuinely admire, asking one specific question about their technical journey or tools.",
+   "model_answer": "Hi [Name], I'm an engineering student in India studying embedded systems. I read your recent post about debugging I2C communication issues on STM32 chips. I am currently working on a similar sensor interface project and found your insight on pull-up resistors very helpful. If you have a few minutes to spare this week, I would love to get your advice on how you approach testing firmware stability. No pressure at all, and thank you for sharing your work!",
+   "why_it_works": "It shows you actually read their content, connects to a real technical topic, asks for advice rather than a favor or job, and respects their time by keeping it brief.",
+   "improvement_tip": "Never copy-paste the same message to fifty people. Always change the specific detail to match the person's actual posts or projects.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Cerebral organoids model human brain development and microcephaly",
-   "focus": "Research design and method",
-   "explanation": "The study used human stem cells and grew them in a 3D gel structure to support tissue growth. This allowed the cells to form complex structures that resemble parts of the developing human brain, specifically to study a condition called microcephaly where the brain is smaller than usual.",
-   "limits": "Since the abstract was not available in the metadata, specific details about the exact laboratory methods and measurements rely on general knowledge of this type of organoid research.",
-   "check": "medium",
+   "focus": "Day 3 focuses on the results and figures, showing how grown stem cell clusters form brain-like regions and model the microcephaly condition.",
+   "explanation": "The study's figures show that these organoids develop distinct layers similar to early human brain tissue, including neural progenitor zones and outer regions with more mature neurons. By using cells from a patient with microcephaly, the researchers showed that the organoids grew significantly smaller, matching the condition seen in humans.",
+   "limits": "Since the Crossref abstract was empty, this explanation relies on general scientific knowledge of this specific 2013 Nature paper.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature12517",
    "doi_link": "https://doi.org/10.1038/nature12517",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
-   "focus": "Research design and method for studying brain-computer interfaces (BCIs).",
-   "explanation": "Since the official abstract text was empty, general knowledge of this seminal paper indicates it reviews how brain signals are translated into computer commands. It typically outlines the core components of a BCI system: signal acquisition, feature extraction, translation algorithm, and device output.",
-   "limits": "The Crossref metadata did not include an abstract, so this summary relies on general knowledge of the paper's widely known framework rather than specific text from the abstract field.",
-   "check": "high",
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw 2002)",
+   "focus": "The main findings, data, and visual charts presented in the study regarding how well users can operate brain-computer interfaces.",
+   "explanation": "Because the provided metadata did not include an abstract, and specific internal figures cannot be verified without the full text, general knowledge indicates that studies of this type typically display charts showing user accuracy over time, learning curves as users practice, and brain signal patterns (like EEG waves) that change when a person intends to make a selection.",
+   "limits": "The exact numerical results, specific success rates, and details of the original figures cannot be provided safely without access to the full text.",
+   "check": "Low confidence regarding specific numbers and figure details due to missing abstract and full-text data.",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/S1388-2457(02)00057-3",
    "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
+   "day_of_investigation": "3 of 3",
    "project_name": "moveit/moveit2",
-   "investigation_day": 2,
-   "investigation_focus": "How it works",
-   "beginner_explanation": "MoveIt 2 acts as a software toolkit for robotic arms and manipulation tasks, built specifically to run on top of ROS 2 (Robot Operating System 2). Based on the provided project files, it organizes its workflow by separating active development on a main branch from stable releases tied to specific ROS distributions (like Humble or Jazzy). Developers can install it either through pre-compiled binary packages or by building the source code locally, and it relies on automated testing to check formatting and code coverage.",
-   "source_basis": "The explanation is strictly derived from the provided README excerpt and repository metadata, such as branch policies, installation links, and continuous integration badges.",
-   "general_knowledge_used": "General knowledge was used to briefly describe ROS 2 and robotic manipulation platforms in a beginner-friendly way, without inventing any specific code execution steps.",
-   "small_challenge": "Look at the branch policy table in the text. What is the main difference in how breaking changes are handled between the 'main' branch and stable release branches like 'humble' or 'jazzy'?",
-   "knowledge_check": "According to the text, is MoveIt 2 designed to work with ROS 1 or ROS 2?",
+   "focus": "Run it in simulation and engineering judgement",
+   "repository_summary": "MoveIt 2 is a popular open-source motion planning framework built for ROS 2, primarily written in C++ and using the BSD-3-Clause license. It helps developers create commercial applications, test designs, and run algorithm benchmarks for robotic arms and systems.",
+   "simulation_and_testing": "While the project files and automated continuous integration badges show that builds, tests, and formatting checks are set up for various ROS distributions (like Jazzy and Humble), we did not physically execute the code in a local simulation environment.",
+   "engineering_judgement": "Based on the repository's active branch policies, CI workflows, and dedicated buildfarm status, the project is structured for steady maintenance alongside active rolling development. However, evaluating it for production requires confirming that your specific hardware and ROS distribution match their supported compatibility guidelines.",
+   "small_challenge": "Review the project's install guide or documentation links to identify which ROS 2 distributions are actively supported by the stable release branches.",
+   "knowledge_check": "True or false: This repository is archived and no longer accepts updates.",
+   "knowledge_check_answer": "False. The repository is actively maintained, uses active branches, and frequently updates its continuous integration workflows.",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "moveit/moveit2",
     "html_url": "https://github.com/moveit/moveit2",
     "description": ":robot: MoveIt for ROS 2",
-    "pushed_at": "2026-12-17T01:33:58Z",
+    "pushed_at": "2026-12-18T16:36:32Z",
     "language": "C++",
     "archived": false,
     "license": "BSD-3-Clause"
    },
-   "day": "2 of 3"
+   "day": "3 of 3"
   },
   "news": {
    "items": [
     {
      "category": "Deployment",
-     "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-     "what": "The transition of embodied AI from research demonstrations to practical use in manufacturing.",
-     "who": "TARSBOT",
-     "how": "By moving robot AI models away from specialized demo tasks like household chores and onto actual factory production lines. Background (general knowledge): Embodied AI refers to artificial intelligence models that control physical robotic bodies to interact with the environment.",
-     "why": "To apply advanced AI capabilities to real-world industrial production tasks.",
+     "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+     "what": "Field testing Spot robots for last-mile delivery tasks.",
+     "who": "Boston Dynamics and Veho",
+     "how": "Human delivery drivers assist in teaching the robot navigation and delivery processes. Background (general knowledge): Last-mile delivery refers to the final step of moving goods from a hub to the customer's doorstep.",
+     "why": "To overcome economic and technical hurdles associated with last-mile delivery.",
      "limits": "Not stated in the source excerpt",
-     "learn": "The field is shifting from high-profile stage performances to functional, long-term industrial applications.",
-     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-     "published": "2026-12-15",
-     "source": "IEEE Spectrum Robotics",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
-    },
-    {
-     "category": "Research",
-     "url": "https://robohub.org/robots-in-society-business-and-culture-november-2026/",
-     "what": "Testing the movement of human-shaped robots with wheels and learned control systems.",
-     "who": "Not stated in the source excerpt",
-     "how": "Using a learned controller to manage a humanoid robot equipped with wheels. Background (general knowledge): Learned controllers are AI systems trained on data rather than programmed with manual instructions.",
-     "why": "To study how robots balance and move in different environments.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "Robotics is moving from specialized factory tools to becoming a more common part of social and public life.",
-     "title": "Robots in society, business and culture: November 2026",
+     "learn": "Collaborative training between humans and robots is being used to refine autonomous delivery systems.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Human delivery drivers are showing Spot the way",
      "published": "2026-12-16",
-     "source": "Robohub",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "source": "The Robot Report"
     },
     {
-     "category": "Research",
-     "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
-     "what": "Outdoor testing of the Kangaroo robot.",
-     "who": "PAL Robotics",
-     "how": "Moving the robot from a controlled laboratory setting to outdoor surfaces like pavement and grass.",
-     "why": "To test the robot's mobility and performance in real-world ground conditions.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "Robotics development often involves validating lab-tested platforms in varied outdoor environments.",
-     "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
-     "published": "2026-12-11",
-     "source": "IEEE Spectrum Robotics",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "category": "Business",
+     "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+     "what": "Corporate financial performance and deployment growth.",
+     "who": "Agility Robotics",
+     "how": "Expanding deployments through eight new customer facility agreements signed throughout 2026.",
+     "why": "Not stated in the source excerpt",
+     "limits": "The company anticipates significant expenses compared to low current revenue.",
+     "learn": "Robotics companies may experience high operational costs while scaling physical deployments.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Agility Robotics expects $183M in expenses in 2026, with \u201cnegligible\u201d revenue",
+     "published": "2026-12-17",
+     "source": "The Robot Report"
     }
    ]
   },
   "jobs": {
    "items": [
     {
-     "title": "SPS-Programmierer / Elektrotechniker m/w/d",
+     "title": "Software Test Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Barbing",
-     "published": "2026-12-17",
+     "location": "Remote job",
+     "published": "2026-12-18",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/hawe-micro-fluid-gmbh/sps-programmierer-elektrotechniker-barbing-91264",
-     "company": "HAWE Micro Fluid GmbH"
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
+     "company": "SwissPeak Partners GmbH"
     },
     {
-     "title": "Marketing Automation Engineer",
+     "title": "Softwareentwickler Embedded Systems (m/w/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "London",
-     "published": "2026-12-17",
+     "location": "Dresden",
+     "published": "2026-12-18",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-58241",
-     "company": "Privateequityinsights"
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-6891",
+     "company": "MY Humancapital GmbH"
+    },
+    {
+     "title": "Robotics & Calibration Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
+     "company": "CDDS AG"
+    },
+    {
+     "title": "IoT Embedded Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-25128",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-186748",
+     "company": "MY Humancapital GmbH"
+    },
+    {
+     "title": "Test Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Rotterdam, Zuid-Holland, Nederland",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/payter-bv/test-engineer-rotterdam-348821",
+     "company": "Payter B.V."
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
