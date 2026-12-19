@@ -1,0 +1,283 @@
+{
+ "v": 2,
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T04:51:41.560348+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): gemini-flash-lite-latest:Extra data: line 10 column 4 (char 939); gemini-3.5-flash-lite:Extra data: line 11 column 4 (char 941); gemini-3.1-flash-lite:Extra data: line 11 column 4 (char 864); gemini-2.5-flash-lite:404 {   \"error\": {     \"code\": 404, ",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how experimental controls, baselines, and reproducibility are established in organoid intelligence research to ensure reliable, trustworthy findings.",
+   "why_it_matters": "Because living brain tissues vary naturally from batch to batch, researchers need strict baseline measurements and controls to prove that an observed response is due to an experiment rather than random biological noise.",
+   "prerequisites": [
+    "Basic awareness of how brain organoids are grown in labs.",
+    "Familiarity with recording electrical spikes from neural cultures."
+   ],
+   "simple_explanation": "Imagine testing a new medicine. You would not just give it to one person and hope for the best; you would give a dummy pill (a control) to a second group to see what happens naturally. In organoid experiments, 'controls' mean keeping un-stimulated or untreated neural tissues alongside your test tissues. 'Baselines' mean measuring what the organoid does normally before you introduce any changes. Without these steps, it is impossible to tell if your computer-linked feedback actually caused a change or if the organoid was just doing what it always does.",
+   "step_by_step": [
+    "Step 1: Define the normal state by recording baseline electrical activity of the organoid for a set period before any intervention.",
+    "Step 2: Set up negative controls\u2014organoids handled identically to the test group, but without receiving the specific experimental stimulus or drug.",
+    "Step 3: Set up positive controls\u2014using a well-known chemical or electrical input that is guaranteed to cause a specific, predictable neural reaction.",
+    "Step 4: Run multiple identical batches in parallel to test if the biological results can be repeated across different tissue samples (reproducibility)."
+   ],
+   "technical_depth": "Biological systems possess high intrinsic variability due to subtle differences in stem cell differentiation, matrix density, and nutrient diffusion. To establish rigor, researchers use automated high-throughput microelectrode arrays (MEAs) to track hundreds of units simultaneously. Negative controls help filter out drift caused by temperature fluctuations or media evaporation, while batch-to-batch comparisons guard against artifacts unique to a single growth container.",
+   "misconceptions": [
+    "Misconception: If an organoid reacts after you stimulate it, the stimulus definitely caused the reaction.",
+    "Fact: Spontaneous bursting is common in neural cultures. Without a control group showing no stimulation, you cannot prove the stimulus caused the response."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the main purpose of a negative control in an organoid experiment?",
+     "answer": "To show what happens when no experimental treatment is applied, helping to rule out natural background changes."
+    },
+    {
+     "question": "Why is establishing a baseline important?",
+     "answer": "It provides a reference point of the organoid's normal activity before any intervention begins."
+    },
+    {
+     "question": "What does reproducibility mean in this context?",
+     "answer": "Getting similar results across multiple separate organoid batches and experiments."
+    }
+   ],
+   "exercise": "Design a simple notebook check for an experiment: Write down how you would set up a control group if you are testing whether a specific light signal changes an organoid's spike rate. (Hint: Think about a group that gets everything except the light signal).",
+   "summary": "Controls, baselines, and reproducibility form the bedrock of scientific proof. By comparing treated organoids to untreated controls and verifying that results repeat across multiple tissues, researchers separate true biological discoveries from random coincidence.",
+   "next_lesson": "Day 20: Scaling up: from single organoids to multi-electrode array networks.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand the differences between invasive, semi-invasive, and non-invasive brain-computer interfaces by examining where sensors sit relative to the scalp and brain.",
+   "why_it_matters": "Choosing where to place sensors dictates the trade-off between signal quality and safety risks, which shapes every application from medical rehabilitation to consumer gadgets.",
+   "prerequisites": [
+    "Basic knowledge of how neurons generate electrical signals",
+    "Understanding of the skull and scalp as physical barriers between the brain and the outside world"
+   ],
+   "simple_explanation": "Brain-computer interfaces connect the nervous system to external hardware, but they do it from different distances. Non-invasive devices sit on top of your hair and read signals through the skull, which is safe and easy but blurry. Invasive devices touch or enter brain tissue directly for ultra-clear signals, requiring surgery. Semi-invasive tools rest just under the skull on the surface of the brain, striking a middle ground.",
+   "step_by_step": [
+    "Examine non-invasive placement: sensors rest directly on the scalp using a cap or headband, measuring electrical fields that have traveled through skin, skull, and cerebrospinal fluid.",
+    "Examine semi-invasive placement: surgeons place flexible grids or strips of electrodes directly on the surface of the brain underneath the skull, bypassing scalp interference while avoiding deep penetration.",
+    "Examine invasive placement: tiny needles or arrays are implanted directly into the gray matter of the brain to record individual neuron firing patterns with high precision.",
+    "Compare the three approaches based on surgical risk, signal clarity, and long-term signal stability."
+   ],
+   "technical_depth": "The scalp, skull, and cerebrospinal fluid act as a low-pass spatial filter that blurs electrical signals before they reach the surface. Non-invasive EEG records macroscopic potentials from millions of neurons, resulting in low spatial resolution. Semi-invasive electrocorticography (ECoG) places electrodes under the dura mater, offering higher frequency bandwidth and better signal-to-noise ratio. Invasive microelectrode arrays record multi-unit activity and single-unit action potentials, providing exceptional spatial and temporal resolution, though they face tissue scarring and immune responses over time.",
+   "misconceptions": [
+    "Non-invasive BCIs read your thoughts like an open book; in reality, they capture broad electrical rhythms rather than specific thoughts or words.",
+    "Invasive implants last forever without maintenance; actually, biological tissue can encapsulate sensors with scar tissue, gradually degrading the signal."
+   ],
+   "knowledge_check": [
+    {
+     "question": "Which BCI placement method requires surgery to place sensors directly onto the surface of the brain beneath the skull?",
+     "answer": "Semi-invasive (such as ECoG)."
+    },
+    {
+     "question": "Why do non-invasive EEG signals suffer from lower spatial resolution?",
+     "answer": "Because the scalp, skull, and fluids act as a physical barrier that blurs and weakens the electrical signals before they reach the external sensors."
+    },
+    {
+     "question": "What is the primary advantage of invasive BCI microelectrode arrays?",
+     "answer": "They can record individual neuron activity with high spatial resolution and signal quality."
+    }
+   ],
+   "exercise": "Draw a simple three-layer diagram representing the scalp, the skull, and the brain. Mark where non-invasive, semi-invasive, and invasive sensors sit, and write down one major advantage and one major risk next to each layer.",
+   "summary": "BCI modalities vary by physical proximity to neural tissue, balancing safety against signal clarity from non-invasive surface caps to invasive microelectrode arrays.",
+   "next_lesson": "Introduction to the physical and biological risks associated with invasive brain surgery and hardware implantation.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Create a one-week plan to close a real skill gap",
+   "explanation": "When preparing for robotics, BCI, or embedded systems internships, you will often find a specific skill gap in job descriptions, such as lacking experience with I2C communication or digital filters. A one-week micro-learning plan breaks down this missing skill into manageable daily tasks, taking you from reading documentation to writing a working code snippet.",
+   "practical_example": "Imagine you realize your resume lacks proof of handling SPI communication for an external analog-to-digital converter (ADC) used in a brain-computer interface project. Instead of trying to learn everything at once, you divide the week: Day 1-2 for reading the SPI protocol timing diagrams, Day 3-4 for writing basic transmit and receive functions in C on your microcontroller, and Day 5-7 for testing it with an actual sensor and logging the data.",
+   "exercise": "Identify one specific technical skill mentioned in an embedded or robotics internship posting that you currently do not know well. Write down a 4-step daily mini-plan for the upcoming week to go from zero to building a simple test project with it.",
+   "model_answer": "1. Target skill: Using FreeRTOS tasks for a differential drive robot. 2. Monday-Tuesday: Read official documentation on creating tasks and queues. 3. Wednesday-Thursday: Write a simple program with two tasks (one for reading sensors, one for updating motor PWM) sharing data via a queue. 4. Friday: Simulate or test on a development board, fix any timing issues, and push the code to GitHub.",
+   "why_it_works": "Breaking a large, intimidating skill gap into small, daily, actionable goals prevents overwhelm and keeps you consistent. It transforms vague learning intentions into concrete code and hardware tests that you can proudly showcase on your resume.",
+   "improvement_tip": "Do not pick a massive topic like 'learn all of computer vision' for a one-week plan. Narrow it down to a single, testable micro-skill, such as 'filtering noisy sensor data using a moving average algorithm in C'.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Turn a project task into a measurable resume bullet without inventing numbers",
+   "explanation": "Many engineering students struggle to write resume or LinkedIn experience bullets because they feel they lack big commercial numbers. Instead of making up false statistics about saving companies money or speeding up devices by arbitrary percentages, you can use verifiable project constraints, measured hardware limits, or literal counts of tasks completed from your college labs and personal builds.",
+   "practical_example": "Imagine you built a line-following robot for a college club competition. Instead of writing a vague line like 'Programmed robot sensors,' you look at the actual parameters you tested, such as the sensor refresh rate or the specific microcontroller pin configurations used.",
+   "exercise": "Look at one task from your recent robotics, BCI, or embedded systems project. Write a single bullet point that describes what you did, the specific tool or hardware involved, and any real, non-fictional constraint or count you actually measured during testing.",
+   "model_answer": "Configured STM32 microcontroller timer interrupts to sample dual infrared line sensors at 100 Hz, reducing motor jitter during navigation tests.",
+   "why_it_works": "It avoids fake metrics while giving engineering recruiters concrete technical proof. Mentioning the specific chip (STM32), the method (timer interrupts), and the actual measured frequency (100 Hz) tells them you actually built and tested the system.",
+   "improvement_tip": "If you genuinely did not measure a number during your project, use a structural fact instead of a number, such as naming the communication protocol used (e.g., 'integrated an MPU6050 sensor via I2C protocol').",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly",
+   "focus": "Building tiny, three-dimensional brain-like structures in the lab using human stem cells to study how the brain grows and to understand a condition called microcephaly, where the head and brain are abnormally small.",
+   "explanation": "Scientists took human stem cells and encouraged them to grow into structures that resemble parts of the developing human brain. They used cells from a patient with microcephaly to see if the organoids would show signs of the condition, helping researchers watch how brain growth goes differently in real time.",
+   "limits": "The abstract for this specific paper was missing from the verification data, so this explanation relies on general scientific knowledge of this famous study. These lab-grown mini-brains are very simple, do not have blood vessels, do not think, and do not fully match the complexity of a real human brain.",
+   "check": "The metadata matches the 2013 Nature paper by Lancaster and colleagues. Because the abstract was empty, general knowledge was used as instructed.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain-computer interfaces for communication and control",
+   "focus": "How brain signals can be translated into external commands for communication and device control.",
+   "explanation": "Because the paper's abstract was not provided, general knowledge is used. This foundational paper explains how brain-computer interfaces (BCIs) detect brain activity, measure it, and turn it into signals that a computer can understand to help people interact with their surroundings without using muscles.",
+   "limits": "Technical hurdles include noisy brain signals, slow communication speeds, and the need for users to go through extensive training. Ethical concerns involve user privacy, informed consent for individuals with severe communication impairments, and managing expectations about what the technology can achieve.",
+   "check": "The metadata comes from Crossref, but since the abstract was missing, general knowledge was applied as instructed.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "project_name": "ros-navigation/navigation2",
+   "description": "A navigation framework and system built for ROS 2, written primarily in C++.",
+   "project_status": "Active and actively maintained, with recent updates and active CI builds across different ROS distributions like Humble, Jazzy, and Lyrical.",
+   "key_resources": [
+    "Official documentation site for concepts, tutorials, and setup guides",
+    "Community Slack for user communication and support",
+    "Open Navigation for professional commercial support and services"
+   ],
+   "sponsors": [
+    "Open Navigation LLC",
+    "Dexory",
+    "Nvidia",
+    "AMD",
+    "Polymath Robotics",
+    "Stereolabs",
+    "3Laws Robotics",
+    "Staer"
+   ],
+   "beginner_explanation": "Nav2 is a software toolkit used to help robots move safely from one place to another. It handles tasks like mapping, planning paths around obstacles, and controlling robot movement. It is designed to work with the Robot Operating System (ROS 2).",
+   "challenge": "Explore the official Nav2 documentation links provided in the README excerpt to locate the 'Getting Started' guide and identify the prerequisites needed for installation.",
+   "knowledge_check": "What primary programming language is used for the Navigation2 repository, and which robotics middleware framework does it rely on?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-18T16:27:45Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+     "what": "Field testing Spot robots for last-mile delivery tasks.",
+     "who": "Boston Dynamics and Veho",
+     "how": "Human delivery drivers assist in teaching the robot navigation and delivery processes. Background (general knowledge): Last-mile delivery refers to the final step of moving goods from a hub to the customer's doorstep.",
+     "why": "To overcome economic and technical hurdles associated with last-mile delivery.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Collaborative training between humans and robots is being used to refine autonomous delivery systems.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Human delivery drivers are showing Spot the way",
+     "published": "2026-12-16",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+     "what": "Corporate financial performance and deployment growth.",
+     "who": "Agility Robotics",
+     "how": "Expanding deployments through eight new customer facility agreements signed throughout 2026.",
+     "why": "Not stated in the source excerpt",
+     "limits": "The company anticipates significant expenses compared to low current revenue.",
+     "learn": "Robotics companies may experience high operational costs while scaling physical deployments.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Agility Robotics expects $183M in expenses in 2026, with \u201cnegligible\u201d revenue",
+     "published": "2026-12-17",
+     "source": "The Robot Report"
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Instrumentation Development Embedded Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich",
+     "published": "2026-12-19",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/instrumentation-development-embedded-engineer-munich-458897",
+     "company": "Proxima Fusion GmbH"
+    },
+    {
+     "title": "Lead Robotics Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris, FR",
+     "published": "2026-12-19",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/inboltcom/lead-robotics-engineer-paris-324056",
+     "company": "Inbolt.com"
+    },
+    {
+     "title": "Robotics & Calibration Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-18",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
+     "company": "CDDS AG"
+    },
+    {
+     "title": "Systems Engineer (MBSE)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich, Germany",
+     "published": "2026-12-19",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/systems-engineer-mbse-munich-479685",
+     "company": "The Exploration Company"
+    },
+    {
+     "title": "MAIT Electrical and Test Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich, Germany",
+     "published": "2026-12-19",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mait-electrical-and-test-engineer-munich-50481",
+     "company": "The Exploration Company"
+    },
+    {
+     "title": "CAD Design Engineer -Thermal Control System",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich, Germany",
+     "published": "2026-12-19",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/cad-design-engineer-thermal-control-system-munich-302333",
+     "company": "The Exploration Company"
+    },
+    {
+     "title": "Test Engineer f\u00fcr automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Gaimersheim, Bayern, Germany",
+     "published": "2026-12-19",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
+     "company": "Technica Engineering GmbH"
+    },
+    {
+     "title": "Site Reliability Engineer / Linux Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Strasbourg, France",
+     "published": "2026-12-19",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/site-reliability-engineer-linux-systems-engineer-strasbourg-175835",
+     "company": "Intetics 2"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
