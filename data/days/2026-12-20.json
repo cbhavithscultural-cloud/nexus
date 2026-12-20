@@ -1,17 +1,17 @@
 {
  "v": 2,
  "date": "2026-12-20",
- "generated_at": "2026-12-20T04:51:41.560348+05:30",
+ "generated_at": "2026-12-20T06:42:04.625154+05:30",
  "status": {
-  "oi_lesson": "ok",
-  "bci_lesson": "ok",
-  "internship": "ok",
-  "linkedin": "ok",
-  "oi_paper": "ok",
-  "bci_paper": "ok",
-  "github": "ok",
-  "news": "failed (kept previous): gemini-flash-lite-latest:Extra data: line 10 column 4 (char 939); gemini-3.5-flash-lite:Extra data: line 11 column 4 (char 941); gemini-3.1-flash-lite:Extra data: line 11 column 4 (char 864); gemini-2.5-flash-lite:404 {   \"error\": {     \"code\": 404, ",
-  "jobs": "ok"
+  "oi_lesson": "ok (reused from today's successful run)",
+  "bci_lesson": "ok (reused from today's successful run)",
+  "internship": "ok (reused from today's successful run)",
+  "linkedin": "ok (reused from today's successful run)",
+  "oi_paper": "ok (reused from today's successful run)",
+  "bci_paper": "ok (reused from today's successful run)",
+  "github": "ok (reused from today's successful run)",
+  "news": "ok",
+  "jobs": "ok (reused from today's successful run)"
  },
  "sections": {
   "oi_lesson": {
@@ -173,31 +173,45 @@
    "items": [
     {
      "category": "Deployment",
-     "url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
-     "what": "Field testing Spot robots for last-mile delivery tasks.",
-     "who": "Boston Dynamics and Veho",
-     "how": "Human delivery drivers assist in teaching the robot navigation and delivery processes. Background (general knowledge): Last-mile delivery refers to the final step of moving goods from a hub to the customer's doorstep.",
-     "why": "To overcome economic and technical hurdles associated with last-mile delivery.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "Collaborative training between humans and robots is being used to refine autonomous delivery systems.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Human delivery drivers are showing Spot the way",
-     "published": "2026-12-16",
-     "source": "The Robot Report"
+     "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+     "what": "Boston Dynamics tested its humanoid robot, Atlas, on parts-sequencing work in an automotive factory.",
+     "who": "Boston Dynamics and Hyundai",
+     "how": "Atlas completed 98 percent of its parts-sequencing assignments during a pilot run at Hyundai's Georgia facility. Background (general knowledge): Industrial parts sequencing requires robots to identify, pick, and sort components in a specific order so that assembly lines run smoothly.",
+     "why": "To assess whether humanoid robots can reliably take over repetitive material handling tasks in automotive manufacturing.",
+     "limits": "The robot required human intervention and moved at only half the necessary speed.",
+     "learn": "While humanoid robots can achieve high task-completion accuracy in industrial pilots, operating speed and full autonomy remain major bottlenecks.",
+     "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+     "published": "2026-12-19",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
-     "category": "Business",
-     "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-     "what": "Corporate financial performance and deployment growth.",
-     "who": "Agility Robotics",
-     "how": "Expanding deployments through eight new customer facility agreements signed throughout 2026.",
-     "why": "Not stated in the source excerpt",
-     "limits": "The company anticipates significant expenses compared to low current revenue.",
-     "learn": "Robotics companies may experience high operational costs while scaling physical deployments.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Agility Robotics expects $183M in expenses in 2026, with \u201cnegligible\u201d revenue",
-     "published": "2026-12-17",
-     "source": "The Robot Report"
+     "category": "Product",
+     "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+     "what": "Robots assemble clothing by dispensing adhesive instead of sewing with needle and thread.",
+     "who": "CreateMe",
+     "how": "Robots deposit adhesive along fabrics in specific patterns that mimic conventional stitches. Background (general knowledge): Handling limp and stretchy textiles is notoriously difficult for traditional automated sewing machines, making adhesive application a practical alternative for robotic cloth assembly.",
+     "why": "To automate garment assembly, beginning with T-shirts, while retaining the stretch and durability found in traditional sewn garments.",
+     "limits": "Not stated in the source excerpt.",
+     "learn": "Robotic adhesive bonding can mimic stitch patterns to overcome the classic challenge of automating flexible fabric assembly.",
+     "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+     "published": "2026-12-18",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+     "what": "Awards were presented for humanoid robotics research, including work on planar tensegrity systems.",
+     "who": "IEEE Robotics and Automation Society (IEEE RAS)",
+     "how": "The conference recognized technical papers, such as the Mike Stilman Award recipient focusing on planar tensegrity mechanisms. Background (general knowledge): Tensegrity structures balance compression and tension forces, allowing robots to absorb shocks and move flexibly with less rigid weight.",
+     "why": "To celebrate scientific rigor and technical breakthroughs across the international humanoid robotics community.",
+     "limits": "Technical details, full study results, and further award specifics are not stated in the source excerpt.",
+     "learn": "Novel structural concepts like tensegrity are actively being explored in academic research to make humanoid robots more compliant and resilient.",
+     "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+     "published": "2026-12-18",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
    ]
   },
