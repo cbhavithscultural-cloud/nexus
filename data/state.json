@@ -1,20 +1,20 @@
 {
- "oi": 19,
- "bci": 19,
+ "oi": 20,
+ "bci": 20,
  "po": [
-  3,
-  5
+  4,
+  1
  ],
  "pb": [
-  3,
-  5
+  4,
+  1
  ],
  "gh": [
   6,
-  2
+  3
  ],
- "ip": 19,
- "li": 19,
+ "ip": 20,
+ "li": 20,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -156,6 +156,9 @@
   "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
   "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
   "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
-  "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/"
+  "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+  "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+  "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+  "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/"
  ]
 }
