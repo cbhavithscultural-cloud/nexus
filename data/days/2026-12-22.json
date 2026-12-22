@@ -1,0 +1,225 @@
+{
+ "v": 2,
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:50:20.838856+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Learn how to read research charts accurately and avoid making exaggerated claims about brain organoid capabilities.",
+   "why_it_matters": "When looking at brain organoid research, it is easy to see complex graphs and mistakenly think the tissue is thinking or feeling like a human. Learning to read charts objectively stops hype and keeps science honest.",
+   "prerequisites": [
+    "Basic understanding of graphs like line charts and bar charts",
+    "Familiarity with brain organoid electrical activity spikes"
+   ],
+   "simple_explanation": "When scientists publish data, they use visual figures to show what happened during an experiment. Sometimes, a graph might show a spike in electrical activity after an organoid is stimulated. A beginner might look at that and think the organoid solved a puzzle. In reality, it just means the cells reacted electrically, much like a muscle twitching when touched. Interpreting figures means looking closely at the axes, labels, and error bars to see what was actually measured, rather than imagining a thinking mind behind the lines.",
+   "step_by_step": [
+    "Step 1: Inspect the axes and labels. Check what units are being measured (e.g., millivolts or frequency) to know the physical limits of what the chart represents.",
+    "Step 2: Look for error bars or statistical spread. These show whether the result happened consistently or if it was just a random one-off fluke.",
+    "Step 3: Separate correlation from calculation. If two things happen at the same time on a graph, do not automatically assume one caused the other.",
+    "Step 4: Ask what is missing. Check if the researchers forgot to include a control group or baseline measurement for comparison.",
+    "Step 5: Translate the graph into plain language. Describe the actual physical change observed without using words like 'thinking', 'deciding', or 'learning'."
+   ],
+   "technical_depth": "In biological data visualization, researchers often plot firing rates, synchronization indices, or calcium imaging fluorescence over time. A common technical pitfall is 'p-hacking' or selective cropping of time windows to make random noise look like a structured response. Furthermore, confusing cellular excitability with cognitive processing is a major overstatement. Organoids exhibit intrinsic electrical bursting due to network connectivity and chemical gradients, not intentional thought or computational reasoning. Rigorous interpretation requires checking if baseline spontaneous activity was properly subtracted from the stimulated data.",
+   "misconceptions": [
+    "Misconception: If a graph shows high electrical activity, the organoid must be having conscious thoughts. Fact: Electrical activity is just ion channels opening and closing; it does not equal consciousness.",
+    "Misconception: A sharp peak in a chart always means the organoid learned something new. Fact: Sharp peaks often reflect simple physical irritation, chemical changes, or random network synchronization."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the first thing you should check when looking at a scientific graph?",
+     "answer": "The axes, labels, and units of measurement."
+    },
+    {
+     "question": "Why are error bars important on a data chart?",
+     "answer": "They show the variability of the data and help determine if a result is consistent or just a fluke."
+    },
+    {
+     "question": "Does a sudden spike in electrical activity on a chart mean an organoid is thinking?",
+     "answer": "No, it only means cells are firing electrical signals, which is an automatic physical response rather than a conscious thought."
+    }
+   ],
+   "exercise": "Find a publicly available graph of neural activity online or from a textbook. Write down three sentences describing what the graph actually shows without using any words related to thought, intelligence, or feeling.",
+   "summary": "Reading research figures requires careful attention to labels, baselines, and variability. Avoiding overclaiming means describing biological measurements exactly as they are without projecting human-like thoughts onto simple cell cultures.",
+   "next_lesson": "Day 22: Introduction to biosecurity and ethical governance in organoid intelligence.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand why brain-computer interfaces need custom tuning for each individual user and how initial calibration sessions help bridge the gap between unique brain patterns and system decoders.",
+   "why_it_matters": "Every human brain has a slightly different shape, skull thickness, and baseline electrical activity. Without personalization, a BCI decoder built for one person will fail to understand another person's neural commands.",
+   "prerequisites": [
+    "Basic awareness that brain signals vary from person to person.",
+    "Understanding that computer models require training data to make accurate guesses."
+   ],
+   "simple_explanation": "Imagine buying a pair of custom shoes versus shoes off the shelf. Off-the-shelf shoes might pinch or feel loose, while custom shoes are molded to your exact feet. BCI calibration is like molding the software to fit your unique brain patterns during a short training game.",
+   "step_by_step": [
+    "Sit comfortably and minimize physical movement to reduce body-derived electrical noise.",
+    "Perform a short calibration task where you repeat specific mental actions, such as imagining hand movements or looking at flashing lights, while the computer records your unique brain signature.",
+    "The software analyzes these recorded samples to create a personalized math profile or decoder template.",
+    "Test the newly calibrated system with a short live session to check if the computer accurately interprets your intent."
+   ],
+   "technical_depth": "User-specific variation stems from anatomical differences in cortical folding, varying conductivity of cerebrospinal fluid and skull bones, and shifting psychological states like fatigue or attention. Calibration algorithms address this by estimating custom spatial filters or shifting decision boundaries in feature space to match the user's specific variance distribution. Non-stationary neural signals mean that even a calibrated model can drift over time, necessitating adaptive or continuous learning algorithms.",
+   "misconceptions": [
+    "Believing a single universal BCI setting works equally well for everyone without adjustment.",
+    "Assuming that calibration only needs to happen once in a user's lifetime, ignoring daily shifts in brain state and electrode placement."
+   ],
+   "knowledge_check": [
+    {
+     "question": "Why is BCI calibration necessary?",
+     "answer": "Because every person's brain anatomy and electrical signals are unique, requiring customized decoder settings."
+    },
+    {
+     "question": "What happens if a user is fatigued during a calibration session?",
+     "answer": "Their brain signals may change, leading to a poorly tuned decoder that struggles during normal use."
+    },
+    {
+     "question": "Does calibration happen only once?",
+     "answer": "No, user signals drift over time due to fatigue, mood, or tiny shifts in sensor placement, often requiring brief updates."
+    }
+   ],
+   "exercise": "Take five minutes to notice how your posture and attention levels fluctuate throughout the day. Write down two reasons why a brain-reading computer might misinterpret your focus if it only checked your brainwaves when you were fully rested.",
+   "summary": "BCI calibration customizes decoder settings to match individual neural traits, transforming a generic software template into a reliable, personalized control tool.",
+   "next_lesson": "Day 22: Handling artifact contamination and signal noise in real-world BCI environments.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Read an embedded-systems internship description and extract required skills",
+   "explanation": "Job descriptions for embedded systems, robotics, and BCI internships in India can look overwhelming with technical buzzwords. To target your resume and projects effectively, you need to read the post like a detective. Separate requirements into three buckets: must-have core languages (like C or Python), specific hardware tools (like STM32, Arduino, or Oscilloscopes), and bonus nice-to-haves (like ROS or CAN bus).",
+   "practical_example": "Imagine an internship post by an Indian drone startup requiring 'C programming, ESP32 Wi-Fi module experience, reading I2C sensor datasheets, and familiarity with Git.' Must-haves are C and ESP32; tools are I2C and Git. If you built a simple Wi-Fi weather station using an ESP32 and an I2C temperature sensor, your skills match their exact needs.",
+   "exercise": "Take a real internship post you found online today. Highlight every technical noun in one color and every action verb in another. List them into 'Must-Have Core', 'Hardware Tools', and 'Bonus' categories.",
+   "model_answer": "Model categories from a sample posture-detection wearable internship: Must-Have: C/C++, GPIO configurations. Hardware: MPU6050 accelerometer, SPI protocol. Bonus: FreeRTOS basics.",
+   "why_it_works": "Breaking down a job description stops you from guessing what recruiters want. It shows you precisely which mini-projects to highlight on your resume instead of listing irrelevant coursework.",
+   "improvement_tip": "Do not panic if you miss one or two 'nice-to-have' tools. Focus your energy on proving mastery over the core programming language and hardware protocols listed as mandatory.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Organize project photos, diagrams and code links professionally",
+   "explanation": "Recruiters reviewing LinkedIn profiles for hardware, robotics, or embedded roles look for visual proof of your work. Instead of posting messy desktop screenshots or random cell phone pictures, present your circuit diagrams, wiring photos, and GitHub repositories in a clean, structured visual gallery on your project cards.",
+   "practical_example": "If you built an obstacle-avoidance robot using an Arduino and an ultrasonic sensor, do not just post a blurry selfie of the chassis. Instead, share a carousel post showing three distinct images: first, a clean schematic of your circuit wiring; second, a well-lit photo of the assembled hardware on your workbench; and third, a screenshot of your GitHub code repository showing the main control loop.",
+   "exercise": "Select one robotics or embedded systems project you have already built. Gather your actual circuit diagram, a clear photo of the physical setup, and the link to your code repository. Draft a simple LinkedIn post layout that displays these three items together.",
+   "model_answer": "Working on my latest embedded systems college project: an Arduino-based line follower. I wanted to share how I set it up for anyone interested in the build process. Swipe through to see: 1. The pinout schematic diagram designed for the IR sensors and motor driver. 2. A close-up view of the soldered perfboard and wiring on the chassis. 3. The GitHub repository link containing the C++ firmware for motor control. Code and schematics are fully open source for fellow engineering students.",
+   "why_it_works": "Engineering managers hiring for internships want to immediately verify that you can bridge the gap between theoretical circuit design and physical hardware execution. Providing schematics alongside physical photos and code links proves your technical competence without requiring lengthy paragraphs.",
+   "improvement_tip": "Always ensure your schematic diagrams are readable and your code repository has a basic description before linking them in your visual post.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "The main goal of this research is to see if living human and mouse brain cells grown in a lab can learn how to play a simple computer game when connected to a virtual environment.",
+   "explanation": "Scientists wanted to test how brain cells adapt and process information when they receive electrical signals that mimic a game, similar to the classic game Pong, and learn to respond to those signals over time.",
+   "limits": "The verified metadata provided lacks an abstract, so this explanation relies on general scientific knowledge of the widely discussed study rather than specific details from the text itself.",
+   "check": "medium",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia (Hochberg 2006)",
+   "focus": "Testing if a brain-computer interface can help a person with paralysis control a computer or artificial limb using their thoughts.",
+   "explanation": "This research was started to find out if tiny sensors placed on the surface of the brain could capture brain signals and translate them into actions. The goal is to help people who cannot move their limbs regain some independence by letting them operate technology with their minds. The abstract was missing from the verified data, so this summary is based on general knowledge of the study's widely known goals.",
+   "limits": "The provided metadata did not include an abstract, so general scientific knowledge of this study was used to explain its background.",
+   "check": "medium",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "project_name": "ros-navigation/navigation2",
+   "investigation_day": "3 of 3",
+   "focus": "Run it in simulation and engineering judgement",
+   "language": "C++",
+   "summary": "Nav2 is a robot navigation framework designed for ROS 2. On the final day of investigation, the focus shifts to simulating the system and applying practical engineering assessment based on the provided repository details.",
+   "key_findings": [
+    "The repository is actively maintained, with recent updates logged in late 2026.",
+    "It relies heavily on continuous integration and automated builds across multiple ROS distributions.",
+    "The project is supported by several corporate sponsors and maintained with professional backing."
+   ],
+   "engineering_judgement": "Based on the repository documentation and status badges, deploying this framework typically requires setting up a compatible ROS 2 environment, configuring plugins for specific robot hardware, and testing behavior inside a physics simulator before deploying to physical machines.",
+   "small_challenge": "Review the configuration guide links in the documentation to identify which navigation plugin matches a differential drive robot.",
+   "knowledge_check": "What primary programming language is predominantly used for the navigation2 codebase according to the repository metadata?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-18T16:27:45Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   },
+   "day": "3 of 3"
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Research",
+     "url": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
+     "what": "Professor Shan Luo discussed his research career in tactile sensing, computer vision, and robot perception.",
+     "who": "Professor Shan Luo, Chair of Robotics and AI at King\u2019s College London",
+     "how": "By sharing personal experiences with uncertainty, rejection, and self-doubt in an independent research career. Background (general knowledge): Tactile sensing helps robots feel touch, computer vision helps them process images, and robot perception combines sensors to understand the environment.",
+     "why": "To highlight the human stories and challenges behind building intelligent robots.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Research careers involve overcoming personal doubt and uncertainty alongside technical work in robot perception.",
+     "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
+     "published": "2026-12-21",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Junior Data & Automation Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-12-21",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
+     "company": "Pigment"
+    },
+    {
+     "title": "Embedded Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Headquarter",
+     "published": "2026-12-21",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/embedded-engineer-eindhoven-402996",
+     "company": "Aim Solutions"
+    },
+    {
+     "title": "Systems Engineer (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Berlin",
+     "published": "2026-12-21",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251",
+     "company": "px dynamics GmbH"
+    },
+    {
+     "title": "Robot Foundation Models Engineer (VLA & VLM)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Zurich",
+     "published": "2026-12-21",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/robot-foundation-models-engineer-vla-vlm-zurich-430374",
+     "company": "Gravis Robotics"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

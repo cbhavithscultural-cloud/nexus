@@ -1,169 +1,154 @@
 {
  "v": 2,
- "date": "2026-12-21",
- "generated_at": "2026-12-21T06:53:09.808069+05:30",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:50:20.838856+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how to apply basic statistics to biological experiments using brain organoids, ensuring that results reflect true biological effects rather than random chance.",
-   "why_it_matters": "Organoid cultures often vary from one batch to the next. Basic statistics help researchers separate meaningful signals from random background noise, ensuring reliable and trustworthy discoveries.",
+   "objective": "Learn how to read research charts accurately and avoid making exaggerated claims about brain organoid capabilities.",
+   "why_it_matters": "When looking at brain organoid research, it is easy to see complex graphs and mistakenly think the tissue is thinking or feeling like a human. Learning to read charts objectively stops hype and keeps science honest.",
    "prerequisites": [
-    "Basic familiarity with brain organoid electrical recordings",
-    "Awareness that biological samples naturally vary in size, cell count, and activity"
+    "Basic understanding of graphs like line charts and bar charts",
+    "Familiarity with brain organoid electrical activity spikes"
    ],
-   "simple_explanation": "When we record electrical activity from a brain organoid, numbers bounce up and down constantly. Because no two organoids are completely identical, statistics give us a set of mathematical tools to find the average trend and figure out if a drug or test stimulus actually caused a change, or if it just happened by coincidence.",
+   "simple_explanation": "When scientists publish data, they use visual figures to show what happened during an experiment. Sometimes, a graph might show a spike in electrical activity after an organoid is stimulated. A beginner might look at that and think the organoid solved a puzzle. In reality, it just means the cells reacted electrically, much like a muscle twitching when touched. Interpreting figures means looking closely at the axes, labels, and error bars to see what was actually measured, rather than imagining a thinking mind behind the lines.",
    "step_by_step": [
-    "Step 1: Collect multiple measurements of electrical activity from several independent organoids in both your test group and your control group.",
-    "Step 2: Calculate the central tendency, such as the mean or median, to find the typical activity level for each group.",
-    "Step 3: Measure the spread of your data using standard deviation or standard error to see how much individual organoids differ from the group average.",
-    "Step 4: Use a statistical test, like a t-test, to compare the groups and calculate a p-value to determine the probability that the difference occurred purely by chance."
+    "Step 1: Inspect the axes and labels. Check what units are being measured (e.g., millivolts or frequency) to know the physical limits of what the chart represents.",
+    "Step 2: Look for error bars or statistical spread. These show whether the result happened consistently or if it was just a random one-off fluke.",
+    "Step 3: Separate correlation from calculation. If two things happen at the same time on a graph, do not automatically assume one caused the other.",
+    "Step 4: Ask what is missing. Check if the researchers forgot to include a control group or baseline measurement for comparison.",
+    "Step 5: Translate the graph into plain language. Describe the actual physical change observed without using words like 'thinking', 'deciding', or 'learning'."
    ],
-   "technical_depth": "In biological experiments, data often exhibits variability due to subtle differences in tissue micro-architecture. Researchers use parametric tests (like Student's t-test or ANOVA) when data follows a normal distribution, or non-parametric alternatives when it does not. A p-value below 0.05 is traditionally used as a threshold to reject the null hypothesis, though this must be interpreted alongside effect size and biological context rather than treated as an absolute guarantee of truth.",
+   "technical_depth": "In biological data visualization, researchers often plot firing rates, synchronization indices, or calcium imaging fluorescence over time. A common technical pitfall is 'p-hacking' or selective cropping of time windows to make random noise look like a structured response. Furthermore, confusing cellular excitability with cognitive processing is a major overstatement. Organoids exhibit intrinsic electrical bursting due to network connectivity and chemical gradients, not intentional thought or computational reasoning. Rigorous interpretation requires checking if baseline spontaneous activity was properly subtracted from the stimulated data.",
    "misconceptions": [
-    "Misconception: A statistically significant result means the finding is guaranteed to be major and clinically useful. Correction: Statistical significance only means an effect is unlikely to be random noise; it does not automatically mean the effect size is large or meaningful.",
-    "Misconception: Testing more electrodes on the exact same single organoid counts as independent biological replication. Correction: True biological replication requires separate organoid tissues grown in different wells or batches, not just multiple sensors on one sample."
+    "Misconception: If a graph shows high electrical activity, the organoid must be having conscious thoughts. Fact: Electrical activity is just ion channels opening and closing; it does not equal consciousness.",
+    "Misconception: A sharp peak in a chart always means the organoid learned something new. Fact: Sharp peaks often reflect simple physical irritation, chemical changes, or random network synchronization."
    ],
    "knowledge_check": [
     {
-     "question": "Why do we need statistics in organoid experiments?",
-     "answer": "To help distinguish true biological responses from random background variation and natural differences between tissues."
+     "question": "What is the first thing you should check when looking at a scientific graph?",
+     "answer": "The axes, labels, and units of measurement."
     },
     {
-     "question": "What is the difference between measuring multiple electrodes on one organoid versus measuring multiple separate organoids?",
-     "answer": "Multiple electrodes on one organoid measure internal technical variation or spatial spread, whereas separate organoids provide true biological replication."
+     "question": "Why are error bars important on a data chart?",
+     "answer": "They show the variability of the data and help determine if a result is consistent or just a fluke."
     },
     {
-     "question": "What does a low p-value generally indicate in a comparison test?",
-     "answer": "It indicates that the observed difference between groups is unlikely to have occurred purely by random chance."
+     "question": "Does a sudden spike in electrical activity on a chart mean an organoid is thinking?",
+     "answer": "No, it only means cells are firing electrical signals, which is an automatic physical response rather than a conscious thought."
     }
    ],
-   "exercise": "Imagine you record the average spike rate of five control organoids and five treated organoids. Write down why treating each organoid as an independent sample is critical, and outline how you would calculate the group average and compare them.",
-   "summary": "Basic statistics provide a standardized mathematical language to measure trends, evaluate data spread, and separate true biological discoveries from random coincidence in organoid experiments.",
-   "next_lesson": "Day 21: Advanced data visualization methods for multi-channel neural recordings.",
+   "exercise": "Find a publicly available graph of neural activity online or from a textbook. Write down three sentences describing what the graph actually shows without using any words related to thought, intelligence, or feeling.",
+   "summary": "Reading research figures requires careful attention to labels, baselines, and variability. Avoiding overclaiming means describing biological measurements exactly as they are without projecting human-like thoughts onto simple cell cultures.",
+   "next_lesson": "Day 22: Introduction to biosecurity and ethical governance in organoid intelligence.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how the physical and chemical choices of electrode materials impact the quality of recorded neural signals and shape the long-term trade-offs in BCI design.",
-   "why_it_matters": "Choosing what a BCI sensor is made of dictates how cleanly it can 'hear' tiny brain electrical signals and how long the hardware can safely remain inside the body without degrading or triggering severe immune responses.",
+   "objective": "Understand why brain-computer interfaces need custom tuning for each individual user and how initial calibration sessions help bridge the gap between unique brain patterns and system decoders.",
+   "why_it_matters": "Every human brain has a slightly different shape, skull thickness, and baseline electrical activity. Without personalization, a BCI decoder built for one person will fail to understand another person's neural commands.",
    "prerequisites": [
-    "Basic knowledge of how neurons generate electrical currents (action potentials and local field potentials).",
-    "Familiarity with the physical placement of invasive versus non-invasive BCI hardware."
+    "Basic awareness that brain signals vary from person to person.",
+    "Understanding that computer models require training data to make accurate guesses."
    ],
-   "simple_explanation": "When an electrode touches brain tissue, it acts as a translator, turning the ionic currents of the brain into electrical wires our computers can read. Different materials handle this translation differently. Some metals conduct electricity wonderfully but cause tissue scarring or block tiny signals, while others are gentle on the body but pick up too much electronic noise.",
+   "simple_explanation": "Imagine buying a pair of custom shoes versus shoes off the shelf. Off-the-shelf shoes might pinch or feel loose, while custom shoes are molded to your exact feet. BCI calibration is like molding the software to fit your unique brain patterns during a short training game.",
    "step_by_step": [
-    "1. Define the interface: Explain how brain fluid uses ions to carry electricity, whereas wires use electrons, requiring an electrochemical conversion at the electrode tip.",
-    "2. Compare common materials: Look at stiff metals like platinum-iridium versus flexible polymers or carbon-based coatings.",
-    "3. Analyze impedance: Learn that lower electrical resistance (impedance) generally helps pick up smaller, sharper neuron spikes, but smaller electrodes have higher impedance.",
-    "4. Weigh signal quality versus biocompatibility: Understand that a material that records clear signals on day one might get coated by scar tissue by day one hundred, ruining the recording quality."
+    "Sit comfortably and minimize physical movement to reduce body-derived electrical noise.",
+    "Perform a short calibration task where you repeat specific mental actions, such as imagining hand movements or looking at flashing lights, while the computer records your unique brain signature.",
+    "The software analyzes these recorded samples to create a personalized math profile or decoder template.",
+    "Test the newly calibrated system with a short live session to check if the computer accurately interprets your intent."
    ],
-   "technical_depth": "The electrode-tissue interface involves a complex electrochemical circuit. Key factors include impedance magnitude at 1 kHz (relevant for action potentials), charge storage capacity (important for micro-stimulation), and the foreign body reaction. Reactive gliosis forms an insulating glial scar around rigid metallic shanks, increasing effective impedance and lowering the signal-to-noise ratio over time. Emerging materials like PEDOT:PSS coatings aim to lower impedance by increasing the effective surface area at a microscopic level while remaining mechanically softer than traditional silicon or metal substrates.",
+   "technical_depth": "User-specific variation stems from anatomical differences in cortical folding, varying conductivity of cerebrospinal fluid and skull bones, and shifting psychological states like fatigue or attention. Calibration algorithms address this by estimating custom spatial filters or shifting decision boundaries in feature space to match the user's specific variance distribution. Non-stationary neural signals mean that even a calibrated model can drift over time, necessitating adaptive or continuous learning algorithms.",
    "misconceptions": [
-    "Misconception: A smaller electrode always gives a clearer, more localized signal.",
-    "Correction: While smaller tips isolate individual neurons better, they drastically raise electrical impedance, which introduces more thermal noise into your recording system."
+    "Believing a single universal BCI setting works equally well for everyone without adjustment.",
+    "Assuming that calibration only needs to happen once in a user's lifetime, ignoring daily shifts in brain state and electrode placement."
    ],
    "knowledge_check": [
     {
-     "question": "What is the primary role of an electrode material in an invasive BCI?",
-     "answer": "To convert ionic currents from the brain's extracellular fluid into electronic currents that external amplifiers can process."
+     "question": "Why is BCI calibration necessary?",
+     "answer": "Because every person's brain anatomy and electrical signals are unique, requiring customized decoder settings."
     },
     {
-     "question": "Why does a rigid metal electrode often lose signal quality over several months?",
-     "answer": "The body mounts a foreign body reaction, forming a glial scar (insulating tissue) around the electrode that drives up electrical impedance."
+     "question": "What happens if a user is fatigued during a calibration session?",
+     "answer": "Their brain signals may change, leading to a poorly tuned decoder that struggles during normal use."
     },
     {
-     "question": "What is a major engineering advantage of using softer, polymer-based electrode materials?",
-     "answer": "They better match the mechanical softness of brain tissue, reducing friction and localized cellular damage during micromotions."
+     "question": "Does calibration happen only once?",
+     "answer": "No, user signals drift over time due to fatigue, mood, or tiny shifts in sensor placement, often requiring brief updates."
     }
    ],
-   "exercise": "Draw a simple diagram showing a neuron, the extracellular fluid, an electrode tip, and a wire. Label where the ionic-to-electronic conversion happens, and write down two competing goals an engineer must balance at that boundary.",
-   "summary": "Electrode materials form the vital bridge between biological ions and digital electronics, requiring a constant engineering compromise between electrical fidelity, mechanical flexibility, and long-term biocompatibility.",
-   "next_lesson": "Introduction to signal amplification, filtering, and analog-to-digital conversion in BCI hardware pipelines.",
+   "exercise": "Take five minutes to notice how your posture and attention levels fluctuate throughout the day. Write down two reasons why a brain-reading computer might misinterpret your focus if it only checked your brainwaves when you were fully rested.",
+   "summary": "BCI calibration customizes decoder settings to match individual neural traits, transforming a generic software template into a reliable, personalized control tool.",
+   "next_lesson": "Day 22: Handling artifact contamination and signal noise in real-world BCI environments.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Mock interview: explain one design decision and its trade-offs",
-   "explanation": "In an embedded systems or robotics interview, you will often be asked to justify a past project choice. Explaining a design decision means stating what you chose, why you chose it, and what alternatives you rejected. Every engineering choice involves trade-offs, such as trading processing speed for lower power consumption, or memory space for execution speed. Interviewers want to see that you think critically and understand the limits of your hardware.",
-   "practical_example": "Imagine you built a line-following robot using an Arduino. You had to choose how to read the infrared floor sensors: polling them inside a fast loop versus using an interrupt pin. You chose polling because your loop was fast enough and it kept the code simple, but the trade-off was that your processor spent most of its time checking sensors instead of doing other math.",
-   "exercise": "Write down a 30-second spoken answer for a real or academic project where you chose one hardware or software component over another. Structure it as: 1. The choice made, 2. The main benefit, 3. The trade-off or downside you accepted.",
-   "model_answer": "In my wheeled robot project, I chose to use a software-based low-pass filter on the accelerometer data rather than adding an external hardware RC filter circuit. The main advantage was saving PCB space and allowing me to easily tune the filter cutoff frequency in software. The trade-off was that it used up a small amount of microcontroller processing time to run the math formula on every sensor read.",
-   "why_it_works": "This answer works because it is honest about the downside. A bad answer claims a choice was 'perfect.' A strong engineering answer acknowledges that every choice has a cost, proving you understand system constraints like processing power versus hardware complexity.",
-   "improvement_tip": "Avoid vague words like 'it was better.' Always tie your reasoning to concrete engineering metrics relevant to embedded systems, such as memory usage, clock cycles, power consumption, or physical board space.",
+   "topic": "Read an embedded-systems internship description and extract required skills",
+   "explanation": "Job descriptions for embedded systems, robotics, and BCI internships in India can look overwhelming with technical buzzwords. To target your resume and projects effectively, you need to read the post like a detective. Separate requirements into three buckets: must-have core languages (like C or Python), specific hardware tools (like STM32, Arduino, or Oscilloscopes), and bonus nice-to-haves (like ROS or CAN bus).",
+   "practical_example": "Imagine an internship post by an Indian drone startup requiring 'C programming, ESP32 Wi-Fi module experience, reading I2C sensor datasheets, and familiarity with Git.' Must-haves are C and ESP32; tools are I2C and Git. If you built a simple Wi-Fi weather station using an ESP32 and an I2C temperature sensor, your skills match their exact needs.",
+   "exercise": "Take a real internship post you found online today. Highlight every technical noun in one color and every action verb in another. List them into 'Must-Have Core', 'Hardware Tools', and 'Bonus' categories.",
+   "model_answer": "Model categories from a sample posture-detection wearable internship: Must-Have: C/C++, GPIO configurations. Hardware: MPU6050 accelerometer, SPI protocol. Bonus: FreeRTOS basics.",
+   "why_it_works": "Breaking down a job description stops you from guessing what recruiters want. It shows you precisely which mini-projects to highlight on your resume instead of listing irrelevant coursework.",
+   "improvement_tip": "Do not panic if you miss one or two 'nice-to-have' tools. Focus your energy on proving mastery over the core programming language and hardware protocols listed as mandatory.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Explain a technical challenge and how you debugged it",
-   "explanation": "When applying for hardware, robotics, or embedded internships, hiring managers want to know how you think when things break. Instead of hiding bugs, write a short LinkedIn post or project update detailing a specific hardware or firmware glitch, your debugging steps using a logical process, and the final fix.",
-   "practical_example": "Share a brief story about how your line-following robot kept veering off track. Instead of saying 'fixed code,' explain how you used an oscilloscope or serial monitor to check sensor readings, discovered a loose ground wire causing noisy analog inputs, and secured the connection.",
-   "exercise": "Write a four-sentence LinkedIn post about a real bug you faced in a college lab or personal project. Sentence 1: State the unexpected behavior. Sentence 2: Name the tool you used to investigate. Sentence 3: Describe the root cause you found. Sentence 4: State how you fixed it.",
-   "model_answer": "While testing my STM32-based mobile robot, the motor kept spinning randomly. I used a serial monitor to print raw encoder values and found erratic spikes. Tracing the circuit revealed a shared power rail causing voltage drops. Adding a decoupling capacitor to the motor driver completely resolved the issue.",
-   "why_it_works": "It shows engineering maturity. It proves to internship recruiters in India that you do not panic when hardware fails, but instead use a systematic troubleshooting method.",
-   "improvement_tip": "Avoid vague phrases like 'fixed a bug.' Always name the specific tool or method you used to find the root cause, such as a multimeter, logic analyzer, or print statements.",
+   "topic": "Organize project photos, diagrams and code links professionally",
+   "explanation": "Recruiters reviewing LinkedIn profiles for hardware, robotics, or embedded roles look for visual proof of your work. Instead of posting messy desktop screenshots or random cell phone pictures, present your circuit diagrams, wiring photos, and GitHub repositories in a clean, structured visual gallery on your project cards.",
+   "practical_example": "If you built an obstacle-avoidance robot using an Arduino and an ultrasonic sensor, do not just post a blurry selfie of the chassis. Instead, share a carousel post showing three distinct images: first, a clean schematic of your circuit wiring; second, a well-lit photo of the assembled hardware on your workbench; and third, a screenshot of your GitHub code repository showing the main control loop.",
+   "exercise": "Select one robotics or embedded systems project you have already built. Gather your actual circuit diagram, a clear photo of the physical setup, and the link to your code repository. Draft a simple LinkedIn post layout that displays these three items together.",
+   "model_answer": "Working on my latest embedded systems college project: an Arduino-based line follower. I wanted to share how I set it up for anyone interested in the build process. Swipe through to see: 1. The pinout schematic diagram designed for the IR sensors and motor driver. 2. A close-up view of the soldered perfboard and wiring on the chassis. 3. The GitHub repository link containing the C++ firmware for motor control. Code and schematics are fully open source for fellow engineering students.",
+   "why_it_works": "Engineering managers hiring for internships want to immediately verify that you can bridge the gap between theoretical circuit design and physical hardware execution. Providing schematics alongside physical photos and code links proves your technical competence without requiring lengthy paragraphs.",
+   "improvement_tip": "Always ensure your schematic diagrams are readable and your code repository has a basic description before linking them in your visual post.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "Cerebral organoids model human brain development and microcephaly (Lancaster 2013)",
-   "focus": "Growing tiny, three-dimensional brain-like structures in the lab using human stem cells to study early brain growth and disorders like microcephaly.",
-   "explanation": "Scientists used special gel and spinning bioreactors to help human stem cells grow into complex structures that resemble parts of the developing brain. By using cells from a patient with microcephaly (a condition resulting in a smaller head and brain), they could watch how the brain's early tissue formation goes wrong.",
-   "limits": "These organoids are very simplified models and do not fully replicate a real, functioning human brain. Also, the abstract was missing from the database, so this explanation relies on general scientific knowledge of this famous study.",
-   "check": {
-    "confidence": "high",
-    "question_1": "What main material was used to support the growth of these 3D brain tissues?",
-    "question_2": "Why was a patient with microcephaly specifically helpful in this study?",
-    "question_3": "In what ways are these organoids different from a real human brain?"
-   },
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "The main goal of this research is to see if living human and mouse brain cells grown in a lab can learn how to play a simple computer game when connected to a virtual environment.",
+   "explanation": "Scientists wanted to test how brain cells adapt and process information when they receive electrical signals that mimic a game, similar to the classic game Pong, and learn to respond to those signals over time.",
+   "limits": "The verified metadata provided lacks an abstract, so this explanation relies on general scientific knowledge of the widely discussed study rather than specific details from the text itself.",
+   "check": "medium",
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.1038/nature12517",
-   "doi_link": "https://doi.org/10.1038/nature12517",
-   "day": "5 of 5",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "1 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Brain-computer interfaces for communication and control",
-   "focus": "How brain-computer interfaces (BCIs) let people use their brain signals to control computers or devices without moving muscles.",
-   "explanation": "This paper looks at the big picture of BCIs, explaining how they catch brain activity, translate it into commands, and give the user feedback. Since the metadata abstract is empty, this summary relies on general knowledge of the paper's widely known concepts.",
-   "limits": "Because the specific abstract text was not provided, this overview is based on general knowledge of the field rather than specific details from the paper.",
-   "check": {
-    "question_1": "What do BCIs help people do without moving?",
-    "question_2": "What are the main parts of a BCI system?",
-    "question_3": "Why is user feedback important in BCI training?"
-   },
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia (Hochberg 2006)",
+   "focus": "Testing if a brain-computer interface can help a person with paralysis control a computer or artificial limb using their thoughts.",
+   "explanation": "This research was started to find out if tiny sensors placed on the surface of the brain could capture brain signals and translate them into actions. The goal is to help people who cannot move their limbs regain some independence by letting them operate technology with their minds. The abstract was missing from the verified data, so this summary is based on general knowledge of the study's widely known goals.",
+   "limits": "The provided metadata did not include an abstract, so general scientific knowledge of this study was used to explain its background.",
+   "check": "medium",
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.1016/S1388-2457(02)00057-3",
-   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
-   "day": "5 of 5",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "1 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "project_name": "navigation2",
-   "investigation_day": 2,
-   "topic": "How it works",
-   "beginner_explanation": "Nav2 is a framework built on C++ designed for ROS 2. It helps robots navigate through their environment safely and autonomously. Based on the provided README text and general robotics knowledge, it works by integrating various plugins, tools, and configurations that handle tasks like movement planning, mapping, and collision avoidance.",
-   "how_it_works_details": [
-    "Uses C++ for high-performance robot navigation tasks.",
-    "Relies on a modular structure with navigation plugins so developers can customize behaviors.",
-    "Supports build and test statuses across different ROS distributions (like Humble, Jazzy, and Lyrical) using automated CI/CD workflows."
+   "project_name": "ros-navigation/navigation2",
+   "investigation_day": "3 of 3",
+   "focus": "Run it in simulation and engineering judgement",
+   "language": "C++",
+   "summary": "Nav2 is a robot navigation framework designed for ROS 2. On the final day of investigation, the focus shifts to simulating the system and applying practical engineering assessment based on the provided repository details.",
+   "key_findings": [
+    "The repository is actively maintained, with recent updates logged in late 2026.",
+    "It relies heavily on continuous integration and automated builds across multiple ROS distributions.",
+    "The project is supported by several corporate sponsors and maintained with professional backing."
    ],
-   "mini_challenge": "Explore the Nav2 documentation links provided in the README excerpt (such as the Concepts or Getting Started pages) to see a visual breakdown of how the navigation nodes communicate.",
-   "knowledge_check": {
-    "question": "What primary programming language is used to build the core of the navigation2 project?",
-    "options": [
-     "Python",
-     "C++",
-     "Java",
-     "Ruby"
-    ],
-    "correct_answer": "C++"
-   },
+   "engineering_judgement": "Based on the repository documentation and status badges, deploying this framework typically requires setting up a compatible ROS 2 environment, configuring plugins for specific robot hardware, and testing behavior inside a physics simulator before deploying to physical machines.",
+   "small_challenge": "Review the configuration guide links in the documentation to identify which navigation plugin matches a differential drive robot.",
+   "knowledge_check": "What primary programming language is predominantly used for the navigation2 codebase according to the repository metadata?",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "ros-navigation/navigation2",
@@ -174,91 +159,63 @@
     "archived": false,
     "license": "NOASSERTION"
    },
-   "day": "2 of 3"
+   "day": "3 of 3"
   },
   "news": {
    "items": [
     {
-     "category": "Deployment",
-     "url": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
-     "what": "FedEx is using robotics and AI to manage increased package delivery volume during the holidays.",
-     "who": "FedEx",
-     "how": "The company is integrating advanced AI-driven robotic hardware into their logistics chain to handle the surge in seasonal demand. Background (general knowledge): Logistics robots often use automated guided vehicles or robotic arms to sort and move parcels efficiently in large warehouses.",
-     "why": "To maintain efficient operations during the busy holiday shipping season.",
+     "category": "Research",
+     "url": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
+     "what": "Professor Shan Luo discussed his research career in tactile sensing, computer vision, and robot perception.",
+     "who": "Professor Shan Luo, Chair of Robotics and AI at King\u2019s College London",
+     "how": "By sharing personal experiences with uncertainty, rejection, and self-doubt in an independent research career. Background (general knowledge): Tactile sensing helps robots feel touch, computer vision helps them process images, and robot perception combines sensors to understand the environment.",
+     "why": "To highlight the human stories and challenges behind building intelligent robots.",
      "limits": "Not stated in the source excerpt",
-     "learn": "High",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Meet the robots helping FedEx deliver packages through the holidays",
-     "published": "2026-12-15",
-     "source": "The Robot Report"
-    },
-    {
-     "category": "Industry view",
-     "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
-     "what": "Intel is working on methods to transition physical AI systems from experimental demonstrations into practical, real-world deployments.",
-     "who": "Nagesh Puppala (Intel VP of robotics)",
-     "how": "Intel provides support to the broader robotics development community to facilitate this transition. Background (general knowledge): Physical AI refers to AI models integrated into robotic bodies that can perceive and interact with the real world.",
-     "why": "To move robotics technology beyond early-stage testing environments.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "High",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Intel\u2019s VP of robotics on how physical AI can move from demos to deployments",
-     "published": "2026-12-17",
-     "source": "The Robot Report"
-    },
-    {
-     "category": "Business",
-     "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-     "what": "Robotics investment reached a total of $60 billion in 2026, driven by large funding rounds.",
-     "who": "Robotics investors and startup companies",
-     "how": "Investment was concentrated in large financial 'mega-rounds'. Background (general knowledge): Mega-rounds typically refer to funding events exceeding $100 million.",
-     "why": "The sector saw record capital inflow despite difficulties in finding public market exits.",
-     "limits": "The market faces challenges with scarce exit opportunities and weak public market conditions.",
-     "learn": "Medium",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "The best of times, the worst of times: robotics investing in 2026",
-     "published": "2026-12-17",
-     "source": "The Robot Report"
+     "learn": "Research careers involve overcoming personal doubt and uncertainty alongside technical work in robot perception.",
+     "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
+     "published": "2026-12-21",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
    ]
   },
   "jobs": {
    "items": [
     {
-     "title": "Robotics & Calibration Engineer",
+     "title": "Junior Data & Automation Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-18",
+     "location": "Paris",
+     "published": "2026-12-21",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
-     "company": "CDDS AG"
+     "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
+     "company": "Pigment"
     },
     {
-     "title": "Hardware Test Engineer (m/f/d)",
+     "title": "Embedded Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Munich, Bavaria",
-     "published": "2026-12-20",
+     "location": "Headquarter",
+     "published": "2026-12-21",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/hardware-test-engineer-munich-bavaria-330523",
-     "company": "Agilerobotsse"
+     "url": "https://www.arbeitnow.nl/jobs/companies/aim-solutions/embedded-engineer-eindhoven-402996",
+     "company": "Aim Solutions"
     },
     {
-     "title": "Product Test Engineer",
+     "title": "Systems Engineer (m/w/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Edinburgh",
-     "published": "2026-12-20",
+     "location": "Berlin",
+     "published": "2026-12-21",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/cirruslogic/product-test-engineer-edinburgh-273622",
-     "company": "Cirruslogic"
+     "url": "https://www.arbeitnow.com/jobs/companies/px-dynamics-gmbh/systems-engineer-berlin-93251",
+     "company": "px dynamics GmbH"
     },
     {
-     "title": "Lead Product Engineer - Electronic Control Systems",
+     "title": "Robot Foundation Models Engineer (VLA & VLM)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Toomebridge, Northern Ireland, United Kingdom",
-     "published": "2026-12-20",
+     "location": "Zurich",
+     "published": "2026-12-21",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/lead-product-engineer-electronic-control-systems-toomebridge-98023",
-     "company": "OnTarget Communications"
+     "url": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/robot-foundation-models-engineer-vla-vlm-zurich-430374",
+     "company": "Gravis Robotics"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
