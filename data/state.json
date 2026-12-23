@@ -1,20 +1,20 @@
 {
- "oi": 21,
- "bci": 21,
+ "oi": 22,
+ "bci": 22,
  "po": [
   4,
-  2
+  3
  ],
  "pb": [
   4,
-  2
+  3
  ],
  "gh": [
   7,
-  1
+  2
  ],
- "ip": 21,
- "li": 21,
+ "ip": 22,
+ "li": 22,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -160,6 +160,8 @@
   "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
   "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
   "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-  "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/"
+  "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
+  "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
+  "https://spectrum.ieee.org/video-friday-quadruped-robot-arms"
  ]
 }
