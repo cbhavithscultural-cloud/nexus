@@ -1,171 +1,145 @@
 {
  "v": 2,
- "date": "2026-12-23",
- "generated_at": "2026-12-23T08:09:07.681848+05:30",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T06:11:21.442624+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): model returned no usable items",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Distinguish between established laboratory demonstrations of brain organoid capabilities and open, unresolved hypotheses about their potential intelligence.",
-   "why_it_matters": "Separating proven biological facts from futuristic hype protects researchers and the public from misinterpreting lab results, ensuring that organoid intelligence advances safely and realistically.",
+   "objective": "Understand how rules, oversight committees, and human donor consent apply specifically to the creation and study of human brain organoids.",
+   "why_it_matters": "Because brain organoids use living human cells that develop complex electrical traits, standard lab safety rules are not enough. Clear governance protects donor rights and keeps science transparent and trusted by the public.",
    "prerequisites": [
-    "Basic understanding of neural spiking and multi-electrode array recordings",
-    "Familiarity with how brain organoids are grown from stem cells"
+    "Basic knowledge that brain organoids are grown from donated human tissue cells.",
+    "Awareness that these tissues generate simple electrical activity without human thoughts or feelings."
    ],
-   "simple_explanation": "When looking at organoid intelligence, it helps to draw a clear line between what we can actually see in a petri dish today and what scientists still hope to achieve in the future. Proven facts include observing electrical spikes, basic network synchronization, and simple responses to sensory electrical feedback. Unproven hypotheses include ideas that these cell groups can genuinely think, feel emotions, or learn complex human tasks like solving advanced math.",
+   "simple_explanation": "Ethics, consent, and governance act as a rulebook and a safety shield for science. Ethics helps us figure out what is right and wrong. Consent means making sure a human donor fully understands how their cells will be used and willingly agrees to it. Governance refers to the boards and laws that check experiments before they start to ensure they are safe, fair, and respectful.",
    "step_by_step": [
-    "Review current lab results to see what electrical behaviors are reliably recorded, such as spontaneous firing and coordinated network bursts.",
-    "Examine interactive experiments where computers send feedback to organoids to test basic adaptation.",
-    "List the major claims often seen in popular media, such as consciousness or subjective inner life.",
-    "Compare those media claims against actual experimental evidence to identify what remains strictly hypothetical."
+    "Step 1: Tissue Donation and Informed Consent. A volunteer donates skin or blood cells. They sign an agreement knowing those cells will be turned into brain tissue models, clarifying that they will not own any resulting inventions or share in profits.",
+    "Step 2: Institutional Review. Before an experiment begins, an ethics committee (often called an Institutional Review Board or IRB) checks the research plan to confirm it respects human dignity and safety rules.",
+    "Step 3: Monitoring and Transparency. Researchers keep clear records of where cell lines came from, how they are treated, and ensure they are never mixed with animal brains in ways that break established safety guidelines."
    ],
-   "technical_depth": "Established evidence relies on physical, measurable electrical metrics like firing rates, burst durations, and network connectivity graphs captured by multi-electrode arrays. Conversely, hypotheses regarding complex cognitive processing, abstract reasoning, and sentience lack any valid physiological proof because organoids lack the necessary structural complexity, sensory integration, and bodily integration found in living brains.",
+   "technical_depth": "Governance structures rely heavily on cell provenance tracking and oversight frameworks. Unlike standard cell lines used for decades, brain organoids spark unique moral questions because they model the human central nervous system. Oversight bodies evaluate whether growing complexity requires tighter rules, balancing the scientific goal of curing neurological diseases against the responsibility to treat human-derived neural matter with care and respect.",
    "misconceptions": [
-    "Misconception: Because an organoid can generate electrical spikes, it must have thoughts. Correction: Spiking is just basic cellular electrical activity, much like a pacemaker cell beating, and does not equate to conscious thought.",
-    "Misconception: If an organoid responds to a computer signal, it is learning like a human student. Correction: Simple electrical adaptation or habituation is a basic cellular response, not conscious learning or comprehension."
+    "Misconception: Donors retain control or ownership over what researchers discover using their cells. Reality: Standard consent signs away ownership rights to the physical cells and discoveries derived from them.",
+    "Misconception: Ethics boards stop all brain research. Reality: Ethics boards do not ban research; they set boundaries to make sure it is conducted safely and responsibly."
    ],
    "knowledge_check": [
     {
-     "question": "What is an example of an established demonstration in organoid research?",
-     "answer": "Observing spontaneous electrical spikes and synchronized network firing on multi-electrode arrays."
+     "question": "What is the primary role of informed consent in neural tissue research?",
+     "answer": "To ensure a human donor clearly understands and willingly agrees to how their donated cells will be used."
     },
     {
-     "question": "Why is organoid consciousness currently considered a hypothesis rather than a fact?",
-     "answer": "There is no valid physiological evidence or accepted scientific metric proving subjective experience or sentience in simple cell cultures."
+     "question": "What is an Institutional Review Board (IRB) responsible for?",
+     "answer": "Reviewing research plans before they start to ensure they follow safety and ethical rules."
     },
     {
-     "question": "How do basic cellular adaptations differ from human cognitive learning?",
-     "answer": "Cellular adaptation is a simple physical shift in response to stimulation, whereas human learning involves complex mental processing, memory networks, and contextual understanding."
+     "question": "Do cell donors keep ownership of the discoveries made from their organoids?",
+     "answer": "No, standard informed consent usually relinquishes ownership of the cells and future discoveries."
     }
    ],
-   "exercise": "Take a recent headline about brain organoid technology from a news article. Identify one claim made in the headline, and write down whether that claim represents a proven physical measurement or an unproven hypothesis.",
-   "summary": "Organoid intelligence is an exciting field, but separating verified electrical capabilities from futuristic hypotheses is essential for honest, responsible science.",
-   "next_lesson": "Day 23: Future directions and practical limitations of biological computing hardware.",
+   "exercise": "Draft a simple three-sentence consent form written in plain, beginner-friendly language that explains to a person how their donated skin cells will be grown into a tiny brain organoid for studying memory disorders.",
+   "summary": "Ethics, consent, and governance provide the essential framework that keeps neural tissue research transparent, respectful, and accountable to society through clear donor agreements and independent oversight boards.",
+   "next_lesson": "Day 24: Comparing biological neural networks with artificial silicon neural networks.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand the fundamental differences between offline and online BCI evaluation, learning how models perform in simulated versus real-time interactive settings.",
-   "why_it_matters": "A brain-computer interface might look brilliant when tested on saved recordings in a lab, but testing it with a living user in real time reveals unique challenges like latency, feedback loops, and user adaptation.",
+   "objective": "Understand how the human brain and the computer algorithm continuously adjust to each other during a live Brain-Computer Interface session.",
+   "why_it_matters": "A BCI is not a static remote control; it is a shared skill. When the computer updates its math while the human learns to change their brain signals, they form a two-way learning loop.",
    "prerequisites": [
-    "Basic knowledge of machine learning dataset splitting (training versus test sets)",
-    "Familiarity with classification performance metrics like accuracy",
-    "Understanding of how a BCI loop translates brain signals into computer commands"
+    "Basic awareness that BCI translates brain signals into software commands",
+    "Understanding that computer algorithms can be trained on neural data"
    ],
-   "simple_explanation": "Imagine learning to drive a car. 'Offline evaluation' is like taking a written multiple-choice test about driving rules using old dashcam videos\u2014it checks if your logic is generally correct. 'Online evaluation' is actually sitting behind the steering wheel in traffic, where your actions immediately change what happens next and affect how you feel and drive. In BCI, offline testing uses recorded brain data to check decoder math, while online testing puts the decoder into a live loop where the user sees the system's output instantly and reacts to it.",
+   "simple_explanation": "Imagine learning to play a duet with someone who is also learning the song. As you change how you press the keys, your partner adjusts their rhythm to match you, and vice versa. In a BCI, the user learns which thoughts produce the right signal, while the computer program subtly updates its rules to better understand those specific brain patterns.",
    "step_by_step": [
-    "Define offline evaluation: Passing previously recorded, static neural datasets through a trained decoding algorithm without any live user interaction.",
-    "Identify offline benefits: It is safe, repeatable, fast, and allows engineers to test dozens of different math formulas on the exact same data.",
-    "Define online evaluation: Connecting the user, sensors, signal processing software, and output device into a continuous, real-time closed loop.",
-    "Identify online challenges: Introducing live feedback creates a circular loop where the user changes their brain patterns based on the system's success or failure, making data non-stationary.",
-    "Compare evaluation goals: Offline tests measure algorithmic accuracy on past data; online tests measure practical usability, speed, and user control."
+    "Step 1: The user attempts a mental task, such as imagining hand movement, generating a specific neural pattern.",
+    "Step 2: The BCI system measures this brain activity and translates it into an action, like moving a cursor on a screen.",
+    "Step 3: The user sees the cursor move and uses that visual result to adjust their mental strategy for the next attempt.",
+    "Step 4: Simultaneously, background algorithms evaluate how well the current rules match the user's signals and make tiny adjustments to improve accuracy."
    ],
-   "technical_depth": "In offline evaluations, data is treated as independent and identically distributed (i.i.d.), allowing standard cross-validation. In contrast, online evaluation constitutes a dynamic human-in-the-loop system. Latency (the delay between neural intent and system action) becomes critical; a delay greater than a few hundred milliseconds can disrupt the user's error-correction mechanisms. Furthermore, online adaptation (co-adaptation) occurs because the user learns to modulate their brain signals to match the specific quirks of the decoder, while the decoder might simultaneously update its parameters.",
+   "technical_depth": "Co-adaptation refers to the simultaneous learning process of the biological brain and the artificial decoder. If the decoder updates its weights too aggressively while the user is still trying to figure out the task, the decision boundaries shift constantly, creating a moving target that frustrates user learning. Conversely, if the decoder remains completely static, the user must shoulder the entire burden of compensating for signal drift, fatigue, and noise.",
    "misconceptions": [
-    {
-     "myth": "If a BCI model gets 95% accuracy in offline cross-validation, it will definitely work well for a real user.",
-     "fact": "High offline accuracy does not guarantee online success because offline tests ignore live user frustration, fatigue, latency, and the feedback loop."
-    },
-    {
-     "myth": "Online evaluation is just offline evaluation running faster.",
-     "fact": "Online evaluation involves active human adaptation and real-time processing constraints that do not exist when analyzing static files."
-    }
+    "Misconception: The computer does all the adapting while the human brain stays completely fixed. Reality: Both human neural pathways and computer parameters change over time.",
+    "Misconception: Feedback only matters at the very end of a training session. Reality: Continuous, millisecond-by-millisecond feedback is required for the human to guide their internal state."
    ],
    "knowledge_check": [
     {
-     "question": "What is the primary difference between offline and online BCI evaluation?",
-     "answer": "Offline evaluation uses static, previously recorded data without user interaction, whereas online evaluation tests the system in real time with a live user in the control loop."
+     "question": "What is co-adaptation in the context of a BCI?",
+     "answer": "It is the simultaneous process where both the human user and the computer algorithm learn and adjust to each other."
     },
     {
-     "question": "Why can high offline accuracy sometimes be misleading?",
-     "answer": "Offline testing fails to account for real-world factors like processing latency, user fatigue, and how the user adapts to live feedback."
+     "question": "Why can updating the computer algorithm too fast be a problem for the user?",
+     "answer": "It creates a moving target, making it difficult for the user to learn a stable mental strategy because the rules keep changing."
     },
     {
-     "question": "What is co-adaptation in an online BCI setting?",
-     "answer": "It is the simultaneous process where the user learns to adjust their brain signals to control the system, and sometimes the system adjusts its decoding parameters to match the user."
+     "question": "What role does visual feedback play for the BCI user?",
+     "answer": "It shows the user the result of their neural command, allowing them to adjust their mental strategy on the next try."
     }
    ],
-   "exercise": "Design a simple testing plan for a new spelling BCI. Write down one step you would take in an offline phase (using saved data) and one step for an online phase (using a live user). Describe how the user's experience would differ between the two tests.",
-   "summary": "Offline evaluation uses saved neural data to safely test and tune decoder algorithms, while online evaluation measures true system performance in a live, interactive loop where user adaptation and timing matter.",
-   "next_lesson": "Day 23: Introduction to adaptive decoders that update in real time.",
+   "exercise": "Design a simple paper-based experiment: Sit across from a partner. One person acts as the 'user' (making subtle hand gestures) and the other acts as the 'decoder' (guessing the gesture). Every three tries, the decoder changes their guessing criteria slightly, while the user tries to adapt. Write down three observations on how changing rules affect frustration and success.",
+   "summary": "Successful BCI operation relies on a continuous loop where the user adapts their mental patterns based on sensory feedback, and the system can either assist or adapt to support them without destabilizing the interaction.",
+   "next_lesson": "Day 24: Introduction to measuring cognitive workload and user fatigue during extended BCI sessions.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Explain your robotics project in 60 seconds without exaggerating",
-   "explanation": "In an internship interview, you will often be asked to summarize a project quickly. Keeping it under a minute means focusing strictly on what you actually built, the core problem it solved, and your real contribution. Exaggerating your role or results backfires the moment an experienced engineer asks a follow-up question. Stick to honest facts about your hardware, software, and limits.",
-   "practical_example": "Imagine you built a line-following robot using an Arduino and an infrared sensor array. Instead of claiming it is an industrial-grade autonomous delivery vehicle, say: 'I built a line-following robot for my college lab using an Arduino Uno and a custom infrared sensor array. My role was writing the C++ motor control logic to keep the robot centered on the track. It works well on high-contrast tape, though it struggles on sharp 90-degree turns due to the current PID loop tuning limits.'",
-   "exercise": "Write down a 60-second script for one of your actual robotics, BCI, or embedded projects. State the main goal, the microcontroller or framework used, your specific contribution, and one limitation or bug you faced.",
-   "model_answer": "For my EEG signal visualizer project, I used an ESP32 to read raw data from an analog front-end chip. I wrote the firmware to filter out 50Hz power line noise using a digital notch filter and stream the data over Wi-Fi to a local Python dashboard. I was responsible for the firmware filtering pipeline. A limitation of my current setup is occasional packet drop during high Wi-Fi interference.",
-   "why_it_works": "It demonstrates integrity by acknowledging limitations, highlights your exact technical contribution without taking credit for team efforts, and fits comfortably within a short interview window.",
-   "improvement_tip": "Time yourself using a phone stopwatch. If you go over 60 seconds, cut out background theory and focus purely on hardware used, your task, and the outcome.",
+   "topic": "Debug a robot sensor scenario using symptoms and hypotheses",
+   "explanation": "When a robot sensor behaves strangely in the lab, random guessing wastes time. Systematic debugging means treating the issue like a detective story. You list the exact symptoms you observe, write down potential hypotheses for what could be wrong, and test them one by one to find the root cause.",
+   "practical_example": "Imagine your mobile robot's front ultrasonic sensor keeps reporting an obstacle 5 cm away, even when nothing is in front of it. Symptoms: constant zero distance, sensor clicks faintly. Hypotheses: 1) The signal pin is shorted to ground, 2) Power supply voltage is dropping below operational levels, 3) The sensor echo pin is stuck due to firmware configuration.",
+   "exercise": "Write down two symptoms and two possible hypotheses for a Brain-Computer Interface (BCI) headset sensor reading that shows a flatline instead of brainwave data during a test.",
+   "model_answer": "Symptom: The EEG electrode data channel shows a completely flat line at zero microvolts. Hypotheses: 1) Poor scalp contact or dried conductive gel causing an open circuit, 2) The Bluetooth transmitter module on the headset lost pairing with the computer.",
+   "why_it_works": "This structure prevents you from randomly changing code and hardware at the same time. By isolating symptoms and testing hypotheses logically, you save time and demonstrate a disciplined engineering approach to interviewers.",
+   "improvement_tip": "Always change only one variable at a time during your tests so you know exactly which action fixed the problem.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Find relevant keywords in an embedded internship description",
-   "explanation": "Companies hiring for robotics and embedded systems internships in India often use automated software or human scanning to look for specific technical terms in your LinkedIn profile. Instead of guessing what words to use, you can read real internship posts to find the exact hardware components, protocols, and programming languages employers are asking for, and naturally include those exact terms if you have actually used them.",
-   "practical_example": "If an internship posting for an embedded engineering role in Bengaluru mentions 'STM32 microcontrollers', 'I2C communication', and 'FreeRTOS', and you used STM32 and I2C in your college line-follower robot lab, these are your matching keywords.",
-   "exercise": "Find one real internship post for an embedded systems, robotics, or BCI role in India. Highlight three technical terms or tools mentioned that match tools you have genuinely used in a college project or lab.",
-   "model_answer": "I found an internship post requiring Arduino, UART protocol, and basic motor driver integration. I used all three when building my obstacle-avoiding rover project in our microcontrollers lab.",
-   "why_it_works": "Using exact technical terms helps your profile appear when engineering recruiters search LinkedIn for specific hardware skills, while staying honest because you only use words tied to real projects.",
-   "improvement_tip": "Never copy-paste a long list of buzzwords into your profile just to match keywords; only add terms that appear in job descriptions if you can explain them during an interview.",
+   "topic": "Prepare a short follow-up message after a genuine conversation",
+   "explanation": "After having a meaningful chat with an engineer or researcher on LinkedIn about robotics, BCI, or embedded systems, sending a timely and concise follow-up helps keep the connection alive. Rather than asking for an internship right away, use the note to share a relevant resource or briefly reference a specific point from your recent chat.",
+   "practical_example": "If you recently spoke with an embedded systems engineer who mentioned using a specific microcontroller family for low-power IoT sensors, your follow-up can mention a helpful application note or a minor lab experiment you tried related to that exact chip.",
+   "exercise": "Draft a 3-sentence LinkedIn message to an industry professional you recently spoke with, mentioning one specific technical topic you discussed and sharing a related article, open-source library, or personal lab observation.",
+   "model_answer": "Hi Rahul, thanks again for sharing your insights on debugging I2C communication issues during our chat yesterday. I tried out the logic analyzer tip you suggested on my STM32 timer project, and it helped me spot the clock stretching bug immediately. Thought I would share a quick update!",
+   "why_it_works": "It shows that you genuinely listened to their advice, applied it to your practical student work, and respects their time by keeping the message brief and low-pressure.",
+   "improvement_tip": "Never use a generic template for follow-ups; always tie the note back to a unique detail or technical tip from your actual conversation.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (Kagan 2022)",
-   "focus": "Research design and method",
-   "explanation": "Because the verified metadata abstract is empty, general knowledge indicates that the study likely cultured living brain cells on microelectrode arrays and connected them to a computer simulation of a game, such as Pong, to see if they could receive electrical signals and adapt their activity in response.",
-   "limits": "The abstract text was not provided in the metadata, so specific details about the experimental setup rely on general knowledge of the published study.",
-   "check": "unverified due to missing abstract in metadata",
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "Day 3 focuses on the results and figures, specifically looking at how the brain cells performed in the game test.",
+   "explanation": "Because the provided metadata lacks an abstract, general knowledge of this study shows that the researchers connected lab-grown neurons to a computer simulation resembling the game Pong. The results section typically uses charts to show that the cells adapted their electrical activity over time when given feedback, suggesting basic learning.",
+   "limits": "Since no abstract was available in the metadata, this explanation relies on general knowledge of the published paper. Exact numerical results and specific figure details are not included to avoid invention.",
+   "check": "medium",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/j.neuron.2022.09.001",
    "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia (Hochberg 2006)",
-   "focus": "How the researchers set up the study to test brain-controlled devices in a human participant.",
-   "explanation": "Because the paper's abstract text was not provided, we rely on general knowledge of this study. The researchers placed a small sensor on the surface of the participant's brain to record electrical signals from a group of neurons. They then taught a computer to translate those brain signals into actions, allowing the person to move a computer cursor and interact with technology using only their thoughts.",
-   "limits": "Since this was an early human trial, it involved only one participant and a short testing period to check if the technology was safe and feasible.",
-   "check": "The metadata matches the real study, but the abstract was missing, so general knowledge was used with medium confidence.",
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
+   "focus": "Day 3 looks at what the study actually found and the charts or images used to show it.",
+   "explanation": "Since the official abstract text was not provided in the metadata, general knowledge of this famous 2006 Nature paper tells us it showed that a person with paralysis could use a brain implant to move a computer cursor, play simple games, and control basic objects just by thinking about it. The figures in the paper visually compare the brain signals recorded over time with the actual movement of the cursor on a screen.",
+   "limits": "Specific data values and exact figure details from the original text are omitted here to avoid inventing numbers.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature04970",
    "doi_link": "https://doi.org/10.1038/nature04970",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "day": "1 of 3",
-   "total_days": 3,
-   "phase": "Understand the project",
    "project_name": "ROBOTIS-GIT/turtlebot3",
-   "description": "A collection of software packages built for the TurtleBot3 robot using the Robot Operating System (ROS).",
-   "key_details": {
-    "primary_language": "C++",
-    "license": "Apache-2.0",
-    "status": "Active and not archived",
-    "ecosystem": "Links to related repositories such as simulation tools, message definitions, hardware drivers, and machine learning components."
-   },
-   "beginner_explanation": "This project provides the core code needed to control and program the TurtleBot3 robot platform. It relies on ROS (Robot Operating System) and connects to various companion projects for simulations, sensors, and robotic arms.",
-   "daily_challenge": "Browse the list of related open-source projects in the README and identify at least one repository dedicated to simulations and one dedicated to hardware drivers.",
-   "knowledge_check": {
-    "question": "What is the primary programming language identified for this repository?",
-    "options": [
-     "Python",
-     "C++",
-     "Java",
-     "Ruby"
-    ],
-    "answer": "C++"
-   },
+   "day_of_investigation": 2,
+   "theme": "How it works",
+   "explanation": "Based on the provided repository information, TurtleBot3 functions through a collection of Robot Operating System (ROS) packages. Rather than operating as a single standalone codebase, it relies on a ecosystem of related open-source projects. These include separate packages for core robot functions, message definitions, simulations, robotic arms (manipulators), applications, machine learning tools, racing tasks, and specialized hardware drivers. It also connects closely with controller hardware like OpenCR and Dynamixel actuators through dedicated software development kits and drivers.",
+   "small_challenge": "Review the list of related open-source projects in the project overview and identify which repositories provide simulation capabilities versus hardware drivers.",
+   "knowledge_check": "True or False: TurtleBot3 is a monolithic codebase that contains all its simulation and hardware driver logic in this single repository.",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "ROBOTIS-GIT/turtlebot3",
@@ -175,7 +149,8 @@
     "language": "C++",
     "archived": false,
     "license": "Apache-2.0"
-   }
+   },
+   "day": "2 of 3"
   },
   "news": {
    "items": [
@@ -212,13 +187,31 @@
   "jobs": {
    "items": [
     {
-     "title": "Software Engineer II - Embedded Platform",
+     "title": "Forward Deployed Robotics Engineer \u2013 Hardware, Software & Customer Installations (m/f/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Den Bosch",
-     "published": "2026-12-22",
+     "location": "Munich",
+     "published": "2026-12-23",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.nl/jobs/companies/hudl/software-engineer-ii-embedded-platform-den-bosch-392450",
-     "company": "Hudl"
+     "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
+     "company": "Batch Robotics GmbH"
+    },
+    {
+     "title": "Systems Engineer IT Operations 80-100% (m/w)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern",
+     "published": "2026-12-23",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/upgreat-ag/systems-engineer-it-operations-80-100-m-w-bern-429952",
+     "company": "UPGREAT AG"
+    },
+    {
+     "title": "Test Engineer Planung und Disposition",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Bern, Schweiz",
+     "published": "2026-12-23",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/test-engineer-planung-und-disposition-bern-384952",
+     "company": "QuBit Consulting & Solutions AG"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
