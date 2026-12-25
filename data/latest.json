@@ -1,145 +1,154 @@
 {
  "v": 2,
- "date": "2026-12-24",
- "generated_at": "2026-12-24T08:17:53.082603+05:30",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:05:56.853135+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "failed (kept previous): model returned no usable items",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how rules, oversight committees, and human donor consent apply specifically to the creation and study of human brain organoids.",
-   "why_it_matters": "Because brain organoids use living human cells that develop complex electrical traits, standard lab safety rules are not enough. Clear governance protects donor rights and keeps science transparent and trusted by the public.",
+   "objective": "Understand the fundamental differences in architecture, energy use, and processing style between living neural tissue and conventional computer chips.",
+   "why_it_matters": "Comparing wetware to hardware helps us see why living cells excel at certain fluid tasks while silicon chips dominate at rigid, repetitive calculations.",
    "prerequisites": [
-    "Basic knowledge that brain organoids are grown from donated human tissue cells.",
-    "Awareness that these tissues generate simple electrical activity without human thoughts or feelings."
+    "Basic awareness that computers use electricity through metal wires",
+    "Understanding that brain tissue consists of living cells communicating via electrical and chemical signals"
    ],
-   "simple_explanation": "Ethics, consent, and governance act as a rulebook and a safety shield for science. Ethics helps us figure out what is right and wrong. Consent means making sure a human donor fully understands how their cells will be used and willingly agrees to it. Governance refers to the boards and laws that check experiments before they start to ensure they are safe, fair, and respectful.",
+   "simple_explanation": "Imagine a standard computer chip as a massive highway system with cars moving at incredible speed in exact, rigid lanes. In contrast, a biological network looks more like an ant colony moving through a forest, where pathways shift, energy use is remarkably low, and signals flow through wet, flexible channels.",
    "step_by_step": [
-    "Step 1: Tissue Donation and Informed Consent. A volunteer donates skin or blood cells. They sign an agreement knowing those cells will be turned into brain tissue models, clarifying that they will not own any resulting inventions or share in profits.",
-    "Step 2: Institutional Review. Before an experiment begins, an ethics committee (often called an Institutional Review Board or IRB) checks the research plan to confirm it respects human dignity and safety rules.",
-    "Step 3: Monitoring and Transparency. Researchers keep clear records of where cell lines came from, how they are treated, and ensure they are never mixed with animal brains in ways that break established safety guidelines."
+    "Examine how traditional processors use millions of tiny switches (transistors) that flip between strict 'on' and 'off' states using massive clock speeds.",
+    "Look at how brain cells handle information through a mix of electrical spikes and chemical messengers, operating continuously rather than waiting for a master clock.",
+    "Compare energy efficiency by noting how silicon chips require heavy cooling fans or power supplies, whereas living cells run on basic chemical fuel (glucose and oxygen) at room temperature.",
+    "Contrast memory storage: computers keep data in distinct memory chips separate from the processor, while biological tissue blends memory and processing together in the same physical connections."
    ],
-   "technical_depth": "Governance structures rely heavily on cell provenance tracking and oversight frameworks. Unlike standard cell lines used for decades, brain organoids spark unique moral questions because they model the human central nervous system. Oversight bodies evaluate whether growing complexity requires tighter rules, balancing the scientific goal of curing neurological diseases against the responsibility to treat human-derived neural matter with care and respect.",
+   "technical_depth": "Silicon computing relies on von Neumann architecture, separating the processing unit from memory, which creates a data bottleneck. Biological systems use massive parallelism with integrated memory and processing. While silicon is vastly superior at precise arithmetic and high-speed data retrieval, biological neural networks handle ambiguous pattern recognition with a fraction of the energy budget.",
    "misconceptions": [
-    "Misconception: Donors retain control or ownership over what researchers discover using their cells. Reality: Standard consent signs away ownership rights to the physical cells and discoveries derived from them.",
-    "Misconception: Ethics boards stop all brain research. Reality: Ethics boards do not ban research; they set boundaries to make sure it is conducted safely and responsibly."
+    "Misconception: Brains work just like supercomputers, only slower. Reality: Their underlying math and physical rules are entirely different, as brains use analog chemical signaling alongside electrical pulses.",
+    "Misconception: Biological computing can instantly replace silicon for everyday tasks. Reality: Living tissue is fragile, slower at raw math, and far harder to program than standard code."
    ],
    "knowledge_check": [
     {
-     "question": "What is the primary role of informed consent in neural tissue research?",
-     "answer": "To ensure a human donor clearly understands and willingly agrees to how their donated cells will be used."
+     "question": "What is a major structural difference between standard computer architecture and neural tissue?",
+     "answer": "Computers separate processing from memory, whereas biological tissue integrates memory and processing within the same network."
     },
     {
-     "question": "What is an Institutional Review Board (IRB) responsible for?",
-     "answer": "Reviewing research plans before they start to ensure they follow safety and ethical rules."
+     "question": "How do biological cells typically receive their energy compared to silicon chips?",
+     "answer": "Cells run on chemical energy like glucose and oxygen, while silicon chips rely on electrical power through physical circuits."
     },
     {
-     "question": "Do cell donors keep ownership of the discoveries made from their organoids?",
-     "answer": "No, standard informed consent usually relinquishes ownership of the cells and future discoveries."
+     "question": "Which system is currently better at performing millions of rapid, exact arithmetic operations?",
+     "answer": "Silicon computing chips."
     }
    ],
-   "exercise": "Draft a simple three-sentence consent form written in plain, beginner-friendly language that explains to a person how their donated skin cells will be grown into a tiny brain organoid for studying memory disorders.",
-   "summary": "Ethics, consent, and governance provide the essential framework that keeps neural tissue research transparent, respectful, and accountable to society through clear donor agreements and independent oversight boards.",
-   "next_lesson": "Day 24: Comparing biological neural networks with artificial silicon neural networks.",
+   "exercise": "Draw a simple comparison chart on paper with two columns: 'Silicon Computer' and 'Brain Tissue'. List three points of contrast for each, focusing on energy source, how they handle memory, and their speed.",
+   "summary": "Biological computing and silicon computing represent two completely different approaches to processing information, one built on rigid, high-speed electronic precision and the other on flexible, energy-efficient wetware.",
+   "next_lesson": "Introduction to the physical limits of culturing brain tissue in a laboratory.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how the human brain and the computer algorithm continuously adjust to each other during a live Brain-Computer Interface session.",
-   "why_it_matters": "A BCI is not a static remote control; it is a shared skill. When the computer updates its math while the human learns to change their brain signals, they form a two-way learning loop.",
+   "objective": "Understand how latency, reliability, and practical compromises influence everyday brain-computer interface performance.",
+   "why_it_matters": "Even a highly accurate BCI feels frustrating or unusable if it reacts too slowly or makes unpredictable mistakes during real-world tasks.",
    "prerequisites": [
-    "Basic awareness that BCI translates brain signals into software commands",
-    "Understanding that computer algorithms can be trained on neural data"
+    "Basic knowledge of how neural signals are translated into software commands",
+    "Familiarity with classification errors and system responsiveness"
    ],
-   "simple_explanation": "Imagine learning to play a duet with someone who is also learning the song. As you change how you press the keys, your partner adjusts their rhythm to match you, and vice versa. In a BCI, the user learns which thoughts produce the right signal, while the computer program subtly updates its rules to better understand those specific brain patterns.",
+   "simple_explanation": "Imagine driving a car where the steering wheel has a slight delay or occasionally ignores a turn. Even if it gets you where you want to go eventually, the journey is stressful. Brain-computer interfaces face a similar balancing act: waiting longer to gather more brain data makes the system more accurate, but waiting too long makes the controls feel sluggish. Designers must constantly balance speed, consistency, and safety.",
    "step_by_step": [
-    "Step 1: The user attempts a mental task, such as imagining hand movement, generating a specific neural pattern.",
-    "Step 2: The BCI system measures this brain activity and translates it into an action, like moving a cursor on a screen.",
-    "Step 3: The user sees the cursor move and uses that visual result to adjust their mental strategy for the next attempt.",
-    "Step 4: Simultaneously, background algorithms evaluate how well the current rules match the user's signals and make tiny adjustments to improve accuracy."
+    "Define system latency as the total time elapsed from the moment a user intends an action to the moment the BCI executes it.",
+    "Examine reliability as the consistency of the system's output over repeated trials under normal, distraction-filled conditions.",
+    "Analyze the speed-accuracy tradeoff: faster decoders often make more mistakes, while slower decoders require more patience from the user.",
+    "Evaluate practical constraints, such as available computing power, battery limits in portable setups, and user tolerance for minor errors."
    ],
-   "technical_depth": "Co-adaptation refers to the simultaneous learning process of the biological brain and the artificial decoder. If the decoder updates its weights too aggressively while the user is still trying to figure out the task, the decision boundaries shift constantly, creating a moving target that frustrates user learning. Conversely, if the decoder remains completely static, the user must shoulder the entire burden of compensating for signal drift, fatigue, and noise.",
+   "technical_depth": "In BCI engineering, latency is a combination of physiological delays (how long neural generation takes), hardware sampling windows, feature extraction times, and classification processing steps. Reliability is governed by signal-to-noise ratios and non-stationarity in neural data. Because brain signals drift due to fatigue or attention shifts, a fixed mathematical model degrades over time. Optimizing practical control requires dynamic buffering\u2014shortening the integration window for fast, low-stakes actions and lengthening it for precise, high-stakes tasks.",
    "misconceptions": [
-    "Misconception: The computer does all the adapting while the human brain stays completely fixed. Reality: Both human neural pathways and computer parameters change over time.",
-    "Misconception: Feedback only matters at the very end of a training session. Reality: Continuous, millisecond-by-millisecond feedback is required for the human to guide their internal state."
+    "Higher classification accuracy always guarantees a better user experience, regardless of how long the system takes to respond.",
+    "System latency is caused solely by computer processor speed, ignoring the necessary time required to collect biological signals."
    ],
    "knowledge_check": [
     {
-     "question": "What is co-adaptation in the context of a BCI?",
-     "answer": "It is the simultaneous process where both the human user and the computer algorithm learn and adjust to each other."
+     "question": "What is overall BCI latency?",
+     "answer": "The total duration from the user's initial neural intent to the actual execution of the command by the system."
     },
     {
-     "question": "Why can updating the computer algorithm too fast be a problem for the user?",
-     "answer": "It creates a moving target, making it difficult for the user to learn a stable mental strategy because the rules keep changing."
+     "question": "Why is there a trade-off between speed and accuracy in real-time control?",
+     "answer": "Waiting to collect more brain data typically improves classification accuracy, but increases delay and makes the system feel sluggish."
     },
     {
-     "question": "What role does visual feedback play for the BCI user?",
-     "answer": "It shows the user the result of their neural command, allowing them to adjust their mental strategy on the next try."
+     "question": "How do changing neural signals affect system reliability?",
+     "answer": "As user focus, fatigue, or brain states shift over time, a static decoding model may experience a drop in consistent performance."
     }
    ],
-   "exercise": "Design a simple paper-based experiment: Sit across from a partner. One person acts as the 'user' (making subtle hand gestures) and the other acts as the 'decoder' (guessing the gesture). Every three tries, the decoder changes their guessing criteria slightly, while the user tries to adapt. Write down three observations on how changing rules affect frustration and success.",
-   "summary": "Successful BCI operation relies on a continuous loop where the user adapts their mental patterns based on sensory feedback, and the system can either assist or adapt to support them without destabilizing the interaction.",
-   "next_lesson": "Day 24: Introduction to measuring cognitive workload and user fatigue during extended BCI sessions.",
+   "exercise": "List three everyday tasks (such as typing, navigating a cursor, or switching menus) and decide whether speed or accuracy should be prioritized for each, explaining your reasoning.",
+   "summary": "Practical BCI control requires deliberate engineering compromises between how fast a system responds, how dependably it avoids mistakes, and how much mental effort it demands from the user.",
+   "next_lesson": "Day 25: Introduction to accessibility and user-centered design principles for assistive BCI applications.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Debug a robot sensor scenario using symptoms and hypotheses",
-   "explanation": "When a robot sensor behaves strangely in the lab, random guessing wastes time. Systematic debugging means treating the issue like a detective story. You list the exact symptoms you observe, write down potential hypotheses for what could be wrong, and test them one by one to find the root cause.",
-   "practical_example": "Imagine your mobile robot's front ultrasonic sensor keeps reporting an obstacle 5 cm away, even when nothing is in front of it. Symptoms: constant zero distance, sensor clicks faintly. Hypotheses: 1) The signal pin is shorted to ground, 2) Power supply voltage is dropping below operational levels, 3) The sensor echo pin is stuck due to firmware configuration.",
-   "exercise": "Write down two symptoms and two possible hypotheses for a Brain-Computer Interface (BCI) headset sensor reading that shows a flatline instead of brainwave data during a test.",
-   "model_answer": "Symptom: The EEG electrode data channel shows a completely flat line at zero microvolts. Hypotheses: 1) Poor scalp contact or dried conductive gel causing an open circuit, 2) The Bluetooth transmitter module on the headset lost pairing with the computer.",
-   "why_it_works": "This structure prevents you from randomly changing code and hardware at the same time. By isolating symptoms and testing hypotheses logically, you save time and demonstrate a disciplined engineering approach to interviewers.",
-   "improvement_tip": "Always change only one variable at a time during your tests so you know exactly which action fixed the problem.",
+   "topic": "Embedded C fundamentals: variables, pointers and memory safety",
+   "explanation": "In embedded systems and robotics, you often write C code that interacts directly with hardware memory addresses. A variable stores a value, while a pointer stores the memory address where that value lives. Memory safety means making sure your pointers always point to valid, intended memory locations. If a pointer accidentally points to random memory or exceeds an array limit, your robot microcontroller can crash or freeze unexpectedly in the field.",
+   "practical_example": "Imagine writing firmware for a mobile robot's wheel speed sensor. You use a pointer to directly read the memory register where the encoder count is stored. If you mistakenly write to the wrong pointer address, you might overwrite critical system settings, causing the robot to lose control.",
+   "exercise": "Write a short C snippet where you declare an integer variable for a motor speed, create a pointer to it, and use that pointer to safely update the speed value. Then, explain what happens if you forget to initialize the pointer before using it.",
+   "model_answer": "int motor_speed = 50;\nint *speed_ptr = &motor_speed;\n*speed_ptr = 75;\n// If you forget to initialize speed_ptr, it holds a random memory address (wild pointer). Changing its value can corrupt critical system memory and crash the microcontroller.",
+   "why_it_works": "This exercise teaches you how to link variables to pointers and highlights the danger of uninitialized pointers, which is a leading cause of hard faults in embedded firmware.",
+   "improvement_tip": "Always initialize your pointers to NULL if they do not point to a valid variable right away, and check for NULL before dereferencing them in your code.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Prepare a short follow-up message after a genuine conversation",
-   "explanation": "After having a meaningful chat with an engineer or researcher on LinkedIn about robotics, BCI, or embedded systems, sending a timely and concise follow-up helps keep the connection alive. Rather than asking for an internship right away, use the note to share a relevant resource or briefly reference a specific point from your recent chat.",
-   "practical_example": "If you recently spoke with an embedded systems engineer who mentioned using a specific microcontroller family for low-power IoT sensors, your follow-up can mention a helpful application note or a minor lab experiment you tried related to that exact chip.",
-   "exercise": "Draft a 3-sentence LinkedIn message to an industry professional you recently spoke with, mentioning one specific technical topic you discussed and sharing a related article, open-source library, or personal lab observation.",
-   "model_answer": "Hi Rahul, thanks again for sharing your insights on debugging I2C communication issues during our chat yesterday. I tried out the logic analyzer tip you suggested on my STM32 timer project, and it helped me spot the clock stretching bug immediately. Thought I would share a quick update!",
-   "why_it_works": "It shows that you genuinely listened to their advice, applied it to your practical student work, and respects their time by keeping the message brief and low-pressure.",
-   "improvement_tip": "Never use a generic template for follow-ups; always tie the note back to a unique detail or technical tip from your actual conversation.",
+   "topic": "Audit a profile for unsupported claims and unclear wording",
+   "explanation": "Recruiters reviewing LinkedIn profiles for engineering internships want clear, verifiable facts instead of vague buzzwords. Unsupported claims are phrases like 'expert in brain-computer interfaces' or 'mastered robotics' without a project to back them up. Unclear wording means using generic sentences that do not explain what you actually did with your hardware or code.",
+   "practical_example": "Changing an unsupported claim like 'Built advanced neural signal processing systems' to an accurate statement like 'Wrote a Python script to filter simulated EEG noise using a bandpass filter in a university lab assignment.'",
+   "exercise": "Review your own LinkedIn 'About' or 'Experience' sections. Find one sentence that uses a vague buzzword or an unsupported claim about your robotics, BCI, or embedded systems work, and rewrite it to state exactly what tool or concept you used.",
+   "model_answer": "Before: 'Hardworking embedded systems enthusiast with deep knowledge of microcontrollers.' After: 'Electronics and communication engineering student who programmed an STM32 microcontroller in C to read sensor data over I2C for a college capstone project.'",
+   "why_it_works": "It replaces boastful adjectives that recruiters ignore with concrete technical details. Naming the specific microcontroller and communication protocol proves your actual skill level without exaggerating.",
+   "improvement_tip": "Ask a classmate to read your LinkedIn profile and point out any sentence where they would ask, 'How did you do that?' If the sentence leaves them guessing, add the specific tool, language, or hardware you used.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
-   "focus": "Day 3 focuses on the results and figures, specifically looking at how the brain cells performed in the game test.",
-   "explanation": "Because the provided metadata lacks an abstract, general knowledge of this study shows that the researchers connected lab-grown neurons to a computer simulation resembling the game Pong. The results section typically uses charts to show that the cells adapted their electrical activity over time when given feedback, suggesting basic learning.",
-   "limits": "Since no abstract was available in the metadata, this explanation relies on general knowledge of the published paper. Exact numerical results and specific figure details are not included to avoid invention.",
-   "check": "medium",
+   "focus": "Engineering living brain cells into computers and the limits and ethics of this technology.",
+   "explanation": "This study looks at how human and mouse brain cells grown in a lab can be connected to a computer to play a simple virtual game. The research explores the technical setup required to let biological cells interact with digital environments and learn from feedback.",
+   "limits": "Since the official abstract was missing, this summary uses general knowledge about the study rather than specific numbers or unique results from the paper.",
+   "check": "unverified",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/j.neuron.2022.09.001",
    "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
    "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
-   "focus": "Day 3 looks at what the study actually found and the charts or images used to show it.",
-   "explanation": "Since the official abstract text was not provided in the metadata, general knowledge of this famous 2006 Nature paper tells us it showed that a person with paralysis could use a brain implant to move a computer cursor, play simple games, and control basic objects just by thinking about it. The figures in the paper visually compare the brain signals recorded over time with the actual movement of the cursor on a screen.",
-   "limits": "Specific data values and exact figure details from the original text are omitted here to avoid inventing numbers.",
-   "check": "high",
+   "focus": "Engineering methods for connecting brain signals to external robotic devices.",
+   "explanation": "This study looks at how brain activity can be translated into digital commands, allowing a person with paralysis to control a computer or robotic hand using only their thoughts.",
+   "limits": "Technical hurdles include the durability of implanted sensors, signal degradation over time, and the complexity of translating messy brain signals into smooth machine movements.",
+   "check": "The metadata lacked an abstract, so this explanation is based on general knowledge of the paper and field, with medium confidence.",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature04970",
    "doi_link": "https://doi.org/10.1038/nature04970",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
    "project_name": "ROBOTIS-GIT/turtlebot3",
-   "day_of_investigation": 2,
-   "theme": "How it works",
-   "explanation": "Based on the provided repository information, TurtleBot3 functions through a collection of Robot Operating System (ROS) packages. Rather than operating as a single standalone codebase, it relies on a ecosystem of related open-source projects. These include separate packages for core robot functions, message definitions, simulations, robotic arms (manipulators), applications, machine learning tools, racing tasks, and specialized hardware drivers. It also connects closely with controller hardware like OpenCR and Dynamixel actuators through dedicated software development kits and drivers.",
-   "small_challenge": "Review the list of related open-source projects in the project overview and identify which repositories provide simulation capabilities versus hardware drivers.",
-   "knowledge_check": "True or False: TurtleBot3 is a monolithic codebase that contains all its simulation and hardware driver logic in this single repository.",
+   "investigation_day": "3 of 3",
+   "focus": "Run it in simulation and engineering judgement",
+   "summary": "On this final day of investigating the TurtleBot3 repository, we look at how the software connects to simulation tools and apply engineering judgment based on the provided project links and documentation. The project relies on related repositories like simulation packages to test robot behaviors safely before deploying them to physical hardware.",
+   "key_findings": [
+    "The main repository works alongside dedicated simulation packages, such as turtlebot3_simulations, to test robot controls virtually.",
+    "The project is actively maintained, with recent updates recorded in late 2026.",
+    "Extensive learning resources, including official manuals, video playlists, and community forums, are available to guide developers through setting up simulations."
+   ],
+   "mini_challenge": "Explore the official documentation link provided in the README to find out which simulator (such as Gazebo) is commonly recommended for running TurtleBot3 simulations.",
+   "knowledge_check": {
+    "question": "Does this specific repository contain all the simulation code, or is simulation handled by a separate linked project?",
+    "answer": "Simulation is handled by a separate linked project named turtlebot3_simulations, as listed in the open-source projects section of the README."
+   },
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "ROBOTIS-GIT/turtlebot3",
@@ -150,68 +159,50 @@
     "archived": false,
     "license": "Apache-2.0"
    },
-   "day": "2 of 3"
+   "day": "3 of 3"
   },
   "news": {
    "items": [
     {
-     "category": "Research",
-     "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
-     "what": "Expanding physical autonomy through \u03c0\u2081 research.",
+     "category": "Industry view",
+     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+     "what": "The shift away from leg-based humanoid designs.",
      "who": "Not stated in the source excerpt",
-     "how": "Developing new methods for machines to function autonomously. Background (general knowledge): Autonomous physical systems typically use sensors and AI algorithms to navigate and manipulate objects without human intervention.",
-     "why": "To transition robots from limited industrial tools to more versatile social participants.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "The research focuses on increasing the physical autonomy of robots.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Robots in society, business and culture: December 2026",
-     "published": "2026-12-22",
-     "source": "Robohub"
+     "how": "Instead of using legs, developers are exploring wheeled designs to overcome hurdles. Background (general knowledge): Wheeled robots are generally more stable and energy-efficient than bipedal robots, making them easier to deploy in controlled environments.",
+     "why": "Current humanoid designs struggle with high costs and engineering complexity.",
+     "limits": "Humanoids have not yet been deployed in large-scale commercial settings.",
+     "learn": "The human form may not be the most practical shape for every robotic work task.",
+     "title": "Humanoid Robots Take a Step Back From Legs",
+     "published": "2026-12-24",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
-     "category": "Product",
-     "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-     "what": "Introduction of Kyon, a modular four-legged robot with two arms.",
-     "who": "IIT (Istituto Italiano di Tecnologia)",
-     "how": "The design combines a quadrupedal locomotion base with integrated robotic manipulators. Background (general knowledge): Modular robotics involves building systems out of interchangeable components to improve repairability and versatility.",
-     "why": "To demonstrate a robot that can move across varied terrain while performing tasks with arms.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "Robots are being built with combined mobility and reaching capabilities.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
-     "published": "2026-12-18",
-     "source": "IEEE Spectrum Robotics"
+     "category": "Industry view",
+     "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+     "what": "A shift in the robotics market toward more realistic expectations.",
+     "who": "Not stated in the source excerpt",
+     "how": "Investors and developers are reconsidering which problems actually require a robotic solution. Background (general knowledge): Market correction occurs when high investment hype meets the reality of technical or financial limitations.",
+     "why": "Many past investments were made in areas where robots were not the most suitable solution.",
+     "limits": "Excessive amounts of money are still being spent on potentially unsuitable robot applications.",
+     "learn": "2026 marked a transition toward a more cautious approach compared to previous, more chaotic years.",
+     "title": "The Top 5 Robotics Stories of 2026",
+     "published": "2026-12-23",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
    ]
   },
   "jobs": {
    "items": [
     {
-     "title": "Forward Deployed Robotics Engineer \u2013 Hardware, Software & Customer Installations (m/f/d)",
+     "title": "Software Flight Test Engineer (All Genders)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Munich",
-     "published": "2026-12-23",
+     "location": "Berlin",
+     "published": "2026-12-24",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
-     "company": "Batch Robotics GmbH"
-    },
-    {
-     "title": "Systems Engineer IT Operations 80-100% (m/w)",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Bern",
-     "published": "2026-12-23",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/upgreat-ag/systems-engineer-it-operations-80-100-m-w-bern-429952",
-     "company": "UPGREAT AG"
-    },
-    {
-     "title": "Test Engineer Planung und Disposition",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Bern, Bern, Schweiz",
-     "published": "2026-12-23",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/test-engineer-planung-und-disposition-bern-384952",
-     "company": "QuBit Consulting & Solutions AG"
+     "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-flight-test-engineer-all-genders-berlin-347277",
+     "company": "Skdse"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",

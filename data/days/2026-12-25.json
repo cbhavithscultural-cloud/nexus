@@ -1,0 +1,212 @@
+{
+ "v": 2,
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:05:56.853135+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand the fundamental differences in architecture, energy use, and processing style between living neural tissue and conventional computer chips.",
+   "why_it_matters": "Comparing wetware to hardware helps us see why living cells excel at certain fluid tasks while silicon chips dominate at rigid, repetitive calculations.",
+   "prerequisites": [
+    "Basic awareness that computers use electricity through metal wires",
+    "Understanding that brain tissue consists of living cells communicating via electrical and chemical signals"
+   ],
+   "simple_explanation": "Imagine a standard computer chip as a massive highway system with cars moving at incredible speed in exact, rigid lanes. In contrast, a biological network looks more like an ant colony moving through a forest, where pathways shift, energy use is remarkably low, and signals flow through wet, flexible channels.",
+   "step_by_step": [
+    "Examine how traditional processors use millions of tiny switches (transistors) that flip between strict 'on' and 'off' states using massive clock speeds.",
+    "Look at how brain cells handle information through a mix of electrical spikes and chemical messengers, operating continuously rather than waiting for a master clock.",
+    "Compare energy efficiency by noting how silicon chips require heavy cooling fans or power supplies, whereas living cells run on basic chemical fuel (glucose and oxygen) at room temperature.",
+    "Contrast memory storage: computers keep data in distinct memory chips separate from the processor, while biological tissue blends memory and processing together in the same physical connections."
+   ],
+   "technical_depth": "Silicon computing relies on von Neumann architecture, separating the processing unit from memory, which creates a data bottleneck. Biological systems use massive parallelism with integrated memory and processing. While silicon is vastly superior at precise arithmetic and high-speed data retrieval, biological neural networks handle ambiguous pattern recognition with a fraction of the energy budget.",
+   "misconceptions": [
+    "Misconception: Brains work just like supercomputers, only slower. Reality: Their underlying math and physical rules are entirely different, as brains use analog chemical signaling alongside electrical pulses.",
+    "Misconception: Biological computing can instantly replace silicon for everyday tasks. Reality: Living tissue is fragile, slower at raw math, and far harder to program than standard code."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is a major structural difference between standard computer architecture and neural tissue?",
+     "answer": "Computers separate processing from memory, whereas biological tissue integrates memory and processing within the same network."
+    },
+    {
+     "question": "How do biological cells typically receive their energy compared to silicon chips?",
+     "answer": "Cells run on chemical energy like glucose and oxygen, while silicon chips rely on electrical power through physical circuits."
+    },
+    {
+     "question": "Which system is currently better at performing millions of rapid, exact arithmetic operations?",
+     "answer": "Silicon computing chips."
+    }
+   ],
+   "exercise": "Draw a simple comparison chart on paper with two columns: 'Silicon Computer' and 'Brain Tissue'. List three points of contrast for each, focusing on energy source, how they handle memory, and their speed.",
+   "summary": "Biological computing and silicon computing represent two completely different approaches to processing information, one built on rigid, high-speed electronic precision and the other on flexible, energy-efficient wetware.",
+   "next_lesson": "Introduction to the physical limits of culturing brain tissue in a laboratory.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how latency, reliability, and practical compromises influence everyday brain-computer interface performance.",
+   "why_it_matters": "Even a highly accurate BCI feels frustrating or unusable if it reacts too slowly or makes unpredictable mistakes during real-world tasks.",
+   "prerequisites": [
+    "Basic knowledge of how neural signals are translated into software commands",
+    "Familiarity with classification errors and system responsiveness"
+   ],
+   "simple_explanation": "Imagine driving a car where the steering wheel has a slight delay or occasionally ignores a turn. Even if it gets you where you want to go eventually, the journey is stressful. Brain-computer interfaces face a similar balancing act: waiting longer to gather more brain data makes the system more accurate, but waiting too long makes the controls feel sluggish. Designers must constantly balance speed, consistency, and safety.",
+   "step_by_step": [
+    "Define system latency as the total time elapsed from the moment a user intends an action to the moment the BCI executes it.",
+    "Examine reliability as the consistency of the system's output over repeated trials under normal, distraction-filled conditions.",
+    "Analyze the speed-accuracy tradeoff: faster decoders often make more mistakes, while slower decoders require more patience from the user.",
+    "Evaluate practical constraints, such as available computing power, battery limits in portable setups, and user tolerance for minor errors."
+   ],
+   "technical_depth": "In BCI engineering, latency is a combination of physiological delays (how long neural generation takes), hardware sampling windows, feature extraction times, and classification processing steps. Reliability is governed by signal-to-noise ratios and non-stationarity in neural data. Because brain signals drift due to fatigue or attention shifts, a fixed mathematical model degrades over time. Optimizing practical control requires dynamic buffering\u2014shortening the integration window for fast, low-stakes actions and lengthening it for precise, high-stakes tasks.",
+   "misconceptions": [
+    "Higher classification accuracy always guarantees a better user experience, regardless of how long the system takes to respond.",
+    "System latency is caused solely by computer processor speed, ignoring the necessary time required to collect biological signals."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is overall BCI latency?",
+     "answer": "The total duration from the user's initial neural intent to the actual execution of the command by the system."
+    },
+    {
+     "question": "Why is there a trade-off between speed and accuracy in real-time control?",
+     "answer": "Waiting to collect more brain data typically improves classification accuracy, but increases delay and makes the system feel sluggish."
+    },
+    {
+     "question": "How do changing neural signals affect system reliability?",
+     "answer": "As user focus, fatigue, or brain states shift over time, a static decoding model may experience a drop in consistent performance."
+    }
+   ],
+   "exercise": "List three everyday tasks (such as typing, navigating a cursor, or switching menus) and decide whether speed or accuracy should be prioritized for each, explaining your reasoning.",
+   "summary": "Practical BCI control requires deliberate engineering compromises between how fast a system responds, how dependably it avoids mistakes, and how much mental effort it demands from the user.",
+   "next_lesson": "Day 25: Introduction to accessibility and user-centered design principles for assistive BCI applications.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Embedded C fundamentals: variables, pointers and memory safety",
+   "explanation": "In embedded systems and robotics, you often write C code that interacts directly with hardware memory addresses. A variable stores a value, while a pointer stores the memory address where that value lives. Memory safety means making sure your pointers always point to valid, intended memory locations. If a pointer accidentally points to random memory or exceeds an array limit, your robot microcontroller can crash or freeze unexpectedly in the field.",
+   "practical_example": "Imagine writing firmware for a mobile robot's wheel speed sensor. You use a pointer to directly read the memory register where the encoder count is stored. If you mistakenly write to the wrong pointer address, you might overwrite critical system settings, causing the robot to lose control.",
+   "exercise": "Write a short C snippet where you declare an integer variable for a motor speed, create a pointer to it, and use that pointer to safely update the speed value. Then, explain what happens if you forget to initialize the pointer before using it.",
+   "model_answer": "int motor_speed = 50;\nint *speed_ptr = &motor_speed;\n*speed_ptr = 75;\n// If you forget to initialize speed_ptr, it holds a random memory address (wild pointer). Changing its value can corrupt critical system memory and crash the microcontroller.",
+   "why_it_works": "This exercise teaches you how to link variables to pointers and highlights the danger of uninitialized pointers, which is a leading cause of hard faults in embedded firmware.",
+   "improvement_tip": "Always initialize your pointers to NULL if they do not point to a valid variable right away, and check for NULL before dereferencing them in your code.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Audit a profile for unsupported claims and unclear wording",
+   "explanation": "Recruiters reviewing LinkedIn profiles for engineering internships want clear, verifiable facts instead of vague buzzwords. Unsupported claims are phrases like 'expert in brain-computer interfaces' or 'mastered robotics' without a project to back them up. Unclear wording means using generic sentences that do not explain what you actually did with your hardware or code.",
+   "practical_example": "Changing an unsupported claim like 'Built advanced neural signal processing systems' to an accurate statement like 'Wrote a Python script to filter simulated EEG noise using a bandpass filter in a university lab assignment.'",
+   "exercise": "Review your own LinkedIn 'About' or 'Experience' sections. Find one sentence that uses a vague buzzword or an unsupported claim about your robotics, BCI, or embedded systems work, and rewrite it to state exactly what tool or concept you used.",
+   "model_answer": "Before: 'Hardworking embedded systems enthusiast with deep knowledge of microcontrollers.' After: 'Electronics and communication engineering student who programmed an STM32 microcontroller in C to read sensor data over I2C for a college capstone project.'",
+   "why_it_works": "It replaces boastful adjectives that recruiters ignore with concrete technical details. Naming the specific microcontroller and communication protocol proves your actual skill level without exaggerating.",
+   "improvement_tip": "Ask a classmate to read your LinkedIn profile and point out any sentence where they would ask, 'How did you do that?' If the sentence leaves them guessing, add the specific tool, language, or hardware you used.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world",
+   "focus": "Engineering living brain cells into computers and the limits and ethics of this technology.",
+   "explanation": "This study looks at how human and mouse brain cells grown in a lab can be connected to a computer to play a simple virtual game. The research explores the technical setup required to let biological cells interact with digital environments and learn from feedback.",
+   "limits": "Since the official abstract was missing, this summary uses general knowledge about the study rather than specific numbers or unique results from the paper.",
+   "check": "unverified",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
+   "focus": "Engineering methods for connecting brain signals to external robotic devices.",
+   "explanation": "This study looks at how brain activity can be translated into digital commands, allowing a person with paralysis to control a computer or robotic hand using only their thoughts.",
+   "limits": "Technical hurdles include the durability of implanted sensors, signal degradation over time, and the complexity of translating messy brain signals into smooth machine movements.",
+   "check": "The metadata lacked an abstract, so this explanation is based on general knowledge of the paper and field, with medium confidence.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "4 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "investigation_day": "3 of 3",
+   "focus": "Run it in simulation and engineering judgement",
+   "summary": "On this final day of investigating the TurtleBot3 repository, we look at how the software connects to simulation tools and apply engineering judgment based on the provided project links and documentation. The project relies on related repositories like simulation packages to test robot behaviors safely before deploying them to physical hardware.",
+   "key_findings": [
+    "The main repository works alongside dedicated simulation packages, such as turtlebot3_simulations, to test robot controls virtually.",
+    "The project is actively maintained, with recent updates recorded in late 2026.",
+    "Extensive learning resources, including official manuals, video playlists, and community forums, are available to guide developers through setting up simulations."
+   ],
+   "mini_challenge": "Explore the official documentation link provided in the README to find out which simulator (such as Gazebo) is commonly recommended for running TurtleBot3 simulations.",
+   "knowledge_check": {
+    "question": "Does this specific repository contain all the simulation code, or is simulation handled by a separate linked project?",
+    "answer": "Simulation is handled by a separate linked project named turtlebot3_simulations, as listed in the open-source projects section of the README."
+   },
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-18T07:39:02Z",
+    "language": "C++",
+    "archived": false,
+    "license": "Apache-2.0"
+   },
+   "day": "3 of 3"
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Industry view",
+     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+     "what": "The shift away from leg-based humanoid designs.",
+     "who": "Not stated in the source excerpt",
+     "how": "Instead of using legs, developers are exploring wheeled designs to overcome hurdles. Background (general knowledge): Wheeled robots are generally more stable and energy-efficient than bipedal robots, making them easier to deploy in controlled environments.",
+     "why": "Current humanoid designs struggle with high costs and engineering complexity.",
+     "limits": "Humanoids have not yet been deployed in large-scale commercial settings.",
+     "learn": "The human form may not be the most practical shape for every robotic work task.",
+     "title": "Humanoid Robots Take a Step Back From Legs",
+     "published": "2026-12-24",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Industry view",
+     "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+     "what": "A shift in the robotics market toward more realistic expectations.",
+     "who": "Not stated in the source excerpt",
+     "how": "Investors and developers are reconsidering which problems actually require a robotic solution. Background (general knowledge): Market correction occurs when high investment hype meets the reality of technical or financial limitations.",
+     "why": "Many past investments were made in areas where robots were not the most suitable solution.",
+     "limits": "Excessive amounts of money are still being spent on potentially unsuitable robot applications.",
+     "learn": "2026 marked a transition toward a more cautious approach compared to previous, more chaotic years.",
+     "title": "The Top 5 Robotics Stories of 2026",
+     "published": "2026-12-23",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Software Flight Test Engineer (All Genders)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Berlin",
+     "published": "2026-12-24",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/skdse/software-flight-test-engineer-all-genders-berlin-347277",
+     "company": "Skdse"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
