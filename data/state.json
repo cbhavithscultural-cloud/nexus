@@ -1,20 +1,20 @@
 {
- "oi": 24,
- "bci": 24,
+ "oi": 25,
+ "bci": 25,
  "po": [
-  4,
-  5
+  5,
+  1
  ],
  "pb": [
-  4,
-  5
+  5,
+  1
  ],
  "gh": [
   8,
-  1
+  2
  ],
- "ip": 24,
- "li": 24,
+ "ip": 25,
+ "li": 25,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -164,6 +164,8 @@
   "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
   "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
   "https://spectrum.ieee.org/wheeled-humanoid-robot",
-  "https://spectrum.ieee.org/top-robots-stories-2026"
+  "https://spectrum.ieee.org/top-robots-stories-2026",
+  "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+  "https://robohub.org/happy-holidays-robot-videos/"
  ]
 }

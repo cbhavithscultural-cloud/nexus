@@ -1,0 +1,244 @@
+{
+ "v": 2,
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T05:58:07.250825+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how living brain organoids consume energy and the experimental hurdles researchers face when trying to measure that power usage accurately.",
+   "why_it_matters": "Unlike computers that plug into a wall outlet, brain tissue runs on chemical fuel. Knowing how much energy an organoid needs helps scientists keep the tissue alive and reveals the efficiency limits of biological computing.",
+   "prerequisites": [
+    "Basic knowledge of how brain tissue requires oxygen and nutrients to survive in a lab dish.",
+    "Familiarity with the difference between silicon computer power use and biological metabolic processes."
+   ],
+   "simple_explanation": "Your brain runs on a sugar called glucose and uses oxygen to turn that sugar into usable cellular power, mostly in the form of a molecule called ATP. Organoid intelligence researchers must track this energy consumption to ensure the tissue is healthy and to calculate how much power a living processor needs compared to a silicon chip. However, measuring energy use in tiny, delicate clumps of cells is surprisingly difficult because the sensors themselves can disrupt the delicate environment.",
+   "step_by_step": [
+    "Step 1: Understand fuel delivery. Organoid culture media supply glucose and oxygen, mimicking blood flow in a living brain.",
+    "Step 2: Identify the main energy consumer. Pumping ions across cell membranes to fire electrical spikes consumes the vast majority of a neuron's energy budget.",
+    "Step 3: Choose a measurement method. Scientists either measure how fast oxygen disappears from the surrounding liquid or track chemical byproducts like lactate.",
+    "Step 4: Account for background noise. Culture media naturally consume some oxygen on their own, requiring careful control measurements to isolate true tissue usage."
+   ],
+   "technical_depth": "Cellular respiration in neural tissue relies on oxidative phosphorylation and glycolysis. In a laboratory setting, Extracellular Flux Analysis is often used to measure the Oxygen Consumption Rate (OCR) and the Extracellular Acidification Rate (ECAR). OCR indicates mitochondrial respiration, while ECAR largely reflects glycolysis. A primary challenge in organoids is their three-dimensional structure: oxygen and nutrients must passively diffuse inward. If an organoid grows too large, a hypoxic (low oxygen) core forms in the center, skewing total energy measurements and damaging the tissue.",
+   "misconceptions": [
+    "Misconception: Brain organoids use electricity directly from wires for power. Fact: Organoids run entirely on chemical energy from nutrients in their liquid bath; electrical signals are just information carriers.",
+    "Misconception: Measuring energy use is as simple as plugging a meter into the culture dish. Fact: Because sensors can consume oxygen or alter pH, measuring micro-scale biological energy without disturbing the tissue requires indirect, highly calibrated optical or chemical assays."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the primary chemical fuel used by brain organoids to generate cellular energy?",
+     "answer": "Glucose, which is metabolized using oxygen."
+    },
+    {
+     "question": "What cellular activity consumes the largest share of a neuron's energy budget?",
+     "answer": "Pumping ions across cell membranes to maintain and restore electrical potentials."
+    },
+    {
+     "question": "Why does a large organoid develop measurement complications in its center?",
+     "answer": "Because passive diffusion limits oxygen and nutrient penetration, creating a low-oxygen core that alters standard energy readings."
+    }
+   ],
+   "exercise": "Design a simple mental or paper experiment: Imagine you have two identical organoids in separate dishes. One is resting quietly, and the other is receiving constant electrical stimulation to fire spikes rapidly. Based on what you learned about ion pumping, predict whether the stimulated organoid will consume more or less oxygen, and explain why.",
+   "summary": "Biological computing relies on cellular respiration, primarily driven by glucose and oxygen consumption to fuel ion transport. Measuring this energy is difficult due to sensor interference and diffusion limits in three-dimensional tissue structures.",
+   "next_lesson": "Day 26: Nutrient diffusion limits and waste removal in 3D neural cultures.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how raw brain signals are translated into directional on-screen cursor movements in a real-time BCI setup.",
+   "why_it_matters": "Moving a computer cursor bridges abstract neural intent with physical digital actions, enabling everyday tasks like browsing the web or typing without a physical mouse.",
+   "prerequisites": [
+    "Basic knowledge of sensorimotor rhythms and motor imagery",
+    "Understanding of real-time software feedback loops"
+   ],
+   "simple_explanation": "Imagine pointing a laser pointer by thinking about moving your left or right hand. A cursor control system acts like a translator: it listens to specific brainwave frequencies, measures how strong they are, and converts those numbers into up, down, left, or right steps on a computer screen every fraction of a second.",
+   "step_by_step": [
+    "Signal capture: Brain waves are recorded continuously as the user attempts or imagines a physical movement.",
+    "Feature translation: The software calculates signal power in specific frequency bands (like mu or beta rhythms) to gauge intensity.",
+    "Mapping: The calculated power values are mapped directly to velocity or position coordinates of the on-screen cursor.",
+    "Visual loop: The user watches the cursor move and adjusts their mental focus to correct its path toward a target."
+   ],
+   "technical_depth": "In continuous cursor control, decoders typically use spatial filters like Common Spatial Patterns (CSP) to isolate relevant brain channels, followed by regression or linear discriminant algorithms. These algorithms convert rolling windows of neural feature vectors into continuous 2D velocity vectors. The update rate must be high (e.g., 10 to 60 updates per second) to ensure smooth human-in-the-loop tracking, while smoothing filters are applied to prevent erratic jumping caused by instantaneous neural noise.",
+   "misconceptions": [
+    "Believing the computer reads exact thoughts like 'move left 5 pixels' rather than measuring general shifts in brain wave intensity.",
+    "Assuming cursor control is entirely automatic without requiring continuous user concentration and micro-adjustments."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does a BCI cursor control system typically translate neural signals into?",
+     "answer": "Directional velocity or position coordinates on a screen."
+    },
+    {
+     "question": "Why is a high update rate important for real-time cursor movement?",
+     "answer": "To ensure smooth visual tracking and allow the user to make rapid, corrective adjustments."
+    },
+    {
+     "question": "What is the role of smoothing filters in cursor translation?",
+     "answer": "They prevent erratic jumping caused by sudden spikes in neural noise."
+    }
+   ],
+   "exercise": "Draw a flowchart mapping a user's imagined hand movement from raw electrode recording all the way to a pixel shift on a computer monitor, labeling each intermediate step.",
+   "summary": "Cursor control transforms continuous neural power measurements into smooth, real-time directional commands, relying on fast update loops and precise signal mapping to maintain user command.",
+   "next_lesson": "Day 26: Evaluating spatial accuracy, path efficiency, and information transfer rate in BCI cursor tasks.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Microcontroller peripherals: GPIO, timers, PWM and interrupts",
+   "explanation": "A microcontroller acts as the brain of your embedded system or robot, but it relies on hardware peripherals to interact with the outside world. GPIO (General Purpose Input/Output) lets you read buttons or blink LEDs. Timers track internal time accurately without blocking your main code. PWM (Pulse Width Modulation) varies the average power delivered to devices like DC motors by rapidly switching a signal on and off. Interrupts allow the processor to pause its current task instantly when an external event happens, such as a sensor detecting an obstacle or a BCI signal arriving, rather than constantly wasting CPU cycles checking.",
+   "practical_example": "Imagine building a line-following robot. You use GPIO pins to read infrared floor sensors, PWM to control the speed of the left and right wheel motors independently, and an external interrupt pin tied to a bumper switch so the robot stops immediately if it hits a wall, without waiting for the main loop to finish.",
+   "exercise": "Write out a short checklist of which peripheral you would choose for three common tasks: 1) Turning a status LED on or off, 2) Dimming a servo motor smoothly, 3) Detecting a sudden button press without polling in a tight loop.",
+   "model_answer": "1) GPIO for turning the status LED on or off. 2) PWM for dimming the servo motor smoothly. 3) An external interrupt for detecting a sudden button press without polling.",
+   "why_it_works": "It maps specific hardware features to their exact functional use cases, which is a standard conceptual question asked in entry-level embedded and robotics internship interviews.",
+   "improvement_tip": "Do not just memorize definitions; always connect each peripheral to a real problem it solves, like saving battery power or reacting faster to sensor events.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Write an honest headline focused on embedded systems and robotics",
+   "explanation": "Your LinkedIn headline sits right under your name and is one of the first things recruiters see. For an engineering student targeting internships in India, a weak headline says something generic like 'Engineering Student | Tech Enthusiast'. An honest and effective headline tells recruiters exactly what you build, what tools you use, and your current academic status without using exaggerated buzzwords.",
+   "practical_example": "Instead of writing 'Robotics Expert and BCI Visionary', an honest student headline looks like: 'Electronics Engineering Undergraduate | Building STM32-based mobile robots and EEG signal filters | Seeking Embedded Systems Internships'.",
+   "exercise": "Draft your own 3-part LinkedIn headline by combining: 1) Your current branch and college year, 2) Two specific hardware or software tools you genuinely use in lab or personal projects (e.g., Arduino, ESP32, ROS, C++), and 3) Your active goal (seeking an embedded systems or robotics internship).",
+   "model_answer": "B.Tech ECE Student | Working on ATmega microcontrollers, motor drivers, and ROS navigation | Looking for Embedded Systems Internships",
+   "why_it_works": "It immediately lets hiring managers know your education level, your hands-on technical domain, and your availability for internships, making it easy for them to assess your fit within seconds.",
+   "improvement_tip": "Avoid words like 'guru', 'ninja', or 'expert'. Stick to nouns and verbs that describe your actual coursework and tangible project domains.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (Kagan 2022)",
+   "focus": "Exploring how lab-grown human and mouse brain cells connected to a computer can learn to play a simple tennis-like video game.",
+   "explanation": "Researchers hooked up living brain cells to a computer setup that acted like a basic game of Pong. They sent electrical signals to the cells to show where the virtual ball was, and the cells learned to move a paddle to hit the ball back. The study suggests that living brain tissue can adapt its electrical activity based on feedback from a digital environment.",
+   "limits": "The provided metadata did not include an abstract, so this summary relies on general knowledge of the published study. Lab cells showing basic adaptation is a far cry from true emotional feelings or human-like consciousness.",
+   "check": "1. Did lab cells actually play a video game? Yes, they responded to electrical signals to move a paddle in a simple simulation. 2. Does this mean the cells are conscious? No, it just shows basic biological learning and adaptation. 3. Is this technology ready for everyday use? No, it is still very early lab-stage research.",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/j.neuron.2022.09.001",
+   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
+   "day": "5 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
+   "focus": "Using brain signals from a human with paralysis to control external devices like a computer cursor.",
+   "explanation": "This research is part of the early human trials for Brain-Computer Interfaces (BCIs). A small sensor is placed on the brain's surface to pick up the electrical activity of groups of neurons. The person then learns to use their thoughts to move things on a screen, which could eventually help people with severe paralysis interact with the world independently.",
+   "limits": "The original abstract text was missing from the metadata provided, so this explanation relies on general scientific knowledge of the referenced study. Human clinical trials are small, and long-term safety and stability are still being studied.",
+   "check": "1. What is the main goal of this study? 2. How are brain signals picked up? 3. Who is the target group for this technology?",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature04970",
+   "doi_link": "https://doi.org/10.1038/nature04970",
+   "day": "5 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "project_name": "moveit2",
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "summary": "MoveIt 2 is a popular open-source software platform used for robotic arm motion planning, manipulation, and testing, built specifically for the Robot Operating System 2 (ROS 2). It is written mostly in C++ and managed actively under a BSD-3-Clause license.",
+   "key_features": [
+    "Motion planning framework tailored for ROS 2",
+    "Used for building commercial robotic apps, prototyping, and benchmarking",
+    "Supports multiple ROS 2 distributions like Rolling, Jazzy, and Humble"
+   ],
+   "challenge": "Find the section in the project README that explains the branch policy and identify which branch is currently used for active development.",
+   "knowledge_check": "What primary programming language is used to build MoveIt 2 according to the repository metadata?",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "moveit/moveit2",
+    "html_url": "https://github.com/moveit/moveit2",
+    "description": ":robot: MoveIt for ROS 2",
+    "pushed_at": "2026-12-25T10:49:40Z",
+    "language": "C++",
+    "archived": false,
+    "license": "BSD-3-Clause"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Deployment",
+     "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+     "what": "IEEE Spectrum published a video compilation featuring a robot dog named Spot.",
+     "who": "IEEE Spectrum Robotics",
+     "how": "The publication gathered various robotics videos. Background (general knowledge): Spot is a quadruped robot often used for research, inspection, and public demonstrations.",
+     "why": "To celebrate the holiday season.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The source includes a list of upcoming robotics conferences like ICRA 2027 and RSS 2027.",
+     "title": "Video Friday: Happy Robot Holidays 2026!",
+     "published": "2026-12-25",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://robohub.org/happy-holidays-robot-videos/",
+     "what": "Robohub showcased a collection of holiday-themed robot videos, including a dancing humanoid and a mini gingerbread robot.",
+     "who": "ForSight Robotics, Bristol Robotics Laboratory, and Positronic Robotics",
+     "how": "The platform invited contributions from the robotics community to highlight seasonal content.",
+     "why": "To celebrate the holidays and share robotics-related creative content.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The feature includes behind-the-scenes footage and experiments involving robot policies.",
+     "title": "Happy holidays robot videos",
+     "published": "2026-12-23",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Robotics Operator - Working Student (20hrs / week)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Berlin Office",
+     "published": "2026-12-25",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
+     "company": "Sensmore"
+    },
+    {
+     "title": "Softwareentwickler Embedded Systems (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Dresden",
+     "published": "2026-12-25",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154",
+     "company": "MY Humancapital GmbH"
+    },
+    {
+     "title": "Runtime Systems Engineer [M/F/D]",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Dresden",
+     "published": "2026-12-25",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
+     "company": "SMAROBIX"
+    },
+    {
+     "title": "Embedded Software Engineer - Cybersecurity",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-12-25",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
+     "company": "Signal Processing Engineer (RF Processing & Analytics)"
+    },
+    {
+     "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich",
+     "published": "2026-12-25",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-177472",
+     "company": "MY Humancapital GmbH"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
