@@ -1,0 +1,218 @@
+{
+ "v": 2,
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T05:25:59.613589+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): no new items found in the robotics feeds",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how to evaluate and improve the signal-to-noise ratio when listening to electrical activity in living neural tissues.",
+   "why_it_matters": "Brain cells generate very tiny electrical pulses. If background interference is too loud, meaningful biological messages get lost, preventing accurate analysis of organoid function.",
+   "prerequisites": [
+    "Basic knowledge of how neurons produce electrical spikes",
+    "Familiarity with multi-electrode arrays used to record brain tissue"
+   ],
+   "simple_explanation": "Imagine trying to hear a whisper at a noisy concert. The whisper is your signal, and the crowd is the noise. In organoid recordings, the signal is the tiny electrical burst from a brain cell, while the noise is unwanted electrical static from the equipment or thermal movement. A high signal-to-noise ratio means the true biological voice is crystal clear above the background hum.",
+   "step_by_step": [
+    "Identify the source of the biological signal: the voltage change produced when a neuron fires an action potential.",
+    "Measure the background interference, which comes from thermal friction in wires, nearby electronics, and movement in the recording solution.",
+    "Compare the amplitude (height) of the cell's spike to the average height of the background fuzz.",
+    "Apply filtering techniques to remove steady background frequencies while keeping the fast shape of the neural spike intact."
+   ],
+   "technical_depth": "Signal-to-noise ratio is typically expressed in decibels, calculated using the power of the signal divided by the power of the noise. In extracellular recordings, signals often range from 10 to 100 microvolts, whereas thermal and electronic noise can easily reach 5 to 20 microvolts. To improve this ratio, researchers rely on high-quality preamplifiers, grounding shields to block external electromagnetic fields, and digital bandpass filters that isolate frequencies characteristic of cellular action potentials, usually between 300 hertz and 3000 hertz.",
+   "misconceptions": [
+    {
+     "myth": "Amplifying the recording makes the signal clearer.",
+     "fact": "Amplification turns up both the signal and the noise equally, leaving the ratio unchanged."
+    },
+    {
+     "myth": "All background fluctuations inside the culture are just random electrical noise.",
+     "fact": "Some background variation is actually uncoordinated, low-level chatter from thousands of distant cells rather than equipment static."
+    }
+   ],
+   "knowledge_check": [
+    {
+     "question": "What does a high signal-to-noise ratio indicate?",
+     "answer": "It means the true biological signal is much louder and clearer than the background interference."
+    },
+    {
+     "question": "Does turning up an amplifier improve the signal-to-noise ratio?",
+     "answer": "No, because it magnifies the background noise right along with the biological signal."
+    },
+    {
+     "question": "What is one common method used to reduce unwanted background frequencies?",
+     "answer": "Applying a digital bandpass filter to block frequencies outside the range of typical neural spikes."
+    }
+   ],
+   "exercise": "Review a sample recording trace from an open-source neural data repository. Identify three distinct voltage peaks that stand out clearly from the baseline fuzz, and estimate how many times taller those peaks are compared to the average background static.",
+   "summary": "Separating true neural signals from background electrical static is vital for accurate organoid research. By understanding sources of interference and utilizing proper filtering, scientists can ensure they are analyzing genuine cellular activity rather than equipment noise.",
+   "next_lesson": "Day 27: Artifact removal techniques in multi-channel electrophysiology.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand how speech neuroprostheses work by looking closely at what the computer actually decodes from brain activity during attempted talking.",
+   "why_it_matters": "While cursor movements or spellboards rely on deliberate clicks or imagined physical actions, speech decoders must translate high-speed, complex neural commands meant to move the lips, tongue, jaw, and vocal cords into readable words.",
+   "prerequisites": [
+    "Basic familiarity with how brain signals are recorded from the surface of the cortex or deeper layers.",
+    "Understanding that different parts of the brain control different bodily functions, including speech production."
+   ],
+   "simple_explanation": "When you try to speak, your brain sends electrical instructions to your vocal tract muscles. Speech neuroprostheses place tiny sensors over the brain regions that control these muscles. Instead of translating whole thoughts directly, the system listens to the patterns of brain activity associated with moving your mouth and throat, then uses a computer model to guess which sounds or words you are trying to make.",
+   "step_by_step": [
+    "The user attempts to speak a word or sentence out loud or silently without moving their physical vocal cords.",
+    "Sensors on or inside the brain capture local electrical signals from the motor areas responsible for speech articulation.",
+    "A computer algorithm filters these signals to extract features that match specific mouth shapes, consonant sounds, or vowel sounds.",
+    "A language model helps stitch those decoded phonetic sounds into proper words and sentences, correcting for unlikely combinations."
+   ],
+   "technical_depth": "Modern speech decoders typically target the ventral sensorimotor cortex, which controls the lips, tongue, larynx, and jaw. Research explores decoding two distinct levels: acoustic features (synthesizing the actual sound of a voice) and text features (translating neural firing directly into written words via phonemes). Recurrent neural networks and transformer models are heavily relied upon to map high-dimensional neural spike trains or local field potentials to language outputs, using language models as priors to resolve ambiguous neural patterns.",
+   "misconceptions": [
+    "Myth: The BCI reads your internal thoughts or inner monologue completely. Reality: It decodes the motor commands sent to the vocal tract when you try to speak, not abstract concepts or unvoiced inner dialogue.",
+    "Myth: The system outputs words instantly and perfectly on the first try. Reality: It relies on probabilistic guessing and language models to piece together sounds, meaning errors can still happen."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What primary part of the brain do speech neuroprostheses usually target?",
+     "answer": "The motor areas, specifically the ventral sensorimotor cortex that controls the vocal tract and articulators."
+    },
+    {
+     "question": "Do speech decoders read raw thoughts or physical speech commands?",
+     "answer": "They decode the motor commands meant to control the muscles of speech production like the tongue, lips, and jaw."
+    },
+    {
+     "question": "Why is a language model often paired with a speech neural decoder?",
+     "answer": "To help translate ambiguous neural sound patterns into correct, coherent words and sentences."
+    }
+   ],
+   "exercise": "Imagine you are designing a simple speech decoder vocabulary of four words: 'yes', 'no', 'water', 'stop'. List two different physical movements of your mouth required to make these words, and note how confusing similar mouth shapes might pose a challenge for a computer algorithm.",
+   "summary": "Speech neuroprostheses decode the brain's motor commands for the vocal tract rather than abstract thoughts, turning neural patterns into phonemes, words, or synthesized speech with the help of language models.",
+   "next_lesson": "Day 27: Signal processing steps for isolating phonetic and word-level features from neural recordings.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "UART, I2C and SPI: choose the right interface",
+   "explanation": "Microcontrollers need to talk with external chips like sensors, displays, or motor drivers. Different communication protocols suit different tasks. UART uses two wires and sends data one bit after another, making it great for simple debugging or connecting a Bluetooth module. I2C uses two shared wires with multiple devices, ideal for slow sensors like temperature or compass modules. SPI uses more wires but transfers data very quickly, perfect for displays or high-speed data loggers.",
+   "practical_example": "Imagine you are building a mobile robot that needs a compass sensor, an OLED screen for status updates, and a wireless debugging module. You connect the compass via I2C to save pins, the screen via SPI for fast graphics refresh, and the debug module via UART.",
+   "exercise": "You are designing an embedded system board that includes a real-time clock chip, a fast camera module, and a GPS module. Match each component to either UART, I2C, or SPI based on speed and wiring needs.",
+   "model_answer": "Connect the real-time clock to I2C because it only needs to update slow time data and saves pins. Connect the camera module to SPI because video or image data requires high transfer speeds. Connect the GPS module to UART since it streams text-based coordinate data asynchronously.",
+   "why_it_works": "It maps the hardware constraints of speed, pin count, and device count directly to the strengths of each communication protocol without guessing.",
+   "improvement_tip": "Always check the maximum clock speed and voltage levels of your peripheral chips before wiring them to your microcontroller to avoid hardware damage.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Draft an About section with evidence rather than generic claims",
+   "explanation": "Your LinkedIn About section is where you tell your personal engineering story. Beginners often use vague, empty phrases like 'passionate about robotics' or 'hardworking embedded enthusiast.' Instead, recruiters want proof. You show evidence by pairing your interests with the specific tools, lab work, or open-source projects you have actually built.",
+   "practical_example": "Instead of writing: 'Passionate BCI and robotics student eager to build the future of smart machines,' write: 'I am a final-year engineering student building foundational projects in embedded systems and brain-computer interfaces. In my college lab, I programmed an ESP32 microcontroller to parse sensor data and built a basic EEG signal filter using Python.'",
+   "exercise": "Draft a three-sentence About section for your LinkedIn profile. Sentence one states your current academic focus in robotics, BCI, or embedded systems. Sentence two names two specific hardware tools or programming languages you used in a real class or project. Sentence three points the reader to your projects section or GitHub portfolio for proof.",
+   "model_answer": "I am an engineering student in India focusing on embedded systems and robotics hardware. I have hands-on practice writing C code for ARM Cortex-M microcontrollers and testing sensor integration on custom breadboard circuits. You can check my featured section below to view the circuit diagrams and code for my latest line-following robot project.",
+   "why_it_works": "It replaces hollow adjectives with verifiable technical nouns like 'C code,' 'ARM Cortex-M,' and 'circuit diagrams,' giving recruiters immediate context about your actual skill level.",
+   "improvement_tip": "Read your draft out loud and cross out any word that sounds like a marketing slogan instead of an engineering fact.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
+   "focus": "Using tiny lab-grown human brain tissues, called brain organoids, to create a new type of biological computing.",
+   "explanation": "Traditional computers are hitting limits, while the human brain processes information with extreme energy efficiency. Researchers want to build brain organoids that can learn, remember, and process data like a biological computer using specialized sensors and electrical interfaces.",
+   "limits": "Brain organoids are still very simple compared to a real human brain, and scientists are only at the beginning stages of figuring out how to train them and connect them to computers safely and ethically.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "1 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Decoding attempted speech directly from brain activity into text to help paralyzed individuals communicate faster and more accurately.",
+   "explanation": "Past technologies struggled to turn brain signals into large amounts of clear text without making many mistakes. This research exists to test a new method using high-resolution brain recordings to greatly improve both the speed and vocabulary size of computerized speech tools.",
+   "limits": "This is day 1 of the paper review, focusing strictly on the motivation behind the study as described in the provided abstract.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "1 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "github": {
+   "day": "2 of 3",
+   "topic": "How it works",
+   "project": "moveit/moveit2",
+   "explanation": "MoveIt 2 operates as a motion planning framework built specifically for the Robot Operating System 2 (ROS 2). Based on the repository details and branch policies, the project organizes its development around active ROS distributions. The main branch handles active, bleeding-edge development and breaking changes, while stable release branches like humble and jazzy focus exclusively on backporting bug fixes without introducing breaking changes. The framework relies on continuous integration checks for formatting and testing across these supported versions. Developers can install the platform using pre-compiled binaries or by building it from source code.",
+   "challenge": "Review the branch policy table in the documentation and identify which branch receives rolling updates versus the ones dedicated to stable, single-distro releases.",
+   "knowledge_check": "True or false: Stable release branches in this repository accept breaking changes and new feature overhauls.",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "moveit/moveit2",
+    "html_url": "https://github.com/moveit/moveit2",
+    "description": ":robot: MoveIt for ROS 2",
+    "pushed_at": "2026-12-25T10:49:40Z",
+    "language": "C++",
+    "archived": false,
+    "license": "BSD-3-Clause"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Deployment",
+     "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+     "what": "IEEE Spectrum published a video compilation featuring a robot dog named Spot.",
+     "who": "IEEE Spectrum Robotics",
+     "how": "The publication gathered various robotics videos. Background (general knowledge): Spot is a quadruped robot often used for research, inspection, and public demonstrations.",
+     "why": "To celebrate the holiday season.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The source includes a list of upcoming robotics conferences like ICRA 2027 and RSS 2027.",
+     "title": "Video Friday: Happy Robot Holidays 2026!",
+     "published": "2026-12-25",
+     "source": "IEEE Spectrum Robotics",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Deployment",
+     "url": "https://robohub.org/happy-holidays-robot-videos/",
+     "what": "Robohub showcased a collection of holiday-themed robot videos, including a dancing humanoid and a mini gingerbread robot.",
+     "who": "ForSight Robotics, Bristol Robotics Laboratory, and Positronic Robotics",
+     "how": "The platform invited contributions from the robotics community to highlight seasonal content.",
+     "why": "To celebrate the holidays and share robotics-related creative content.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The feature includes behind-the-scenes footage and experiments involving robot policies.",
+     "title": "Happy holidays robot videos",
+     "published": "2026-12-23",
+     "source": "Robohub",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Robotics Operations Specialist",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-12-26",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/robotics-operations-specialist-paris-207797",
+     "company": "Mistral.ai"
+    },
+    {
+     "title": "Mechanical Systems Engineer - Landing Gear (all genders)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich HQ",
+     "published": "2026-12-26",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957",
+     "company": "v\u00e6ridion"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

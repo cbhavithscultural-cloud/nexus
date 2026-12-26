@@ -1,151 +1,152 @@
 {
  "v": 2,
- "date": "2026-12-26",
- "generated_at": "2026-12-26T07:57:23.279766+05:30",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T05:25:59.613589+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): no new items found in the robotics feeds",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how living brain organoids consume energy and the experimental hurdles researchers face when trying to measure that power usage accurately.",
-   "why_it_matters": "Unlike computers that plug into a wall outlet, brain tissue runs on chemical fuel. Knowing how much energy an organoid needs helps scientists keep the tissue alive and reveals the efficiency limits of biological computing.",
+   "objective": "Understand how to evaluate and improve the signal-to-noise ratio when listening to electrical activity in living neural tissues.",
+   "why_it_matters": "Brain cells generate very tiny electrical pulses. If background interference is too loud, meaningful biological messages get lost, preventing accurate analysis of organoid function.",
    "prerequisites": [
-    "Basic knowledge of how brain tissue requires oxygen and nutrients to survive in a lab dish.",
-    "Familiarity with the difference between silicon computer power use and biological metabolic processes."
+    "Basic knowledge of how neurons produce electrical spikes",
+    "Familiarity with multi-electrode arrays used to record brain tissue"
    ],
-   "simple_explanation": "Your brain runs on a sugar called glucose and uses oxygen to turn that sugar into usable cellular power, mostly in the form of a molecule called ATP. Organoid intelligence researchers must track this energy consumption to ensure the tissue is healthy and to calculate how much power a living processor needs compared to a silicon chip. However, measuring energy use in tiny, delicate clumps of cells is surprisingly difficult because the sensors themselves can disrupt the delicate environment.",
+   "simple_explanation": "Imagine trying to hear a whisper at a noisy concert. The whisper is your signal, and the crowd is the noise. In organoid recordings, the signal is the tiny electrical burst from a brain cell, while the noise is unwanted electrical static from the equipment or thermal movement. A high signal-to-noise ratio means the true biological voice is crystal clear above the background hum.",
    "step_by_step": [
-    "Step 1: Understand fuel delivery. Organoid culture media supply glucose and oxygen, mimicking blood flow in a living brain.",
-    "Step 2: Identify the main energy consumer. Pumping ions across cell membranes to fire electrical spikes consumes the vast majority of a neuron's energy budget.",
-    "Step 3: Choose a measurement method. Scientists either measure how fast oxygen disappears from the surrounding liquid or track chemical byproducts like lactate.",
-    "Step 4: Account for background noise. Culture media naturally consume some oxygen on their own, requiring careful control measurements to isolate true tissue usage."
+    "Identify the source of the biological signal: the voltage change produced when a neuron fires an action potential.",
+    "Measure the background interference, which comes from thermal friction in wires, nearby electronics, and movement in the recording solution.",
+    "Compare the amplitude (height) of the cell's spike to the average height of the background fuzz.",
+    "Apply filtering techniques to remove steady background frequencies while keeping the fast shape of the neural spike intact."
    ],
-   "technical_depth": "Cellular respiration in neural tissue relies on oxidative phosphorylation and glycolysis. In a laboratory setting, Extracellular Flux Analysis is often used to measure the Oxygen Consumption Rate (OCR) and the Extracellular Acidification Rate (ECAR). OCR indicates mitochondrial respiration, while ECAR largely reflects glycolysis. A primary challenge in organoids is their three-dimensional structure: oxygen and nutrients must passively diffuse inward. If an organoid grows too large, a hypoxic (low oxygen) core forms in the center, skewing total energy measurements and damaging the tissue.",
+   "technical_depth": "Signal-to-noise ratio is typically expressed in decibels, calculated using the power of the signal divided by the power of the noise. In extracellular recordings, signals often range from 10 to 100 microvolts, whereas thermal and electronic noise can easily reach 5 to 20 microvolts. To improve this ratio, researchers rely on high-quality preamplifiers, grounding shields to block external electromagnetic fields, and digital bandpass filters that isolate frequencies characteristic of cellular action potentials, usually between 300 hertz and 3000 hertz.",
    "misconceptions": [
-    "Misconception: Brain organoids use electricity directly from wires for power. Fact: Organoids run entirely on chemical energy from nutrients in their liquid bath; electrical signals are just information carriers.",
-    "Misconception: Measuring energy use is as simple as plugging a meter into the culture dish. Fact: Because sensors can consume oxygen or alter pH, measuring micro-scale biological energy without disturbing the tissue requires indirect, highly calibrated optical or chemical assays."
+    {
+     "myth": "Amplifying the recording makes the signal clearer.",
+     "fact": "Amplification turns up both the signal and the noise equally, leaving the ratio unchanged."
+    },
+    {
+     "myth": "All background fluctuations inside the culture are just random electrical noise.",
+     "fact": "Some background variation is actually uncoordinated, low-level chatter from thousands of distant cells rather than equipment static."
+    }
    ],
    "knowledge_check": [
     {
-     "question": "What is the primary chemical fuel used by brain organoids to generate cellular energy?",
-     "answer": "Glucose, which is metabolized using oxygen."
+     "question": "What does a high signal-to-noise ratio indicate?",
+     "answer": "It means the true biological signal is much louder and clearer than the background interference."
     },
     {
-     "question": "What cellular activity consumes the largest share of a neuron's energy budget?",
-     "answer": "Pumping ions across cell membranes to maintain and restore electrical potentials."
+     "question": "Does turning up an amplifier improve the signal-to-noise ratio?",
+     "answer": "No, because it magnifies the background noise right along with the biological signal."
     },
     {
-     "question": "Why does a large organoid develop measurement complications in its center?",
-     "answer": "Because passive diffusion limits oxygen and nutrient penetration, creating a low-oxygen core that alters standard energy readings."
+     "question": "What is one common method used to reduce unwanted background frequencies?",
+     "answer": "Applying a digital bandpass filter to block frequencies outside the range of typical neural spikes."
     }
    ],
-   "exercise": "Design a simple mental or paper experiment: Imagine you have two identical organoids in separate dishes. One is resting quietly, and the other is receiving constant electrical stimulation to fire spikes rapidly. Based on what you learned about ion pumping, predict whether the stimulated organoid will consume more or less oxygen, and explain why.",
-   "summary": "Biological computing relies on cellular respiration, primarily driven by glucose and oxygen consumption to fuel ion transport. Measuring this energy is difficult due to sensor interference and diffusion limits in three-dimensional tissue structures.",
-   "next_lesson": "Day 26: Nutrient diffusion limits and waste removal in 3D neural cultures.",
+   "exercise": "Review a sample recording trace from an open-source neural data repository. Identify three distinct voltage peaks that stand out clearly from the baseline fuzz, and estimate how many times taller those peaks are compared to the average background static.",
+   "summary": "Separating true neural signals from background electrical static is vital for accurate organoid research. By understanding sources of interference and utilizing proper filtering, scientists can ensure they are analyzing genuine cellular activity rather than equipment noise.",
+   "next_lesson": "Day 27: Artifact removal techniques in multi-channel electrophysiology.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how raw brain signals are translated into directional on-screen cursor movements in a real-time BCI setup.",
-   "why_it_matters": "Moving a computer cursor bridges abstract neural intent with physical digital actions, enabling everyday tasks like browsing the web or typing without a physical mouse.",
+   "objective": "Understand how speech neuroprostheses work by looking closely at what the computer actually decodes from brain activity during attempted talking.",
+   "why_it_matters": "While cursor movements or spellboards rely on deliberate clicks or imagined physical actions, speech decoders must translate high-speed, complex neural commands meant to move the lips, tongue, jaw, and vocal cords into readable words.",
    "prerequisites": [
-    "Basic knowledge of sensorimotor rhythms and motor imagery",
-    "Understanding of real-time software feedback loops"
+    "Basic familiarity with how brain signals are recorded from the surface of the cortex or deeper layers.",
+    "Understanding that different parts of the brain control different bodily functions, including speech production."
    ],
-   "simple_explanation": "Imagine pointing a laser pointer by thinking about moving your left or right hand. A cursor control system acts like a translator: it listens to specific brainwave frequencies, measures how strong they are, and converts those numbers into up, down, left, or right steps on a computer screen every fraction of a second.",
+   "simple_explanation": "When you try to speak, your brain sends electrical instructions to your vocal tract muscles. Speech neuroprostheses place tiny sensors over the brain regions that control these muscles. Instead of translating whole thoughts directly, the system listens to the patterns of brain activity associated with moving your mouth and throat, then uses a computer model to guess which sounds or words you are trying to make.",
    "step_by_step": [
-    "Signal capture: Brain waves are recorded continuously as the user attempts or imagines a physical movement.",
-    "Feature translation: The software calculates signal power in specific frequency bands (like mu or beta rhythms) to gauge intensity.",
-    "Mapping: The calculated power values are mapped directly to velocity or position coordinates of the on-screen cursor.",
-    "Visual loop: The user watches the cursor move and adjusts their mental focus to correct its path toward a target."
+    "The user attempts to speak a word or sentence out loud or silently without moving their physical vocal cords.",
+    "Sensors on or inside the brain capture local electrical signals from the motor areas responsible for speech articulation.",
+    "A computer algorithm filters these signals to extract features that match specific mouth shapes, consonant sounds, or vowel sounds.",
+    "A language model helps stitch those decoded phonetic sounds into proper words and sentences, correcting for unlikely combinations."
    ],
-   "technical_depth": "In continuous cursor control, decoders typically use spatial filters like Common Spatial Patterns (CSP) to isolate relevant brain channels, followed by regression or linear discriminant algorithms. These algorithms convert rolling windows of neural feature vectors into continuous 2D velocity vectors. The update rate must be high (e.g., 10 to 60 updates per second) to ensure smooth human-in-the-loop tracking, while smoothing filters are applied to prevent erratic jumping caused by instantaneous neural noise.",
+   "technical_depth": "Modern speech decoders typically target the ventral sensorimotor cortex, which controls the lips, tongue, larynx, and jaw. Research explores decoding two distinct levels: acoustic features (synthesizing the actual sound of a voice) and text features (translating neural firing directly into written words via phonemes). Recurrent neural networks and transformer models are heavily relied upon to map high-dimensional neural spike trains or local field potentials to language outputs, using language models as priors to resolve ambiguous neural patterns.",
    "misconceptions": [
-    "Believing the computer reads exact thoughts like 'move left 5 pixels' rather than measuring general shifts in brain wave intensity.",
-    "Assuming cursor control is entirely automatic without requiring continuous user concentration and micro-adjustments."
+    "Myth: The BCI reads your internal thoughts or inner monologue completely. Reality: It decodes the motor commands sent to the vocal tract when you try to speak, not abstract concepts or unvoiced inner dialogue.",
+    "Myth: The system outputs words instantly and perfectly on the first try. Reality: It relies on probabilistic guessing and language models to piece together sounds, meaning errors can still happen."
    ],
    "knowledge_check": [
     {
-     "question": "What does a BCI cursor control system typically translate neural signals into?",
-     "answer": "Directional velocity or position coordinates on a screen."
+     "question": "What primary part of the brain do speech neuroprostheses usually target?",
+     "answer": "The motor areas, specifically the ventral sensorimotor cortex that controls the vocal tract and articulators."
     },
     {
-     "question": "Why is a high update rate important for real-time cursor movement?",
-     "answer": "To ensure smooth visual tracking and allow the user to make rapid, corrective adjustments."
+     "question": "Do speech decoders read raw thoughts or physical speech commands?",
+     "answer": "They decode the motor commands meant to control the muscles of speech production like the tongue, lips, and jaw."
     },
     {
-     "question": "What is the role of smoothing filters in cursor translation?",
-     "answer": "They prevent erratic jumping caused by sudden spikes in neural noise."
+     "question": "Why is a language model often paired with a speech neural decoder?",
+     "answer": "To help translate ambiguous neural sound patterns into correct, coherent words and sentences."
     }
    ],
-   "exercise": "Draw a flowchart mapping a user's imagined hand movement from raw electrode recording all the way to a pixel shift on a computer monitor, labeling each intermediate step.",
-   "summary": "Cursor control transforms continuous neural power measurements into smooth, real-time directional commands, relying on fast update loops and precise signal mapping to maintain user command.",
-   "next_lesson": "Day 26: Evaluating spatial accuracy, path efficiency, and information transfer rate in BCI cursor tasks.",
+   "exercise": "Imagine you are designing a simple speech decoder vocabulary of four words: 'yes', 'no', 'water', 'stop'. List two different physical movements of your mouth required to make these words, and note how confusing similar mouth shapes might pose a challenge for a computer algorithm.",
+   "summary": "Speech neuroprostheses decode the brain's motor commands for the vocal tract rather than abstract thoughts, turning neural patterns into phonemes, words, or synthesized speech with the help of language models.",
+   "next_lesson": "Day 27: Signal processing steps for isolating phonetic and word-level features from neural recordings.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Microcontroller peripherals: GPIO, timers, PWM and interrupts",
-   "explanation": "A microcontroller acts as the brain of your embedded system or robot, but it relies on hardware peripherals to interact with the outside world. GPIO (General Purpose Input/Output) lets you read buttons or blink LEDs. Timers track internal time accurately without blocking your main code. PWM (Pulse Width Modulation) varies the average power delivered to devices like DC motors by rapidly switching a signal on and off. Interrupts allow the processor to pause its current task instantly when an external event happens, such as a sensor detecting an obstacle or a BCI signal arriving, rather than constantly wasting CPU cycles checking.",
-   "practical_example": "Imagine building a line-following robot. You use GPIO pins to read infrared floor sensors, PWM to control the speed of the left and right wheel motors independently, and an external interrupt pin tied to a bumper switch so the robot stops immediately if it hits a wall, without waiting for the main loop to finish.",
-   "exercise": "Write out a short checklist of which peripheral you would choose for three common tasks: 1) Turning a status LED on or off, 2) Dimming a servo motor smoothly, 3) Detecting a sudden button press without polling in a tight loop.",
-   "model_answer": "1) GPIO for turning the status LED on or off. 2) PWM for dimming the servo motor smoothly. 3) An external interrupt for detecting a sudden button press without polling.",
-   "why_it_works": "It maps specific hardware features to their exact functional use cases, which is a standard conceptual question asked in entry-level embedded and robotics internship interviews.",
-   "improvement_tip": "Do not just memorize definitions; always connect each peripheral to a real problem it solves, like saving battery power or reacting faster to sensor events.",
+   "topic": "UART, I2C and SPI: choose the right interface",
+   "explanation": "Microcontrollers need to talk with external chips like sensors, displays, or motor drivers. Different communication protocols suit different tasks. UART uses two wires and sends data one bit after another, making it great for simple debugging or connecting a Bluetooth module. I2C uses two shared wires with multiple devices, ideal for slow sensors like temperature or compass modules. SPI uses more wires but transfers data very quickly, perfect for displays or high-speed data loggers.",
+   "practical_example": "Imagine you are building a mobile robot that needs a compass sensor, an OLED screen for status updates, and a wireless debugging module. You connect the compass via I2C to save pins, the screen via SPI for fast graphics refresh, and the debug module via UART.",
+   "exercise": "You are designing an embedded system board that includes a real-time clock chip, a fast camera module, and a GPS module. Match each component to either UART, I2C, or SPI based on speed and wiring needs.",
+   "model_answer": "Connect the real-time clock to I2C because it only needs to update slow time data and saves pins. Connect the camera module to SPI because video or image data requires high transfer speeds. Connect the GPS module to UART since it streams text-based coordinate data asynchronously.",
+   "why_it_works": "It maps the hardware constraints of speed, pin count, and device count directly to the strengths of each communication protocol without guessing.",
+   "improvement_tip": "Always check the maximum clock speed and voltage levels of your peripheral chips before wiring them to your microcontroller to avoid hardware damage.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Write an honest headline focused on embedded systems and robotics",
-   "explanation": "Your LinkedIn headline sits right under your name and is one of the first things recruiters see. For an engineering student targeting internships in India, a weak headline says something generic like 'Engineering Student | Tech Enthusiast'. An honest and effective headline tells recruiters exactly what you build, what tools you use, and your current academic status without using exaggerated buzzwords.",
-   "practical_example": "Instead of writing 'Robotics Expert and BCI Visionary', an honest student headline looks like: 'Electronics Engineering Undergraduate | Building STM32-based mobile robots and EEG signal filters | Seeking Embedded Systems Internships'.",
-   "exercise": "Draft your own 3-part LinkedIn headline by combining: 1) Your current branch and college year, 2) Two specific hardware or software tools you genuinely use in lab or personal projects (e.g., Arduino, ESP32, ROS, C++), and 3) Your active goal (seeking an embedded systems or robotics internship).",
-   "model_answer": "B.Tech ECE Student | Working on ATmega microcontrollers, motor drivers, and ROS navigation | Looking for Embedded Systems Internships",
-   "why_it_works": "It immediately lets hiring managers know your education level, your hands-on technical domain, and your availability for internships, making it easy for them to assess your fit within seconds.",
-   "improvement_tip": "Avoid words like 'guru', 'ninja', or 'expert'. Stick to nouns and verbs that describe your actual coursework and tangible project domains.",
+   "topic": "Draft an About section with evidence rather than generic claims",
+   "explanation": "Your LinkedIn About section is where you tell your personal engineering story. Beginners often use vague, empty phrases like 'passionate about robotics' or 'hardworking embedded enthusiast.' Instead, recruiters want proof. You show evidence by pairing your interests with the specific tools, lab work, or open-source projects you have actually built.",
+   "practical_example": "Instead of writing: 'Passionate BCI and robotics student eager to build the future of smart machines,' write: 'I am a final-year engineering student building foundational projects in embedded systems and brain-computer interfaces. In my college lab, I programmed an ESP32 microcontroller to parse sensor data and built a basic EEG signal filter using Python.'",
+   "exercise": "Draft a three-sentence About section for your LinkedIn profile. Sentence one states your current academic focus in robotics, BCI, or embedded systems. Sentence two names two specific hardware tools or programming languages you used in a real class or project. Sentence three points the reader to your projects section or GitHub portfolio for proof.",
+   "model_answer": "I am an engineering student in India focusing on embedded systems and robotics hardware. I have hands-on practice writing C code for ARM Cortex-M microcontrollers and testing sensor integration on custom breadboard circuits. You can check my featured section below to view the circuit diagrams and code for my latest line-following robot project.",
+   "why_it_works": "It replaces hollow adjectives with verifiable technical nouns like 'C code,' 'ARM Cortex-M,' and 'circuit diagrams,' giving recruiters immediate context about your actual skill level.",
+   "improvement_tip": "Read your draft out loud and cross out any word that sounds like a marketing slogan instead of an engineering fact.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world (Kagan 2022)",
-   "focus": "Exploring how lab-grown human and mouse brain cells connected to a computer can learn to play a simple tennis-like video game.",
-   "explanation": "Researchers hooked up living brain cells to a computer setup that acted like a basic game of Pong. They sent electrical signals to the cells to show where the virtual ball was, and the cells learned to move a paddle to hit the ball back. The study suggests that living brain tissue can adapt its electrical activity based on feedback from a digital environment.",
-   "limits": "The provided metadata did not include an abstract, so this summary relies on general knowledge of the published study. Lab cells showing basic adaptation is a far cry from true emotional feelings or human-like consciousness.",
-   "check": "1. Did lab cells actually play a video game? Yes, they responded to electrical signals to move a paddle in a simple simulation. 2. Does this mean the cells are conscious? No, it just shows basic biological learning and adaptation. 3. Is this technology ready for everyday use? No, it is still very early lab-stage research.",
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
+   "focus": "Using tiny lab-grown human brain tissues, called brain organoids, to create a new type of biological computing.",
+   "explanation": "Traditional computers are hitting limits, while the human brain processes information with extreme energy efficiency. Researchers want to build brain organoids that can learn, remember, and process data like a biological computer using specialized sensors and electrical interfaces.",
+   "limits": "Brain organoids are still very simple compared to a real human brain, and scientists are only at the beginning stages of figuring out how to train them and connect them to computers safely and ethically.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.1016/j.neuron.2022.09.001",
-   "doi_link": "https://doi.org/10.1016/j.neuron.2022.09.001",
-   "day": "5 of 5",
-   "access_level": "Metadata only Verify against the DOI link."
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "1 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Neuronal ensemble control of prosthetic devices by a human with tetraplegia",
-   "focus": "Using brain signals from a human with paralysis to control external devices like a computer cursor.",
-   "explanation": "This research is part of the early human trials for Brain-Computer Interfaces (BCIs). A small sensor is placed on the brain's surface to pick up the electrical activity of groups of neurons. The person then learns to use their thoughts to move things on a screen, which could eventually help people with severe paralysis interact with the world independently.",
-   "limits": "The original abstract text was missing from the metadata provided, so this explanation relies on general scientific knowledge of the referenced study. Human clinical trials are small, and long-term safety and stability are still being studied.",
-   "check": "1. What is the main goal of this study? 2. How are brain signals picked up? 3. Who is the target group for this technology?",
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Decoding attempted speech directly from brain activity into text to help paralyzed individuals communicate faster and more accurately.",
+   "explanation": "Past technologies struggled to turn brain signals into large amounts of clear text without making many mistakes. This research exists to test a new method using high-resolution brain recordings to greatly improve both the speed and vocabulary size of computerized speech tools.",
+   "limits": "This is day 1 of the paper review, focusing strictly on the motivation behind the study as described in the provided abstract.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.1038/nature04970",
-   "doi_link": "https://doi.org/10.1038/nature04970",
-   "day": "5 of 5",
-   "access_level": "Metadata only Verify against the DOI link."
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "1 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "project_name": "moveit2",
-   "day": "1 of 3",
-   "phase": "Understand the project",
-   "summary": "MoveIt 2 is a popular open-source software platform used for robotic arm motion planning, manipulation, and testing, built specifically for the Robot Operating System 2 (ROS 2). It is written mostly in C++ and managed actively under a BSD-3-Clause license.",
-   "key_features": [
-    "Motion planning framework tailored for ROS 2",
-    "Used for building commercial robotic apps, prototyping, and benchmarking",
-    "Supports multiple ROS 2 distributions like Rolling, Jazzy, and Humble"
-   ],
-   "challenge": "Find the section in the project README that explains the branch policy and identify which branch is currently used for active development.",
-   "knowledge_check": "What primary programming language is used to build MoveIt 2 according to the repository metadata?",
+   "day": "2 of 3",
+   "topic": "How it works",
+   "project": "moveit/moveit2",
+   "explanation": "MoveIt 2 operates as a motion planning framework built specifically for the Robot Operating System 2 (ROS 2). Based on the repository details and branch policies, the project organizes its development around active ROS distributions. The main branch handles active, bleeding-edge development and breaking changes, while stable release branches like humble and jazzy focus exclusively on backporting bug fixes without introducing breaking changes. The framework relies on continuous integration checks for formatting and testing across these supported versions. Developers can install the platform using pre-compiled binaries or by building it from source code.",
+   "challenge": "Review the branch policy table in the documentation and identify which branch receives rolling updates versus the ones dedicated to stable, single-distro releases.",
+   "knowledge_check": "True or false: Stable release branches in this repository accept breaking changes and new feature overhauls.",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "moveit/moveit2",
@@ -192,49 +193,22 @@
   "jobs": {
    "items": [
     {
-     "title": "Robotics Operator - Working Student (20hrs / week)",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Berlin Office",
-     "published": "2026-12-25",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
-     "company": "Sensmore"
-    },
-    {
-     "title": "Softwareentwickler Embedded Systems (m/w/d)",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Dresden",
-     "published": "2026-12-25",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-76154",
-     "company": "MY Humancapital GmbH"
-    },
-    {
-     "title": "Runtime Systems Engineer [M/F/D]",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Dresden",
-     "published": "2026-12-25",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/smarobix/runtime-systems-engineer-dresden-398390",
-     "company": "SMAROBIX"
-    },
-    {
-     "title": "Embedded Software Engineer - Cybersecurity",
+     "title": "Robotics Operations Specialist",
      "type": "vacancy listing (availability not independently verified)",
      "location": "Paris",
-     "published": "2026-12-25",
+     "published": "2026-12-26",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
-     "company": "Signal Processing Engineer (RF Processing & Analytics)"
+     "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/robotics-operations-specialist-paris-207797",
+     "company": "Mistral.ai"
     },
     {
-     "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+     "title": "Mechanical Systems Engineer - Landing Gear (all genders)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Munich",
-     "published": "2026-12-25",
+     "location": "Munich HQ",
+     "published": "2026-12-26",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-177472",
-     "company": "MY Humancapital GmbH"
+     "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957",
+     "company": "v\u00e6ridion"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
