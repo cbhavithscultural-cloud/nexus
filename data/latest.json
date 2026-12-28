@@ -1,162 +1,161 @@
 {
  "v": 2,
- "date": "2026-12-27",
- "generated_at": "2026-12-27T07:13:09.008199+05:30",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T05:40:10.781106+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
   "news": "failed (kept previous): no new items found in the robotics feeds",
-  "jobs": "ok (reused from today's successful run)"
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how to evaluate and improve the signal-to-noise ratio when listening to electrical activity in living neural tissues.",
-   "why_it_matters": "Brain cells generate very tiny electrical pulses. If background interference is too loud, meaningful biological messages get lost, preventing accurate analysis of organoid function.",
+   "objective": "Understand how raw electrical signals from brain organoid recordings are cleaned, formatted, and standardized before computer analysis.",
+   "why_it_matters": "Raw recordings from neural tissues are messy and full of irrelevant background shifts. Preprocessing turns this chaotic raw data into a clean, organized format that computers can reliably process to study organoid activity.",
    "prerequisites": [
-    "Basic knowledge of how neurons produce electrical spikes",
-    "Familiarity with multi-electrode arrays used to record brain tissue"
+    "Basic familiarity with electrical signals and recording electrodes",
+    "Understanding that brain organoids produce tiny voltage changes over time"
    ],
-   "simple_explanation": "Imagine trying to hear a whisper at a noisy concert. The whisper is your signal, and the crowd is the noise. In organoid recordings, the signal is the tiny electrical burst from a brain cell, while the noise is unwanted electrical static from the equipment or thermal movement. A high signal-to-noise ratio means the true biological voice is crystal clear above the background hum.",
+   "simple_explanation": "Imagine recording a live band with a microphone that picks up heavy wind and footsteps. Before you can study the music, you need to clear away the unwanted background noise and line up the beats. Data preprocessing does the exact same thing for brain organoid recordings, taking raw electrical chaos and organizing it into neat, usable chunks of information.",
    "step_by_step": [
-    "Identify the source of the biological signal: the voltage change produced when a neuron fires an action potential.",
-    "Measure the background interference, which comes from thermal friction in wires, nearby electronics, and movement in the recording solution.",
-    "Compare the amplitude (height) of the cell's spike to the average height of the background fuzz.",
-    "Apply filtering techniques to remove steady background frequencies while keeping the fast shape of the neural spike intact."
+    "Step 1: Ingestion of raw continuous voltage data recorded from multiple electrode channels over time.",
+    "Step 2: Alignment and synchronization of timelines across all recording channels so time-stamps match perfectly.",
+    "Step 3: Baseline correction to center wandering electrical signals around a stable zero-voltage line.",
+    "Step 4: Segmentation of continuous data into discrete time windows or event epochs for focused computer analysis."
    ],
-   "technical_depth": "Signal-to-noise ratio is typically expressed in decibels, calculated using the power of the signal divided by the power of the noise. In extracellular recordings, signals often range from 10 to 100 microvolts, whereas thermal and electronic noise can easily reach 5 to 20 microvolts. To improve this ratio, researchers rely on high-quality preamplifiers, grounding shields to block external electromagnetic fields, and digital bandpass filters that isolate frequencies characteristic of cellular action potentials, usually between 300 hertz and 3000 hertz.",
+   "technical_depth": "Neural activity data is typically captured as multi-channel time-series arrays sampled at high frequencies (often between 10 to 30 kilohertz). Preprocessing pipelines apply mathematical transforms\u2014such as high-pass and low-pass filtering, downsampling to reduce file size without losing critical features, and normalization\u2014to prepare the matrix for feature extraction and spike sorting algorithms.",
    "misconceptions": [
-    {
-     "myth": "Amplifying the recording makes the signal clearer.",
-     "fact": "Amplification turns up both the signal and the noise equally, leaving the ratio unchanged."
-    },
-    {
-     "myth": "All background fluctuations inside the culture are just random electrical noise.",
-     "fact": "Some background variation is actually uncoordinated, low-level chatter from thousands of distant cells rather than equipment static."
-    }
+    "Misconception: Preprocessing is just passive file conversion. Reality: It actively shapes the data and choice of cleaning steps can fundamentally alter what patterns the computer detects.",
+    "Misconception: A single universal preprocessing setting works for all organoid types. Reality: Different sensor types and tissue ages require customized data preparation pipelines."
    ],
    "knowledge_check": [
     {
-     "question": "What does a high signal-to-noise ratio indicate?",
-     "answer": "It means the true biological signal is much louder and clearer than the background interference."
+     "question": "What is the primary goal of data preprocessing in neural recordings?",
+     "answer": "To clean, standardize, and format raw electrical data so it can be accurately analyzed by computational tools."
     },
     {
-     "question": "Does turning up an amplifier improve the signal-to-noise ratio?",
-     "answer": "No, because it magnifies the background noise right along with the biological signal."
+     "question": "Why is temporal alignment important across multiple recording channels?",
+     "answer": "It ensures that events happening at the exact same moment across different electrodes share matching time-stamps."
     },
     {
-     "question": "What is one common method used to reduce unwanted background frequencies?",
-     "answer": "Applying a digital bandpass filter to block frequencies outside the range of typical neural spikes."
+     "question": "What happens if a preprocessing filter is set incorrectly?",
+     "answer": "It can accidentally erase real biological signals or distort the true timing of neural events."
     }
    ],
-   "exercise": "Review a sample recording trace from an open-source neural data repository. Identify three distinct voltage peaks that stand out clearly from the baseline fuzz, and estimate how many times taller those peaks are compared to the average background static.",
-   "summary": "Separating true neural signals from background electrical static is vital for accurate organoid research. By understanding sources of interference and utilizing proper filtering, scientists can ensure they are analyzing genuine cellular activity rather than equipment noise.",
-   "next_lesson": "Day 27: Artifact removal techniques in multi-channel electrophysiology.",
+   "exercise": "Take a simulated table of 100 consecutive voltage measurements from an electrode. Manually subtract a constant baseline offset of 5 millivolts from each reading to center your data, and write down the newly adjusted sequence.",
+   "summary": "Data preprocessing transforms raw, unorganized multi-channel electrical recordings into a clean, standardized format through timeline synchronization, baseline correction, and structured segmentation.",
+   "next_lesson": "Day 28: Feature extraction methods for identifying neural firing patterns.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand how speech neuroprostheses work by looking closely at what the computer actually decodes from brain activity during attempted talking.",
-   "why_it_matters": "While cursor movements or spellboards rely on deliberate clicks or imagined physical actions, speech decoders must translate high-speed, complex neural commands meant to move the lips, tongue, jaw, and vocal cords into readable words.",
+   "objective": "Understand the core architecture and fundamental safety mechanisms required when connecting a brain-computer interface to a physical robotic arm.",
+   "why_it_matters": "Moving a robotic arm from a computer screen into the physical world introduces real-world safety hazards. Knowing how architecture and fail-safes protect users is essential for developing reliable assistive hardware.",
    "prerequisites": [
-    "Basic familiarity with how brain signals are recorded from the surface of the cortex or deeper layers.",
-    "Understanding that different parts of the brain control different bodily functions, including speech production."
+    "Basic familiarity with continuous cursor control loops from previous lessons.",
+    "Understanding of how neural signals are translated into directional software commands."
    ],
-   "simple_explanation": "When you try to speak, your brain sends electrical instructions to your vocal tract muscles. Speech neuroprostheses place tiny sensors over the brain regions that control these muscles. Instead of translating whole thoughts directly, the system listens to the patterns of brain activity associated with moving your mouth and throat, then uses a computer model to guess which sounds or words you are trying to make.",
+   "simple_explanation": "Controlling a physical robotic arm means translating brain signals into movement instructions like reach, open, or close. Because a physical arm can knock over objects or cause injury, the system needs strict safety boundaries, including automatic stops and confirmation steps before the arm moves.",
    "step_by_step": [
-    "The user attempts to speak a word or sentence out loud or silently without moving their physical vocal cords.",
-    "Sensors on or inside the brain capture local electrical signals from the motor areas responsible for speech articulation.",
-    "A computer algorithm filters these signals to extract features that match specific mouth shapes, consonant sounds, or vowel sounds.",
-    "A language model helps stitch those decoded phonetic sounds into proper words and sentences, correcting for unlikely combinations."
+    "Neural Intent Capture: The user imagines moving their limb, and brain signals are recorded and processed by the BCI decoder.",
+    "Command Translation: The decoder turns those neural patterns into spatial coordinates or specific joint movements for the robot.",
+    "Safety Interlock Check: A middle layer of software and hardware reviews the command to ensure it stays within safe operating limits.",
+    "Execution and Feedback: The robotic arm moves, and the user watches the movement to adjust their next mental command."
    ],
-   "technical_depth": "Modern speech decoders typically target the ventral sensorimotor cortex, which controls the lips, tongue, larynx, and jaw. Research explores decoding two distinct levels: acoustic features (synthesizing the actual sound of a voice) and text features (translating neural firing directly into written words via phonemes). Recurrent neural networks and transformer models are heavily relied upon to map high-dimensional neural spike trains or local field potentials to language outputs, using language models as priors to resolve ambiguous neural patterns.",
+   "technical_depth": "Robotic arm BCI architecture relies on hierarchical control to reduce the user's cognitive load. Instead of requiring the brain to manually control every single joint motor in real time (low-level control), shared autonomy is often used. Shared autonomy combines user intent (like pointing toward a cup) with autonomous robotic assistance (like calculating the exact grip adjustments to pick it up). Safety systems utilize hardware emergency stops, speed limits, and workspace boundary restrictions.",
    "misconceptions": [
-    "Myth: The BCI reads your internal thoughts or inner monologue completely. Reality: It decodes the motor commands sent to the vocal tract when you try to speak, not abstract concepts or unvoiced inner dialogue.",
-    "Myth: The system outputs words instantly and perfectly on the first try. Reality: It relies on probabilistic guessing and language models to piece together sounds, meaning errors can still happen."
+    {
+     "myth": "The brain directly controls every motor in the robotic arm just like a biological limb.",
+     "fact": "Most systems use shared autonomy, where the BCI interprets high-level goals and the robot's onboard computer handles the complex physics of moving the joints."
+    }
    ],
    "knowledge_check": [
     {
-     "question": "What primary part of the brain do speech neuroprostheses usually target?",
-     "answer": "The motor areas, specifically the ventral sensorimotor cortex that controls the vocal tract and articulators."
+     "question": "Why is safety architecture more critical for robotic arms than for computer screen cursors?",
+     "answer": "Physical robotic arms interact with the physical world, meaning an errant movement can cause property damage or bodily injury."
     },
     {
-     "question": "Do speech decoders read raw thoughts or physical speech commands?",
-     "answer": "They decode the motor commands meant to control the muscles of speech production like the tongue, lips, and jaw."
+     "question": "What is shared autonomy in the context of robotic BCI control?",
+     "answer": "A division of labor where the user supplies the high-level intent and the robotic system's computer handles detailed execution and physical safety checks."
     },
     {
-     "question": "Why is a language model often paired with a speech neural decoder?",
-     "answer": "To help translate ambiguous neural sound patterns into correct, coherent words and sentences."
+     "question": "Name one common safety mechanism used in robotic BCI architectures.",
+     "answer": "Workspace boundary restrictions or hardware emergency stop switches."
     }
    ],
-   "exercise": "Imagine you are designing a simple speech decoder vocabulary of four words: 'yes', 'no', 'water', 'stop'. List two different physical movements of your mouth required to make these words, and note how confusing similar mouth shapes might pose a challenge for a computer algorithm.",
-   "summary": "Speech neuroprostheses decode the brain's motor commands for the vocal tract rather than abstract thoughts, turning neural patterns into phonemes, words, or synthesized speech with the help of language models.",
-   "next_lesson": "Day 27: Signal processing steps for isolating phonetic and word-level features from neural recordings.",
+   "exercise": "Sketch a simple flowchart showing the path of a neural signal from a user thinking about moving a robotic hand forward, through a safety interlock layer, to the final motor action.",
+   "summary": "Controlling a robotic arm requires robust architecture that pairs neural decoding with automated safety checks and shared autonomy to ensure safe, reliable physical movement.",
+   "next_lesson": "Day 28: Translating multi-dimensional neural data into degrees of freedom for advanced robotic control.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "UART, I2C and SPI: choose the right interface",
-   "explanation": "Microcontrollers need to talk with external chips like sensors, displays, or motor drivers. Different communication protocols suit different tasks. UART uses two wires and sends data one bit after another, making it great for simple debugging or connecting a Bluetooth module. I2C uses two shared wires with multiple devices, ideal for slow sensors like temperature or compass modules. SPI uses more wires but transfers data very quickly, perfect for displays or high-speed data loggers.",
-   "practical_example": "Imagine you are building a mobile robot that needs a compass sensor, an OLED screen for status updates, and a wireless debugging module. You connect the compass via I2C to save pins, the screen via SPI for fast graphics refresh, and the debug module via UART.",
-   "exercise": "You are designing an embedded system board that includes a real-time clock chip, a fast camera module, and a GPS module. Match each component to either UART, I2C, or SPI based on speed and wiring needs.",
-   "model_answer": "Connect the real-time clock to I2C because it only needs to update slow time data and saves pins. Connect the camera module to SPI because video or image data requires high transfer speeds. Connect the GPS module to UART since it streams text-based coordinate data asynchronously.",
-   "why_it_works": "It maps the hardware constraints of speed, pin count, and device count directly to the strengths of each communication protocol without guessing.",
-   "improvement_tip": "Always check the maximum clock speed and voltage levels of your peripheral chips before wiring them to your microcontroller to avoid hardware damage.",
+   "topic": "Explain sensor calibration and measurement error",
+   "explanation": "Sensors in robotics, embedded systems, and brain-computer interfaces (BCIs) rarely report the exact physical truth. Real-world measurements suffer from errors. Systematic errors, like a constant offset where a sensor reads 2 degrees even at absolute zero, can be mathematically corrected through calibration. Random noise fluctuates unpredictably around the true value. Calibration means comparing your sensor's reading against a known, trusted reference standard and applying a correction formula, typically a linear equation like slope and intercept, so your code gets accurate physical units.",
+   "practical_example": "Imagine you are building a differential drive mobile robot for an internship project in India, and it uses an MPU6050 gyroscope to track heading. When the robot is sitting perfectly still on your lab desk, the gyro output should read zero degrees per second. Instead, it reads 1.5 degrees per second. That constant offset is a bias error. By recording the stationary output over a few seconds, calculating the average, and subtracting that value from every future reading in your firmware, you have successfully calibrated out the bias.",
+   "exercise": "Write a short pseudocode or mental logic for a function that takes a raw accelerometer reading, subtracts a measured zero-g offset value, and multiplies the result by a scaling factor to convert counts into meters per second squared.",
+   "model_answer": "float calibrated_acceleration(int raw_adc_value) { float zero_g_offset = 512.0; float scale_factor = 0.0098; return (raw_adc_value - zero_g_offset) * scale_factor; }",
+   "why_it_works": "This answer translates basic linear calibration math into an easy-to-read function that an interviewer can quickly scan. It demonstrates that you understand how raw sensor counts become useful engineering units.",
+   "improvement_tip": "Avoid stating that calibration fixes every single problem; remember to mention that random noise still requires filtering, like a moving average or complementary filter, on top of basic calibration.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Draft an About section with evidence rather than generic claims",
-   "explanation": "Your LinkedIn About section is where you tell your personal engineering story. Beginners often use vague, empty phrases like 'passionate about robotics' or 'hardworking embedded enthusiast.' Instead, recruiters want proof. You show evidence by pairing your interests with the specific tools, lab work, or open-source projects you have actually built.",
-   "practical_example": "Instead of writing: 'Passionate BCI and robotics student eager to build the future of smart machines,' write: 'I am a final-year engineering student building foundational projects in embedded systems and brain-computer interfaces. In my college lab, I programmed an ESP32 microcontroller to parse sensor data and built a basic EEG signal filter using Python.'",
-   "exercise": "Draft a three-sentence About section for your LinkedIn profile. Sentence one states your current academic focus in robotics, BCI, or embedded systems. Sentence two names two specific hardware tools or programming languages you used in a real class or project. Sentence three points the reader to your projects section or GitHub portfolio for proof.",
-   "model_answer": "I am an engineering student in India focusing on embedded systems and robotics hardware. I have hands-on practice writing C code for ARM Cortex-M microcontrollers and testing sensor integration on custom breadboard circuits. You can check my featured section below to view the circuit diagrams and code for my latest line-following robot project.",
-   "why_it_works": "It replaces hollow adjectives with verifiable technical nouns like 'C code,' 'ARM Cortex-M,' and 'circuit diagrams,' giving recruiters immediate context about your actual skill level.",
-   "improvement_tip": "Read your draft out loud and cross out any word that sounds like a marketing slogan instead of an engineering fact.",
+   "topic": "Describe a robotics project using problem, design, test and result",
+   "explanation": "When putting a robotics or embedded systems project on LinkedIn, recruiters want a clear structure rather than a wall of code or a vague summary. Using a four-step framework\u2014Problem, Design, Test, and Result\u2014makes your hands-on engineering work easy to read and understand.",
+   "practical_example": "Instead of saying 'I made a line follower robot,' structure it clearly: Problem: The robot lost track on sharp turns due to slow sensor polling. Design: Used an Arduino Nano with custom interrupt-driven infrared sensor reading. Test: Ran 20 timed trials on a mock track and recorded sensor delay using the serial monitor. Result: Successfully improved lap stability and reduced off-track errors by using hardware interrupts instead of delay loops.",
+   "exercise": "Take one of your college lab projects or a hobby build involving a microcontroller, sensor, or basic motor, and write down its Problem, Design, Test, and Result in two sentences each without guessing any statistics.",
+   "model_answer": "Problem: My obstacle-avoiding rover kept crashing into corners because the single ultrasonic sensor had a blind spot. Design: Mounted the sensor on a micro servo to sweep left and right before deciding a path. Test: Placed the rover in a cluttered room box maze and recorded obstacle detection rates. Result: The sweeping mechanism cleared blind spots and allowed the robot to navigate the test area without collisions.",
+   "why_it_works": "This structure proves to engineering hiring managers that you follow a logical, scientific engineering process from fixing a flaw to validating your hardware fix in the real world.",
+   "improvement_tip": "Keep your design choices focused on the physical hardware or code logic you personally implemented, rather than listing every standard component part number.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
-   "focus": "Using tiny lab-grown human brain tissues, called brain organoids, to create a new type of biological computing.",
-   "explanation": "Traditional computers are hitting limits, while the human brain processes information with extreme energy efficiency. Researchers want to build brain organoids that can learn, remember, and process data like a biological computer using specialized sensors and electrical interfaces.",
-   "limits": "Brain organoids are still very simple compared to a real human brain, and scientists are only at the beginning stages of figuring out how to train them and connect them to computers safely and ethically.",
+   "focus": "Research design and method",
+   "explanation": "The study outlines a multidisciplinary approach combining human stem cell-derived brain organoids with bioengineering tools. Methods include growing standardized 3D brain organoids with high cell density, using microfluidic systems for nutrient delivery, and applying 3D microelectrode arrays to record electrical activity and test learning capacity.",
+   "limits": "The text describes a proposed framework and technological methods rather than final experimental outcomes. Specific details on computational success rates are not provided in the abstract.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
    "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "Decoding attempted speech directly from brain activity into text to help paralyzed individuals communicate faster and more accurately.",
-   "explanation": "Past technologies struggled to turn brain signals into large amounts of clear text without making many mistakes. This research exists to test a new method using high-resolution brain recordings to greatly improve both the speed and vocabulary size of computerized speech tools.",
-   "limits": "This is day 1 of the paper review, focusing strictly on the motivation behind the study as described in the provided abstract.",
+   "focus": "Research design and method for translating brain activity into text.",
+   "explanation": "Tiny sensors are placed inside the brain to record electrical signals when a person with paralysis tries to speak. Computer programs then decode these signals to guess the words being attempted.",
+   "limits": "The provided abstract mentions the results and setup but does not detail every step of the experimental design, so exact procedural steps are based on general knowledge of such studies.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "day": "2 of 3",
-   "topic": "How it works",
-   "project": "moveit/moveit2",
-   "explanation": "MoveIt 2 operates as a motion planning framework built specifically for the Robot Operating System 2 (ROS 2). Based on the repository details and branch policies, the project organizes its development around active ROS distributions. The main branch handles active, bleeding-edge development and breaking changes, while stable release branches like humble and jazzy focus exclusively on backporting bug fixes without introducing breaking changes. The framework relies on continuous integration checks for formatting and testing across these supported versions. Developers can install the platform using pre-compiled binaries or by building it from source code.",
-   "challenge": "Review the branch policy table in the documentation and identify which branch receives rolling updates versus the ones dedicated to stable, single-distro releases.",
-   "knowledge_check": "True or false: Stable release branches in this repository accept breaking changes and new feature overhauls.",
+   "project_name": "moveit/moveit2",
+   "investigation_day": "3 of 3",
+   "focus": "Run it in simulation and engineering judgement",
+   "repository_summary": "MoveIt2 is an open-source software platform built for robot motion planning using ROS 2, written mainly in C++ and released under a BSD-3-Clause license.",
+   "simulation_and_testing_context": "Based on the project files, the team relies on automated continuous integration workflows like format checks and build tests, alongside code coverage tools to maintain quality across different ROS 2 distributions.",
+   "engineering_judgement": "Because this platform handles physical robot movements, engineers must test software in a simulated environment before deploying it to real hardware to prevent costly or dangerous mechanical failures.",
+   "small_challenge": "Identify the primary programming language used in this repository based on the provided metadata and state why it is commonly used for real-time robotics.",
+   "knowledge_check": "True or False: The README details that this framework is meant for ROS 1 instead of ROS 2.",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "moveit/moveit2",
     "html_url": "https://github.com/moveit/moveit2",
     "description": ":robot: MoveIt for ROS 2",
-    "pushed_at": "2026-12-25T10:49:40Z",
+    "pushed_at": "2026-12-27T15:50:30Z",
     "language": "C++",
     "archived": false,
     "license": "BSD-3-Clause"
-   }
+   },
+   "day": "3 of 3"
   },
   "news": {
    "items": [
@@ -193,22 +192,31 @@
   "jobs": {
    "items": [
     {
-     "title": "Robotics Operations Specialist",
+     "title": "Software Test Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Paris",
-     "published": "2026-12-26",
+     "location": "Remote job",
+     "published": "2026-12-27",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/robotics-operations-specialist-paris-207797",
-     "company": "Mistral.ai"
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
+     "company": "SwissPeak Partners GmbH"
     },
     {
-     "title": "Mechanical Systems Engineer - Landing Gear (all genders)",
+     "title": "IoT Embedded Systems Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Munich HQ",
-     "published": "2026-12-26",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2026-12-27",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957",
-     "company": "v\u00e6ridion"
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-202861",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Composite Design & Test Engineer (Isle of Wight, UK)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Cowes, Isle of Wight",
+     "published": "2026-12-27",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/gulfwindtechnology/composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
+     "company": "Gulfwindtechnology"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
