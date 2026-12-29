@@ -1,191 +1,221 @@
 {
  "v": 2,
- "date": "2026-12-28",
- "generated_at": "2026-12-28T07:44:24.809663+05:30",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T08:40:13.146695+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "failed (kept previous): no new items found in the robotics feeds",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how raw electrical signals from brain organoid recordings are cleaned, formatted, and standardized before computer analysis.",
-   "why_it_matters": "Raw recordings from neural tissues are messy and full of irrelevant background shifts. Preprocessing turns this chaotic raw data into a clean, organized format that computers can reliably process to study organoid activity.",
+   "objective": "Understand why finding a matching pattern in brain organoid electrical data does not automatically mean the tissue is thinking, learning, or solving problems.",
+   "why_it_matters": "As organoid researchers process massive amounts of electrical signals, it is very easy to mistake a random coincidence for a sign of true intelligence. Guarding against this keeps the field scientifically honest and prevents exaggerated claims.",
    "prerequisites": [
-    "Basic familiarity with electrical signals and recording electrodes",
-    "Understanding that brain organoids produce tiny voltage changes over time"
+    "Basic awareness that brain cells produce electrical spikes",
+    "Understanding that two events happening together do not always mean one caused the other"
    ],
-   "simple_explanation": "Imagine recording a live band with a microphone that picks up heavy wind and footsteps. Before you can study the music, you need to clear away the unwanted background noise and line up the beats. Data preprocessing does the exact same thing for brain organoid recordings, taking raw electrical chaos and organizing it into neat, usable chunks of information.",
+   "simple_explanation": "Imagine you see dark clouds outside and immediately grab an umbrella, and then it starts raining. You correctly linked the clouds to the rain. But what if you wore a lucky red hat and your favorite sports team won a game? The hat did not cause the win; it was just a coincidence. In organoid research, when cells change their firing patterns after receiving a signal, scientists must test carefully to prove the cells actually learned something, rather than just reacting randomly or shifting naturally over time.",
    "step_by_step": [
-    "Step 1: Ingestion of raw continuous voltage data recorded from multiple electrode channels over time.",
-    "Step 2: Alignment and synchronization of timelines across all recording channels so time-stamps match perfectly.",
-    "Step 3: Baseline correction to center wandering electrical signals around a stable zero-voltage line.",
-    "Step 4: Segmentation of continuous data into discrete time windows or event epochs for focused computer analysis."
+    "Observe a change: Notice that brain organoid electrical firing changes after a specific electrical pulse is delivered.",
+    "Form the assumption: A human observer might automatically think, 'The organoid learned the pattern of the pulse.'",
+    "Test for alternative explanations: Check if the cells were simply waking up, shifting due to temperature changes, or firing randomly by chance.",
+    "Perform a control test: Compare the exposed organoid against an unexposed control tissue to see if the exact same firing shift happens without the training signal."
    ],
-   "technical_depth": "Neural activity data is typically captured as multi-channel time-series arrays sampled at high frequencies (often between 10 to 30 kilohertz). Preprocessing pipelines apply mathematical transforms\u2014such as high-pass and low-pass filtering, downsampling to reduce file size without losing critical features, and normalization\u2014to prepare the matrix for feature extraction and spike sorting algorithms.",
+   "technical_depth": "In data analysis, a statistical correlation simply measures how strongly two variables move together. True learning, however, requires demonstrating persistent, adaptive functional changes driven specifically by prior experience rather than spontaneous baseline drift, metabolic shifts, or random stochastic firing. Without rigorous control comparisons and falsification testing, observed patterns remain unverified correlations.",
    "misconceptions": [
-    "Misconception: Preprocessing is just passive file conversion. Reality: It actively shapes the data and choice of cleaning steps can fundamentally alter what patterns the computer detects.",
-    "Misconception: A single universal preprocessing setting works for all organoid types. Reality: Different sensor types and tissue ages require customized data preparation pipelines."
+    "Misconception: If a computer algorithm finds a matching pattern in the neural data, the organoid must understand what it is doing.",
+    "Fact: Algorithms can find mathematical patterns in completely random noise, which does not mean the biological tissue processed meaning."
    ],
    "knowledge_check": [
     {
-     "question": "What is the primary goal of data preprocessing in neural recordings?",
-     "answer": "To clean, standardize, and format raw electrical data so it can be accurately analyzed by computational tools."
+     "question": "What does a statistical correlation actually measure?",
+     "answer": "How strongly two variables move or change together."
     },
     {
-     "question": "Why is temporal alignment important across multiple recording channels?",
-     "answer": "It ensures that events happening at the exact same moment across different electrodes share matching time-stamps."
+     "question": "Why is a correlation alone not enough to prove learning?",
+     "answer": "Because the relationship might be caused by a random coincidence, temperature changes, or background noise rather than genuine adaptation."
     },
     {
-     "question": "What happens if a preprocessing filter is set incorrectly?",
-     "answer": "It can accidentally erase real biological signals or distort the true timing of neural events."
+     "question": "What is the best way to rule out accidental coincidences in an experiment?",
+     "answer": "Use proper control groups that do not receive the training stimulus but undergo the exact same measuring conditions."
     }
    ],
-   "exercise": "Take a simulated table of 100 consecutive voltage measurements from an electrode. Manually subtract a constant baseline offset of 5 millivolts from each reading to center your data, and write down the newly adjusted sequence.",
-   "summary": "Data preprocessing transforms raw, unorganized multi-channel electrical recordings into a clean, standardized format through timeline synchronization, baseline correction, and structured segmentation.",
-   "next_lesson": "Day 28: Feature extraction methods for identifying neural firing patterns.",
+   "exercise": "Write down a brief scenario from daily life where two things happened at the same time by pure coincidence. Explain how you would test whether one actually caused the other.",
+   "summary": "Spotting an electrical pattern that matches an input signal is only a first step. Proving actual learning requires rigorous testing to rule out random chance, background noise, and natural cellular fluctuations.",
+   "next_lesson": "Day 29: Designing proper control experiments for biological neural networks.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand the core architecture and fundamental safety mechanisms required when connecting a brain-computer interface to a physical robotic arm.",
-   "why_it_matters": "Moving a robotic arm from a computer screen into the physical world introduces real-world safety hazards. Knowing how architecture and fail-safes protect users is essential for developing reliable assistive hardware.",
+   "objective": "Learn how shared control blends human brain-computer interface intent with smart robot automation to accomplish physical tasks smoothly.",
+   "why_it_matters": "Pure neural control for a robot can be exhausting and slow because users must manually manage every micro-adjustment. Shared control lets the human choose the overall goal while the robot handles the complicated, repetitive physical details automatically.",
    "prerequisites": [
-    "Basic familiarity with continuous cursor control loops from previous lessons.",
-    "Understanding of how neural signals are translated into directional software commands."
+    "Basic understanding of brain signal translation into directional commands",
+    "Familiarity with robotic movement constraints like joints and paths"
    ],
-   "simple_explanation": "Controlling a physical robotic arm means translating brain signals into movement instructions like reach, open, or close. Because a physical arm can knock over objects or cause injury, the system needs strict safety boundaries, including automatic stops and confirmation steps before the arm moves.",
+   "simple_explanation": "Imagine playing a video game where you steer a car, but the car has a built-in assistant that keeps you from crashing into walls. You provide the high-level steering wish, and the smart system handles the fine-tuned steering balance. Shared control in BCI works the same way: your brain says 'move toward that cup,' and the robotic arm calculates the exact angles needed to pick it up without spilling.",
    "step_by_step": [
-    "Neural Intent Capture: The user imagines moving their limb, and brain signals are recorded and processed by the BCI decoder.",
-    "Command Translation: The decoder turns those neural patterns into spatial coordinates or specific joint movements for the robot.",
-    "Safety Interlock Check: A middle layer of software and hardware reviews the command to ensure it stays within safe operating limits.",
-    "Execution and Feedback: The robotic arm moves, and the user watches the movement to adjust their next mental command."
+    "The user generates a mental intent, which the BCI translates into a broad directional command.",
+    "Sensors on the robot analyze the surrounding physical environment, such as obstacles or the exact location of a target object.",
+    "A blending algorithm merges the user's intent with the robot's automated safety and navigation rules.",
+    "The combined command executes physical movement, freeing the user from constant, tedious corrections."
    ],
-   "technical_depth": "Robotic arm BCI architecture relies on hierarchical control to reduce the user's cognitive load. Instead of requiring the brain to manually control every single joint motor in real time (low-level control), shared autonomy is often used. Shared autonomy combines user intent (like pointing toward a cup) with autonomous robotic assistance (like calculating the exact grip adjustments to pick it up). Safety systems utilize hardware emergency stops, speed limits, and workspace boundary restrictions.",
+   "technical_depth": "Shared control relies on task allocation frameworks where human intent acts as a vector bias or goal selector, while an autonomous controller solves inverse kinematics and collision-avoidance paths. The core mathematical challenge is resolving conflicts when human intent contradicts safety boundaries without overriding the user's agency.",
    "misconceptions": [
-    {
-     "myth": "The brain directly controls every motor in the robotic arm just like a biological limb.",
-     "fact": "Most systems use shared autonomy, where the BCI interprets high-level goals and the robot's onboard computer handles the complex physics of moving the joints."
-    }
+    "Misconception: Shared control means the robot completely ignores what the user wants. Reality: The robot assists and refines the user's goal, but the human remains the primary decision-maker.",
+    "Misconception: Autonomous robots in BCIs require no human input at all. Reality: The human initiates and approves the overarching goals while the robot manages execution."
    ],
    "knowledge_check": [
     {
-     "question": "Why is safety architecture more critical for robotic arms than for computer screen cursors?",
-     "answer": "Physical robotic arms interact with the physical world, meaning an errant movement can cause property damage or bodily injury."
+     "question": "What is the main role of the human in a shared control BCI system?",
+     "answer": "To provide high-level intent, goals, or desired directions."
     },
     {
-     "question": "What is shared autonomy in the context of robotic BCI control?",
-     "answer": "A division of labor where the user supplies the high-level intent and the robotic system's computer handles detailed execution and physical safety checks."
+     "question": "What does the robotic autonomy handle in this setup?",
+     "answer": "Fine-tuned physical execution, path planning, and obstacle avoidance."
     },
     {
-     "question": "Name one common safety mechanism used in robotic BCI architectures.",
-     "answer": "Workspace boundary restrictions or hardware emergency stop switches."
+     "question": "Why is shared control better than pure manual neural control for complex tasks?",
+     "answer": "It reduces user mental fatigue and speeds up task completion by automating repetitive adjustments."
     }
    ],
-   "exercise": "Sketch a simple flowchart showing the path of a neural signal from a user thinking about moving a robotic hand forward, through a safety interlock layer, to the final motor action.",
-   "summary": "Controlling a robotic arm requires robust architecture that pairs neural decoding with automated safety checks and shared autonomy to ensure safe, reliable physical movement.",
-   "next_lesson": "Day 28: Translating multi-dimensional neural data into degrees of freedom for advanced robotic control.",
+   "exercise": "Draw a flowchart mapping a task where a user wants to drink water using a robotic arm. Label where human intent starts, where environmental sensors check for obstacles, and where the blending algorithm merges both inputs.",
+   "summary": "Shared control combines human intention with machine intelligence, reducing user fatigue and improving safety during complex physical tasks.",
+   "next_lesson": "Day 29: Introduction to privacy, security, and ethical considerations surrounding neural data collection.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Explain sensor calibration and measurement error",
-   "explanation": "Sensors in robotics, embedded systems, and brain-computer interfaces (BCIs) rarely report the exact physical truth. Real-world measurements suffer from errors. Systematic errors, like a constant offset where a sensor reads 2 degrees even at absolute zero, can be mathematically corrected through calibration. Random noise fluctuates unpredictably around the true value. Calibration means comparing your sensor's reading against a known, trusted reference standard and applying a correction formula, typically a linear equation like slope and intercept, so your code gets accurate physical units.",
-   "practical_example": "Imagine you are building a differential drive mobile robot for an internship project in India, and it uses an MPU6050 gyroscope to track heading. When the robot is sitting perfectly still on your lab desk, the gyro output should read zero degrees per second. Instead, it reads 1.5 degrees per second. That constant offset is a bias error. By recording the stationary output over a few seconds, calculating the average, and subtracting that value from every future reading in your firmware, you have successfully calibrated out the bias.",
-   "exercise": "Write a short pseudocode or mental logic for a function that takes a raw accelerometer reading, subtracts a measured zero-g offset value, and multiplies the result by a scaling factor to convert counts into meters per second squared.",
-   "model_answer": "float calibrated_acceleration(int raw_adc_value) { float zero_g_offset = 512.0; float scale_factor = 0.0098; return (raw_adc_value - zero_g_offset) * scale_factor; }",
-   "why_it_works": "This answer translates basic linear calibration math into an easy-to-read function that an interviewer can quickly scan. It demonstrates that you understand how raw sensor counts become useful engineering units.",
-   "improvement_tip": "Avoid stating that calibration fixes every single problem; remember to mention that random noise still requires filtering, like a moving average or complementary filter, on top of basic calibration.",
+   "topic": "Read a simple circuit diagram and identify power and ground paths",
+   "explanation": "Before writing firmware or debugging a robot, you must understand how electricity flows through your hardware. A circuit diagram, or schematic, uses standardized symbols to show how components connect. Every active circuit needs a closed loop: a power path (often labeled VCC, 5V, or 3.3V) that supplies electrical energy from a source like a battery or voltage regulator, and a ground path (labeled GND or 0V) that provides the return route back to the source. If either path is broken or misidentified, your microcontroller, sensor, or motor driver will not turn on, and you risk a short circuit if power ties directly to ground without a load.",
+   "practical_example": "Imagine looking at the schematic for a mobile robot's distance sensor circuit. You will see a line marked 5V connecting to the sensor's power input pin, and a line marked GND connecting to its ground pin. Tracing these lines ensures you do not accidentally plug a 5V sensor into a 3.3V supply rail or wire the ground backward, which is a common way to fry components in Indian student robotics labs.",
+   "exercise": "Look at a simple schematic containing a battery, a push button, a current-limiting resistor, and an LED. Trace the path from the positive battery terminal through the components. Identify which wire or net represents the power path, which represents the ground path, and explain what happens to the loop when you press the button.",
+   "model_answer": "The power path starts at the positive battery terminal, flows through the push button, travels across the resistor to the anode of the LED, and supplies the voltage needed to turn it on. The ground path runs from the cathode of the LED back to the negative or ground terminal of the battery. When the button is pressed, the switch closes, completing this loop so current flows and the LED lights up.",
+   "why_it_works": "Breaking down a schematic into distinct power and ground nets stops you from guessing during hardware assembly. It teaches you to follow the fundamental rule of electricity: current needs a complete loop from source to load and back to ground.",
+   "improvement_tip": "When reading complex schematics for an embedded board, use a digital highlighter tool to trace all 5V lines in red and all GND lines in black before looking at signal lines like data or clock.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Describe a robotics project using problem, design, test and result",
-   "explanation": "When putting a robotics or embedded systems project on LinkedIn, recruiters want a clear structure rather than a wall of code or a vague summary. Using a four-step framework\u2014Problem, Design, Test, and Result\u2014makes your hands-on engineering work easy to read and understand.",
-   "practical_example": "Instead of saying 'I made a line follower robot,' structure it clearly: Problem: The robot lost track on sharp turns due to slow sensor polling. Design: Used an Arduino Nano with custom interrupt-driven infrared sensor reading. Test: Ran 20 timed trials on a mock track and recorded sensor delay using the serial monitor. Result: Successfully improved lap stability and reduced off-track errors by using hardware interrupts instead of delay loops.",
-   "exercise": "Take one of your college lab projects or a hobby build involving a microcontroller, sensor, or basic motor, and write down its Problem, Design, Test, and Result in two sentences each without guessing any statistics.",
-   "model_answer": "Problem: My obstacle-avoiding rover kept crashing into corners because the single ultrasonic sensor had a blind spot. Design: Mounted the sensor on a micro servo to sweep left and right before deciding a path. Test: Placed the rover in a cluttered room box maze and recorded obstacle detection rates. Result: The sweeping mechanism cleared blind spots and allowed the robot to navigate the test area without collisions.",
-   "why_it_works": "This structure proves to engineering hiring managers that you follow a logical, scientific engineering process from fixing a flaw to validating your hardware fix in the real world.",
-   "improvement_tip": "Keep your design choices focused on the physical hardware or code logic you personally implemented, rather than listing every standard component part number.",
+   "topic": "Improve a GitHub README so a recruiter can reproduce the project",
+   "explanation": "When an engineering recruiter clicks the GitHub link on your LinkedIn profile for a robotics, BCI, or embedded systems project, they need to know how to run or test it quickly. A good README acts as a clear user manual, detailing the hardware connections, software dependencies, and exact steps to build your project.",
+   "practical_example": "For an ESP32-based muscle signal (EMG) reader, instead of leaving the repository empty, your README should include a wiring diagram for the sensor pins, a list of required Arduino libraries, and the exact build command.",
+   "exercise": "Take one of your existing robotics, BCI, or embedded project repositories on GitHub and add a 'Getting Started' section to the README detailing the hardware components, pin connections, and software setup steps.",
+   "model_answer": "## Getting Started\n\n### Hardware Required\n- Arduino Uno\n- HC-05 Bluetooth Module\n- L298N Motor Driver\n\n### Pin Connections\n- HC-05 TX to Arduino Pin 2\n- HC-05 RX to Arduino Pin 3\n\n### Running the Code\n1. Install the SoftwareSerial library in Arduino IDE.\n2. Open `motor_control.ino` and upload it to the board.",
+   "why_it_works": "It saves time for hiring managers who want to evaluate your technical competence without guessing how to connect wires or compile code.",
+   "improvement_tip": "Add a short GIF or link to a short video showing the physical hardware working successfully right at the top of the README.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
-   "focus": "Research design and method",
-   "explanation": "The study outlines a multidisciplinary approach combining human stem cell-derived brain organoids with bioengineering tools. Methods include growing standardized 3D brain organoids with high cell density, using microfluidic systems for nutrient delivery, and applying 3D microelectrode arrays to record electrical activity and test learning capacity.",
-   "limits": "The text describes a proposed framework and technological methods rather than final experimental outcomes. Specific details on computational success rates are not provided in the abstract.",
-   "check": "high",
+   "focus": "Results and figures regarding brain organoids for biocomputing and learning.",
+   "explanation": "The paper outlines methods to grow standardized, 3D brain organoids with high cell density and support them with microfluidic systems. It describes using special electrode arrays to record electrical activity and exploring stimulus-response training.",
+   "limits": "The provided abstract does not contain specific numerical data, graphs, or detailed experimental results.",
+   "check": {
+    "confidence": "high"
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
    "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "Research design and method for translating brain activity into text.",
-   "explanation": "Tiny sensors are placed inside the brain to record electrical signals when a person with paralysis tries to speak. Computer programs then decode these signals to guess the words being attempted.",
-   "limits": "The provided abstract mentions the results and setup but does not detail every step of the experimental design, so exact procedural steps are based on general knowledge of such studies.",
+   "focus": "The results and figures showing how accurately and quickly the brain-computer interface translates attempted speech into text.",
+   "explanation": "Using brain signals from small implants, the system achieved a low word error rate of 9.1% on a 50-word vocabulary and 23.8% on a much larger 125,000-word vocabulary. It translated thoughts at a speed of 62 words per minute, which is faster than previous attempts and gets closer to natural human conversation speed.",
+   "limits": "The details are based on the provided abstract; full figures and graphs from the paper text were not included in the metadata.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "2 of 5",
+   "day": "3 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "project_name": "moveit/moveit2",
-   "investigation_day": "3 of 3",
-   "focus": "Run it in simulation and engineering judgement",
-   "repository_summary": "MoveIt2 is an open-source software platform built for robot motion planning using ROS 2, written mainly in C++ and released under a BSD-3-Clause license.",
-   "simulation_and_testing_context": "Based on the project files, the team relies on automated continuous integration workflows like format checks and build tests, alongside code coverage tools to maintain quality across different ROS 2 distributions.",
-   "engineering_judgement": "Because this platform handles physical robot movements, engineers must test software in a simulated environment before deploying it to real hardware to prevent costly or dangerous mechanical failures.",
-   "small_challenge": "Identify the primary programming language used in this repository based on the provided metadata and state why it is commonly used for real-time robotics.",
-   "knowledge_check": "True or False: The README details that this framework is meant for ROS 1 instead of ROS 2.",
+   "project_name": "Navigation2 (Nav2)",
+   "repository": "https://github.com/ros-navigation/navigation2",
+   "primary_language": "C++",
+   "project_description": "A robot navigation framework and system designed for ROS 2 (Robot Operating System 2).",
+   "investigation_day": 1,
+   "day_title": "Understand the project",
+   "key_findings": {
+    "purpose": "The project helps robots move safely and autonomously from point A to point B, handling mapping, path planning, and movement control.",
+    "community_and_support": "It links to an active documentation site, a community Slack workspace, and offers professional services via Open Navigation.",
+    "sponsors": "The project is backed by several corporate sponsors including Dexory, Nvidia, AMD, Polymath Robotics, Stereolabs, 3Laws Robotics, and Staer.",
+    "build_status": "It tracks continuous integration and build statuses across multiple ROS 2 distributions (such as Humble, Jazzy, and Lyrical)."
+   },
+   "beginner_friendly_summary": "Nav2 is like a GPS and driving assistant for robots. If you have a robot running on ROS 2, this software gives it the ability to understand its surroundings, figure out the best route to take, and avoid obstacles along the way.",
+   "small_challenge": "Explore the official documentation link provided in the text and locate the 'Getting Started' guide to see what hardware or simulation environment you need to run your first robot movement.",
+   "knowledge_check": {
+    "question": "What primary programming language is used for the Navigation2 repository?",
+    "options": [
+     "Python",
+     "C++",
+     "Java",
+     "Rust"
+    ],
+    "correct_answer": "C++"
+   },
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
-    "full_name": "moveit/moveit2",
-    "html_url": "https://github.com/moveit/moveit2",
-    "description": ":robot: MoveIt for ROS 2",
-    "pushed_at": "2026-12-27T15:50:30Z",
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-28T18:32:06Z",
     "language": "C++",
     "archived": false,
-    "license": "BSD-3-Clause"
+    "license": "NOASSERTION"
    },
-   "day": "3 of 3"
+   "day": "1 of 3"
   },
   "news": {
    "items": [
     {
-     "category": "Deployment",
-     "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-     "what": "IEEE Spectrum published a video compilation featuring a robot dog named Spot.",
-     "who": "IEEE Spectrum Robotics",
-     "how": "The publication gathered various robotics videos. Background (general knowledge): Spot is a quadruped robot often used for research, inspection, and public demonstrations.",
-     "why": "To celebrate the holiday season.",
+     "category": "Product",
+     "url": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+     "what": "Intuitive's Ion robot navigates complex lung airways to locate and biopsy small tumors.",
+     "who": "Intuitive",
+     "how": "The robot utilizes fiber-optic shape-sensing technology to move through airways. Background (general knowledge): Fiber-optic shape sensing uses light pulses to determine the precise position and shape of a flexible tool inside a body.",
+     "why": "To assist medical professionals in identifying and testing tiny tumors within the lungs.",
      "limits": "Not stated in the source excerpt",
-     "learn": "The source includes a list of upcoming robotics conferences like ICRA 2027 and RSS 2027.",
-     "title": "Video Friday: Happy Robot Holidays 2026!",
-     "published": "2026-12-25",
-     "source": "IEEE Spectrum Robotics",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "learn": "Not stated in the source excerpt",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Finding tiny lung tumors is just the beginning for Intuitive\u2019s Ion robot",
+     "published": "2026-12-24",
+     "source": "The Robot Report"
     },
     {
-     "category": "Deployment",
-     "url": "https://robohub.org/happy-holidays-robot-videos/",
-     "what": "Robohub showcased a collection of holiday-themed robot videos, including a dancing humanoid and a mini gingerbread robot.",
-     "who": "ForSight Robotics, Bristol Robotics Laboratory, and Positronic Robotics",
-     "how": "The platform invited contributions from the robotics community to highlight seasonal content.",
-     "why": "To celebrate the holidays and share robotics-related creative content.",
+     "category": "Research",
+     "url": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+     "what": "Collaborative kitchen robots from France, Germany, and Portugal successfully cleared tables and loaded dishwashers.",
+     "who": "European Union teams",
+     "how": "The robots performed tasks in a coordinated manner during a showcase at the European Parliament. Background (general knowledge): Coordinated robotics involves multiple machines communicating and sharing tasks to achieve a common goal.",
+     "why": "To demonstrate a coordinated, multi-national robotics strategy for the European Union.",
+     "limits": "The robots moved slowly and deliberately.",
+     "learn": "Not stated in the source excerpt",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Robotics roadmaps from around the world spotlight of the month: European Union",
+     "published": "2026-12-28",
+     "source": "Robohub"
+    },
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+     "what": "Locus Robotics identified key factors needed to scale robot usage in the coming year.",
+     "who": "Locus Robotics",
+     "how": "Focusing on infrastructure beyond AI, specifically fleet reliability, operational efficiency, safety, and return on investment (ROI).",
+     "why": "To ensure that robotics deployments can be successfully expanded in 2027.",
      "limits": "Not stated in the source excerpt",
-     "learn": "The feature includes behind-the-scenes footage and experiments involving robot policies.",
-     "title": "Happy holidays robot videos",
+     "learn": "Not stated in the source excerpt",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Why scaling robotics in 2027 requires more than AI",
      "published": "2026-12-23",
-     "source": "Robohub",
-     "confidence": "Single-source report (feed excerpt only). Open the original source."
+     "source": "The Robot Report"
     }
    ]
   },
@@ -201,6 +231,24 @@
      "company": "SwissPeak Partners GmbH"
     },
     {
+     "title": "Embedded Software Engineer (NWB)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Newbury, England",
+     "published": "2026-12-28",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-nwb-newbury-england-422053",
+     "company": "Cirrus"
+    },
+    {
+     "title": "Embedded Software Engineer (LDN)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "London",
+     "published": "2026-12-28",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-ldn-london-128809",
+     "company": "Cirrus"
+    },
+    {
      "title": "IoT Embedded Systems Engineer",
      "type": "vacancy listing (availability not independently verified)",
      "location": "Bern, Berne, Switzerland",
@@ -210,13 +258,22 @@
      "company": "SwissPeak Partners GmbH"
     },
     {
-     "title": "Composite Design & Test Engineer (Isle of Wight, UK)",
+     "title": "Staff Product Test Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Cowes, Isle of Wight",
-     "published": "2026-12-27",
+     "location": "Edinburgh, Scotland",
+     "published": "2026-12-28",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/gulfwindtechnology/composite-design-test-engineer-isle-of-wight-uk-cowes-isle-of-wight-27228",
-     "company": "Gulfwindtechnology"
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/staff-product-test-engineer-edinburgh-scotland-447354",
+     "company": "Cirrus"
+    },
+    {
+     "title": "Automation Engineer / SPS-Programmierer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Thun",
+     "published": "2026-12-28",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
+     "company": "Synovolt AG"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",

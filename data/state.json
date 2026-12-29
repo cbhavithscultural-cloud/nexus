@@ -1,20 +1,20 @@
 {
- "oi": 27,
- "bci": 27,
+ "oi": 28,
+ "bci": 28,
  "po": [
   5,
-  3
+  4
  ],
  "pb": [
   5,
-  3
+  4
  ],
  "gh": [
   9,
-  1
+  2
  ],
- "ip": 27,
- "li": 27,
+ "ip": 28,
+ "li": 28,
  "seen": [
   "https://www.therobotreport.com/gecko-robotics-earns-300m-contract-with-the-u-s-navy/",
   "https://www.therobotreport.com/avenda-health-expands-unfold-ai-platform-support-intraoperative-prostate-cancer-care/",
@@ -166,6 +166,9 @@
   "https://spectrum.ieee.org/wheeled-humanoid-robot",
   "https://spectrum.ieee.org/top-robots-stories-2026",
   "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-  "https://robohub.org/happy-holidays-robot-videos/"
+  "https://robohub.org/happy-holidays-robot-videos/",
+  "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+  "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+  "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/"
  ]
 }
