@@ -1,177 +1,164 @@
 {
  "v": 2,
- "date": "2026-12-29",
- "generated_at": "2026-12-29T09:47:01.472874+05:30",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T07:00:06.615047+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): model returned no usable items",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand why finding a matching pattern in brain organoid electrical data does not automatically mean the tissue is thinking, learning, or solving problems.",
-   "why_it_matters": "As organoid researchers process massive amounts of electrical signals, it is very easy to mistake a random coincidence for a sign of true intelligence. Guarding against this keeps the field scientifically honest and prevents exaggerated claims.",
+   "objective": "Master the fundamentals of setting up a structured organoid experiment by defining clear hypotheses, managing comparison groups, and choosing reliable measurement targets.",
+   "why_it_matters": "Without a structured plan, unexpected cellular changes can easily lead researchers to false conclusions. Clear experimental design ensures that discoveries about living brain tissue are genuinely caused by the testing conditions rather than random luck.",
    "prerequisites": [
-    "Basic awareness that brain cells produce electrical spikes",
-    "Understanding that two events happening together do not always mean one caused the other"
+    "Basic understanding of how lab-grown brain tissue reacts to electrical signals.",
+    "Familiarity with tracking cellular activity using multi-electrode grids."
    ],
-   "simple_explanation": "Imagine you see dark clouds outside and immediately grab an umbrella, and then it starts raining. You correctly linked the clouds to the rain. But what if you wore a lucky red hat and your favorite sports team won a game? The hat did not cause the win; it was just a coincidence. In organoid research, when cells change their firing patterns after receiving a signal, scientists must test carefully to prove the cells actually learned something, rather than just reacting randomly or shifting naturally over time.",
+   "simple_explanation": "Imagine baking a new type of bread and wanting to know if a special ingredient makes it rise higher. You wouldn't just bake one loaf; you would bake a normal loaf (your control) and a loaf with the ingredient (your test group) under the exact same oven conditions. In organoid science, an experimental design is your recipe. It starts with a clear guess (hypothesis), includes baseline comparison groups to rule out outside influences (controls), and picks exact numbers to track (outcome measures).",
    "step_by_step": [
-    "Observe a change: Notice that brain organoid electrical firing changes after a specific electrical pulse is delivered.",
-    "Form the assumption: A human observer might automatically think, 'The organoid learned the pattern of the pulse.'",
-    "Test for alternative explanations: Check if the cells were simply waking up, shifting due to temperature changes, or firing randomly by chance.",
-    "Perform a control test: Compare the exposed organoid against an unexposed control tissue to see if the exact same firing shift happens without the training signal."
+    "State your idea clearly as a testable prediction about how the brain tissue will respond to a specific chemical or electrical input.",
+    "Set up your groups by dividing similar tissue samples into a treatment group and a baseline group that receives no treatment.",
+    "Select your outcome measures by deciding ahead of time exactly which numbers you will record, such as the count of electrical spikes per minute.",
+    "Run the test under identical conditions, keeping temperature, nutrients, and recording equipment steady across all samples."
    ],
-   "technical_depth": "In data analysis, a statistical correlation simply measures how strongly two variables move together. True learning, however, requires demonstrating persistent, adaptive functional changes driven specifically by prior experience rather than spontaneous baseline drift, metabolic shifts, or random stochastic firing. Without rigorous control comparisons and falsification testing, observed patterns remain unverified correlations.",
+   "technical_depth": "In rigorous organoid research, formulating a hypothesis requires translating abstract ideas into measurable biological variables. A valid outcome measure must be quantitative\u2014such as firing frequency, burst duration, or amplitude changes\u2014rather than subjective visual observations. Controls must account for confounding variables like physical stress caused by liquid flow or natural cellular degradation over time, ensuring that any statistical shift in the outcome measure is directly tied to the independent variable.",
    "misconceptions": [
-    "Misconception: If a computer algorithm finds a matching pattern in the neural data, the organoid must understand what it is doing.",
-    "Fact: Algorithms can find mathematical patterns in completely random noise, which does not mean the biological tissue processed meaning."
+    {
+     "myth": "A good hypothesis can be adjusted to fit whatever data the tissue happens to show.",
+     "fact": "Hypotheses must be locked in before starting the experiment to prevent biased data interpretation."
+    },
+    {
+     "myth": "Outcome measures only need to track the single most exciting electrical signal.",
+     "fact": "Reliable experiments track predefined, objective metrics across all recording channels to avoid cherry-picking favorable data."
+    }
    ],
    "knowledge_check": [
     {
-     "question": "What does a statistical correlation actually measure?",
-     "answer": "How strongly two variables move or change together."
+     "question": "What is the main purpose of an experimental control group in organoid studies?",
+     "answer": "To provide a baseline comparison that rules out random chance, background noise, or natural tissue changes."
     },
     {
-     "question": "Why is a correlation alone not enough to prove learning?",
-     "answer": "Because the relationship might be caused by a random coincidence, temperature changes, or background noise rather than genuine adaptation."
+     "question": "Why must outcome measures be chosen before running the test?",
+     "answer": "To prevent researchers from accidentally cherry-picking data that supports a desired outcome after seeing the results."
     },
     {
-     "question": "What is the best way to rule out accidental coincidences in an experiment?",
-     "answer": "Use proper control groups that do not receive the training stimulus but undergo the exact same measuring conditions."
+     "question": "Give an example of a quantitative outcome measure for a neural network.",
+     "answer": "The frequency of electrical spikes recorded over a specific time window."
     }
    ],
-   "exercise": "Write down a brief scenario from daily life where two things happened at the same time by pure coincidence. Explain how you would test whether one actually caused the other.",
-   "summary": "Spotting an electrical pattern that matches an input signal is only a first step. Proving actual learning requires rigorous testing to rule out random chance, background noise, and natural cellular fluctuations.",
-   "next_lesson": "Day 29: Designing proper control experiments for biological neural networks.",
+   "exercise": "Draft a simple experimental plan for testing a new nutrient formula. Write down one clear hypothesis, describe your control group versus your treatment group, and pick two specific numerical outcome measures you would track.",
+   "summary": "Solid organoid experiments rely on a well-defined hypothesis, careful comparison groups to isolate variables, and strict, pre-chosen numerical outcome measures to guarantee objective results.",
+   "next_lesson": "Day 30: Troubleshooting unstable electrical recordings and signal drift in living neural cultures.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Learn how shared control blends human brain-computer interface intent with smart robot automation to accomplish physical tasks smoothly.",
-   "why_it_matters": "Pure neural control for a robot can be exhausting and slow because users must manually manage every micro-adjustment. Shared control lets the human choose the overall goal while the robot handles the complicated, repetitive physical details automatically.",
+   "objective": "Learn how to systematically read and break down a BCI research paper's methods and figures, turning complex technical literature into clear insights.",
+   "why_it_matters": "Research papers are the primary source of truth in BCI. Knowing how to parse them lets you separate solid engineering and real experimental breakthroughs from exaggerated claims or flawed study designs.",
    "prerequisites": [
-    "Basic understanding of brain signal translation into directional commands",
-    "Familiarity with robotic movement constraints like joints and paths"
+    "Basic familiarity with general scientific terms (hypothesis, variables)",
+    "Awareness that brain data can be measured using different hardware modalities",
+    "Understanding that computer algorithms translate brain signals into digital actions"
    ],
-   "simple_explanation": "Imagine playing a video game where you steer a car, but the car has a built-in assistant that keeps you from crashing into walls. You provide the high-level steering wish, and the smart system handles the fine-tuned steering balance. Shared control in BCI works the same way: your brain says 'move toward that cup,' and the robotic arm calculates the exact angles needed to pick it up without spilling.",
+   "simple_explanation": "Reading a BCI paper is like solving a mystery puzzle. Instead of reading it like a storybook from start to finish, you start with the figures to see what was actually discovered, then look at the methods to see how the experiment was set up.",
    "step_by_step": [
-    "The user generates a mental intent, which the BCI translates into a broad directional command.",
-    "Sensors on the robot analyze the surrounding physical environment, such as obstacles or the exact location of a target object.",
-    "A blending algorithm merges the user's intent with the robot's automated safety and navigation rules.",
-    "The combined command executes physical movement, freeing the user from constant, tedious corrections."
+    "Step 1: Skim the abstract and look directly at the primary figures to see what physical or computational result was achieved.",
+    "Step 2: Read the 'Methods' section to understand who or what was tested, how many participants or trials were used, and what hardware was deployed.",
+    "Step 3: Examine how the raw neural data was filtered or converted into decodable features.",
+    "Step 4: Check the validation steps to see if the experiment used offline historical data or tested users in real time.",
+    "Step 5: Question whether the conclusions match the actual data presented in the charts and graphs."
    ],
-   "technical_depth": "Shared control relies on task allocation frameworks where human intent acts as a vector bias or goal selector, while an autonomous controller solves inverse kinematics and collision-avoidance paths. The core mathematical challenge is resolving conflicts when human intent contradicts safety boundaries without overriding the user's agency.",
+   "technical_depth": "A rigorous BCI methods section must detail electrode placement coordinates, sampling frequencies, bandpass filter ranges, feature extraction mathematical windows, and decoding cross-validation strategies (such as k-fold or leave-one-out). Figures should transparently display variance, such as confidence intervals or standard error bars, rather than just single cherry-picked trials. Established evidence shows that standardized validation metrics are essential; open questions remain regarding how easily academic benchmarks generalize to unconstrained real-world home environments.",
    "misconceptions": [
-    "Misconception: Shared control means the robot completely ignores what the user wants. Reality: The robot assists and refines the user's goal, but the human remains the primary decision-maker.",
-    "Misconception: Autonomous robots in BCIs require no human input at all. Reality: The human initiates and approves the overarching goals while the robot manages execution."
+    "Misconception: If a paper is published in a prestigious journal, every single figure and claim is flawless.",
+    "Correction: Even peer-reviewed papers can contain limitations in sample size or overly idealized testing conditions that do not match real-world daily use."
    ],
    "knowledge_check": [
     {
-     "question": "What is the main role of the human in a shared control BCI system?",
-     "answer": "To provide high-level intent, goals, or desired directions."
+     "question": "What is a recommended first step when starting to read a technical BCI paper?",
+     "answer": "Looking directly at the main figures to see the primary results before reading every word of the text."
     },
     {
-     "question": "What does the robotic autonomy handle in this setup?",
-     "answer": "Fine-tuned physical execution, path planning, and obstacle avoidance."
+     "question": "Why is it important to check the methods section for validation details?",
+     "answer": "To determine whether the system was tested in a live, real-time interactive loop or only on safe offline recorded data."
     },
     {
-     "question": "Why is shared control better than pure manual neural control for complex tasks?",
-     "answer": "It reduces user mental fatigue and speeds up task completion by automating repetitive adjustments."
+     "question": "What should you look for in graphs to check data reliability?",
+     "answer": "Measures of variance like error bars or confidence intervals, rather than just a single cherry-picked successful trial."
     }
    ],
-   "exercise": "Draw a flowchart mapping a task where a user wants to drink water using a robotic arm. Label where human intent starts, where environmental sensors check for obstacles, and where the blending algorithm merges both inputs.",
-   "summary": "Shared control combines human intention with machine intelligence, reducing user fatigue and improving safety during complex physical tasks.",
-   "next_lesson": "Day 29: Introduction to privacy, security, and ethical considerations surrounding neural data collection.",
+   "exercise": "Find an open-access BCI or neuroscience abstract online. Without reading the full text yet, examine its primary figure and write down three questions about how the data in that figure was gathered or processed.",
+   "summary": "Reading BCI literature effectively means flipping the traditional reading order: inspect the figures first to find the core finding, then interrogate the methods to verify if the experimental design and data processing pipeline support that claim.",
+   "next_lesson": "Day 30: Introduction to replicating a basic BCI software pipeline from a protocol description.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Read a simple circuit diagram and identify power and ground paths",
-   "explanation": "Before writing firmware or debugging a robot, you must understand how electricity flows through your hardware. A circuit diagram, or schematic, uses standardized symbols to show how components connect. Every active circuit needs a closed loop: a power path (often labeled VCC, 5V, or 3.3V) that supplies electrical energy from a source like a battery or voltage regulator, and a ground path (labeled GND or 0V) that provides the return route back to the source. If either path is broken or misidentified, your microcontroller, sensor, or motor driver will not turn on, and you risk a short circuit if power ties directly to ground without a load.",
-   "practical_example": "Imagine looking at the schematic for a mobile robot's distance sensor circuit. You will see a line marked 5V connecting to the sensor's power input pin, and a line marked GND connecting to its ground pin. Tracing these lines ensures you do not accidentally plug a 5V sensor into a 3.3V supply rail or wire the ground backward, which is a common way to fry components in Indian student robotics labs.",
-   "exercise": "Look at a simple schematic containing a battery, a push button, a current-limiting resistor, and an LED. Trace the path from the positive battery terminal through the components. Identify which wire or net represents the power path, which represents the ground path, and explain what happens to the loop when you press the button.",
-   "model_answer": "The power path starts at the positive battery terminal, flows through the push button, travels across the resistor to the anode of the LED, and supplies the voltage needed to turn it on. The ground path runs from the cathode of the LED back to the negative or ground terminal of the battery. When the button is pressed, the switch closes, completing this loop so current flows and the LED lights up.",
-   "why_it_works": "Breaking down a schematic into distinct power and ground nets stops you from guessing during hardware assembly. It teaches you to follow the fundamental rule of electricity: current needs a complete loop from source to load and back to ground.",
-   "improvement_tip": "When reading complex schematics for an embedded board, use a digital highlighter tool to trace all 5V lines in red and all GND lines in black before looking at signal lines like data or clock.",
+   "topic": "Basic electronics calculations used in embedded interviews",
+   "explanation": "During embedded systems and robotics interviews, hiring managers frequently ask quick math questions to test your grasp of Ohm's Law and power dissipation. You do not need complex calculus, but you must instantly relate voltage, current, resistance, and power. For instance, calculating the correct current-limiting resistor for an LED prevents burning out your microcontroller pin.",
+   "practical_example": "Imagine you are wiring an indicator LED for a custom robot dashboard. The microcontroller supplies a 5V logic high signal, but the LED has a forward voltage drop of 2V and requires a safe operating current of 10mA. Using Ohm's Law (V = I * R), the voltage drop across the resistor is 5V - 2V = 3V. To find the resistance, divide 3V by 10mA (0.01A), which equals 300 ohms. You would pick a standard 330-ohm resistor.",
+   "exercise": "An analog sensor connected to your BCI hardware outputs a maximum voltage of 3.3V, and you need to limit the current through a protective resistor to 5mA. If the internal resistance of the sensor is negligible, what is the minimum resistance value you should choose?",
+   "model_answer": "Use Ohm's Law where resistance equals voltage divided by current: R = V / I. R = 3.3V / 0.005A = 660 ohms. You should select the next highest standard resistor value, such as 680 ohms, to ensure the current stays safely below 5mA.",
+   "why_it_works": "It demonstrates to an interviewer that you can safely bridge theoretical formulas with physical component choices, protecting hardware from accidental damage.",
+   "improvement_tip": "Practice converting milliamperes to amperes and milliwatts to watts mentally so you do not make simple unit-conversion mistakes under interview pressure.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Improve a GitHub README so a recruiter can reproduce the project",
-   "explanation": "When an engineering recruiter clicks the GitHub link on your LinkedIn profile for a robotics, BCI, or embedded systems project, they need to know how to run or test it quickly. A good README acts as a clear user manual, detailing the hardware connections, software dependencies, and exact steps to build your project.",
-   "practical_example": "For an ESP32-based muscle signal (EMG) reader, instead of leaving the repository empty, your README should include a wiring diagram for the sensor pins, a list of required Arduino libraries, and the exact build command.",
-   "exercise": "Take one of your existing robotics, BCI, or embedded project repositories on GitHub and add a 'Getting Started' section to the README detailing the hardware components, pin connections, and software setup steps.",
-   "model_answer": "## Getting Started\n\n### Hardware Required\n- Arduino Uno\n- HC-05 Bluetooth Module\n- L298N Motor Driver\n\n### Pin Connections\n- HC-05 TX to Arduino Pin 2\n- HC-05 RX to Arduino Pin 3\n\n### Running the Code\n1. Install the SoftwareSerial library in Arduino IDE.\n2. Open `motor_control.ino` and upload it to the board.",
-   "why_it_works": "It saves time for hiring managers who want to evaluate your technical competence without guessing how to connect wires or compile code.",
-   "improvement_tip": "Add a short GIF or link to a short video showing the physical hardware working successfully right at the top of the README.",
+   "topic": "Choose skills that can be demonstrated with projects or coursework",
+   "explanation": "Many engineering students list every single software or tool they have ever heard of in their LinkedIn skills section, from Python to advanced AI frameworks they only read about once. Recruiters looking for robotics, BCI, and embedded systems interns in India prefer a focused list of skills that you can actively prove through a tangible project or a graded university lab course.",
+   "practical_example": "Instead of listing thirty random tools like ROS, MATLAB, Verilog, Altium, Python, and C++, choose three or four core skills that match your actual work, such as C programming, Arduino-based sensor interfacing, and digital logic design, because you used them in your college microprocessors lab and your line-follower robot project.",
+   "exercise": "Look at the skills currently on your LinkedIn profile. Pick three technical skills related to robotics, BCI, or embedded systems that you can directly tie to a specific GitHub repository, a lab report, or a physical prototype you built. Remove any skill that you cannot back up with a concrete piece of work.",
+   "model_answer": "Skills kept on profile: Embedded C, Arduino, Circuit Debugging (Backed by my semester-long smart wheelchair prototype and microcontroller coursework). Skills removed: Advanced Neural Network Training, ROS2 (Since I have only watched tutorials and never built a project using them yet).",
+   "why_it_works": "When a recruiter or engineering manager sees a skill on your LinkedIn profile, they assume you can talk about it or use it on day one. By only listing skills tied to real projects or coursework, you prevent awkward interview questions and show that you are honest and practical.",
+   "improvement_tip": "As you finish your next semester project or build a new hardware module, add the new skill to your profile only after you push the code or documentation to your GitHub or portfolio.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
-   "focus": "Results and figures regarding brain organoids for biocomputing and learning.",
-   "explanation": "The paper outlines methods to grow standardized, 3D brain organoids with high cell density and support them with microfluidic systems. It describes using special electrode arrays to record electrical activity and exploring stimulus-response training.",
-   "limits": "The provided abstract does not contain specific numerical data, graphs, or detailed experimental results.",
-   "check": {
-    "confidence": "high"
-   },
+   "focus": "Engineering methods, technical limits, and ethical considerations of using brain organoids for biological computing.",
+   "explanation": "Researchers build advanced 3D brain organoids using stem cells, combining them with microfluidic systems for nutrient flow and microelectrode arrays to record and stimulate electrical activity. This setup aims to train organoids like computers using stimulus and response.",
+   "limits": "Brain organoids are currently very simple compared to human brains. Scaling them up, keeping them alive long-term, and recording massive neural networks reliably are major technical hurdles.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "The results and figures showing how accurately and quickly the brain-computer interface translates attempted speech into text.",
-   "explanation": "Using brain signals from small implants, the system achieved a low word error rate of 9.1% on a 50-word vocabulary and 23.8% on a much larger 125,000-word vocabulary. It translated thoughts at a speed of 62 words per minute, which is faster than previous attempts and gets closer to natural human conversation speed.",
-   "limits": "The details are based on the provided abstract; full figures and graphs from the paper text were not included in the metadata.",
+   "paper": "A high-performance speech neuroprosthesis",
+   "focus": "Engineering, limits and ethics of a brain-computer interface that translates brain signals into text for people with paralysis.",
+   "explanation": "The study used brain implants to record nerve activity when a participant with paralysis tried to speak. Computer models then translated these signals into words, reaching speeds and vocabulary sizes much larger than previous attempts.",
+   "limits": "The research is based on a single participant with ALS, meaning it needs further testing on more people to ensure it works broadly and safely.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "3 of 5",
+   "day": "4 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
-   "project_name": "Navigation2 (Nav2)",
-   "repository": "https://github.com/ros-navigation/navigation2",
-   "primary_language": "C++",
-   "project_description": "A robot navigation framework and system designed for ROS 2 (Robot Operating System 2).",
-   "investigation_day": 1,
-   "day_title": "Understand the project",
-   "key_findings": {
-    "purpose": "The project helps robots move safely and autonomously from point A to point B, handling mapping, path planning, and movement control.",
-    "community_and_support": "It links to an active documentation site, a community Slack workspace, and offers professional services via Open Navigation.",
-    "sponsors": "The project is backed by several corporate sponsors including Dexory, Nvidia, AMD, Polymath Robotics, Stereolabs, 3Laws Robotics, and Staer.",
-    "build_status": "It tracks continuous integration and build statuses across multiple ROS 2 distributions (such as Humble, Jazzy, and Lyrical)."
-   },
-   "beginner_friendly_summary": "Nav2 is like a GPS and driving assistant for robots. If you have a robot running on ROS 2, this software gives it the ability to understand its surroundings, figure out the best route to take, and avoid obstacles along the way.",
-   "small_challenge": "Explore the official documentation link provided in the text and locate the 'Getting Started' guide to see what hardware or simulation environment you need to run your first robot movement.",
-   "knowledge_check": {
-    "question": "What primary programming language is used for the Navigation2 repository?",
-    "options": [
-     "Python",
-     "C++",
-     "Java",
-     "Rust"
-    ],
-    "correct_answer": "C++"
-   },
+   "project_name": "ros-navigation/navigation2",
+   "day": "2 of 3",
+   "theme": "How it works",
+   "explanation": "Based on the project metadata and README, Navigation2 (or Nav2) is a navigation framework and system built for ROS 2. Written primarily in C++, it helps robots move safely from point A to point B by handling mapping, planning, and movement. The README links out to extensive documentation covering core concepts, setup guides, plugins, and tutorials, showing that the system relies on a modular plugin architecture to configure how robots perceive their environment and plan paths.",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "small_challenge": "Explore the official documentation links provided in the README (such as the Concepts or Configuration Guide) to identify at least two core plugins used in the Nav2 stack.",
+   "knowledge_check": "What primary programming language is used for the Navigation2 repository according to the metadata?",
    "verified_metadata": {
     "full_name": "ros-navigation/navigation2",
     "html_url": "https://github.com/ros-navigation/navigation2",
     "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-12-28T18:32:06Z",
+    "pushed_at": "2026-12-30T01:03:33Z",
     "language": "C++",
     "archived": false,
     "license": "NOASSERTION"
-   },
-   "day": "1 of 3"
+   }
   },
   "news": {
    "items": [
@@ -222,31 +209,31 @@
   "jobs": {
    "items": [
     {
-     "title": "Software Test Engineer",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Remote job",
-     "published": "2026-12-27",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-151541",
-     "company": "SwissPeak Partners GmbH"
-    },
-    {
-     "title": "Embedded Software Engineer (NWB)",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Newbury, England",
-     "published": "2026-12-28",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-nwb-newbury-england-422053",
-     "company": "Cirrus"
-    },
-    {
-     "title": "Embedded Software Engineer (LDN)",
+     "title": "Robotics Research Engineer",
      "type": "vacancy listing (availability not independently verified)",
      "location": "London",
-     "published": "2026-12-28",
+     "published": "2026-12-29",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/embedded-software-engineer-ldn-london-128809",
-     "company": "Cirrus"
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/arthur/robotics-research-engineer-london-375581",
+     "company": "Arthur"
+    },
+    {
+     "title": "Electronics Engineer - Embedded Hardware, Electronics Design",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/electronics-engineer-embedded-hardware-electronics-design-lausanne-94087",
+     "company": "Coprod"
+    },
+    {
+     "title": "Embedded Firmware Engineer \u2013 Robotics & Embedded Systems",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/embedded-firmware-engineer-robotics-embedded-systems-lausanne-29428",
+     "company": "Coprod"
     },
     {
      "title": "IoT Embedded Systems Engineer",
@@ -258,13 +245,31 @@
      "company": "SwissPeak Partners GmbH"
     },
     {
-     "title": "Staff Product Test Engineer",
+     "title": "SPS-Programmierer / Steuerungstechniker (w/m/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Edinburgh, Scotland",
-     "published": "2026-12-28",
+     "location": "Wangen im Allg\u00e4u",
+     "published": "2026-12-29",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/cirrus/staff-product-test-engineer-edinburgh-scotland-447354",
-     "company": "Cirrus"
+     "url": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598",
+     "company": "NOVAPAC Verpackungsmaschinen GmbH"
+    },
+    {
+     "title": "SPS Programmierer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bad Friedrichshall",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/ehatec-gmbh/sps-programmierer-bad-friedrichshall-437791",
+     "company": "EHATEC GmbH"
+    },
+    {
+     "title": "Software Engineer - EtherCAT & Real-Time Systems",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/software-engineer-ethercat-real-time-systems-lausanne-381000",
+     "company": "Coprod"
     },
     {
      "title": "Automation Engineer / SPS-Programmierer",

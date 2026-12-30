@@ -1,0 +1,288 @@
+{
+ "v": 2,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T07:00:06.615047+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): model returned no usable items",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Master the fundamentals of setting up a structured organoid experiment by defining clear hypotheses, managing comparison groups, and choosing reliable measurement targets.",
+   "why_it_matters": "Without a structured plan, unexpected cellular changes can easily lead researchers to false conclusions. Clear experimental design ensures that discoveries about living brain tissue are genuinely caused by the testing conditions rather than random luck.",
+   "prerequisites": [
+    "Basic understanding of how lab-grown brain tissue reacts to electrical signals.",
+    "Familiarity with tracking cellular activity using multi-electrode grids."
+   ],
+   "simple_explanation": "Imagine baking a new type of bread and wanting to know if a special ingredient makes it rise higher. You wouldn't just bake one loaf; you would bake a normal loaf (your control) and a loaf with the ingredient (your test group) under the exact same oven conditions. In organoid science, an experimental design is your recipe. It starts with a clear guess (hypothesis), includes baseline comparison groups to rule out outside influences (controls), and picks exact numbers to track (outcome measures).",
+   "step_by_step": [
+    "State your idea clearly as a testable prediction about how the brain tissue will respond to a specific chemical or electrical input.",
+    "Set up your groups by dividing similar tissue samples into a treatment group and a baseline group that receives no treatment.",
+    "Select your outcome measures by deciding ahead of time exactly which numbers you will record, such as the count of electrical spikes per minute.",
+    "Run the test under identical conditions, keeping temperature, nutrients, and recording equipment steady across all samples."
+   ],
+   "technical_depth": "In rigorous organoid research, formulating a hypothesis requires translating abstract ideas into measurable biological variables. A valid outcome measure must be quantitative\u2014such as firing frequency, burst duration, or amplitude changes\u2014rather than subjective visual observations. Controls must account for confounding variables like physical stress caused by liquid flow or natural cellular degradation over time, ensuring that any statistical shift in the outcome measure is directly tied to the independent variable.",
+   "misconceptions": [
+    {
+     "myth": "A good hypothesis can be adjusted to fit whatever data the tissue happens to show.",
+     "fact": "Hypotheses must be locked in before starting the experiment to prevent biased data interpretation."
+    },
+    {
+     "myth": "Outcome measures only need to track the single most exciting electrical signal.",
+     "fact": "Reliable experiments track predefined, objective metrics across all recording channels to avoid cherry-picking favorable data."
+    }
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is the main purpose of an experimental control group in organoid studies?",
+     "answer": "To provide a baseline comparison that rules out random chance, background noise, or natural tissue changes."
+    },
+    {
+     "question": "Why must outcome measures be chosen before running the test?",
+     "answer": "To prevent researchers from accidentally cherry-picking data that supports a desired outcome after seeing the results."
+    },
+    {
+     "question": "Give an example of a quantitative outcome measure for a neural network.",
+     "answer": "The frequency of electrical spikes recorded over a specific time window."
+    }
+   ],
+   "exercise": "Draft a simple experimental plan for testing a new nutrient formula. Write down one clear hypothesis, describe your control group versus your treatment group, and pick two specific numerical outcome measures you would track.",
+   "summary": "Solid organoid experiments rely on a well-defined hypothesis, careful comparison groups to isolate variables, and strict, pre-chosen numerical outcome measures to guarantee objective results.",
+   "next_lesson": "Day 30: Troubleshooting unstable electrical recordings and signal drift in living neural cultures.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Learn how to systematically read and break down a BCI research paper's methods and figures, turning complex technical literature into clear insights.",
+   "why_it_matters": "Research papers are the primary source of truth in BCI. Knowing how to parse them lets you separate solid engineering and real experimental breakthroughs from exaggerated claims or flawed study designs.",
+   "prerequisites": [
+    "Basic familiarity with general scientific terms (hypothesis, variables)",
+    "Awareness that brain data can be measured using different hardware modalities",
+    "Understanding that computer algorithms translate brain signals into digital actions"
+   ],
+   "simple_explanation": "Reading a BCI paper is like solving a mystery puzzle. Instead of reading it like a storybook from start to finish, you start with the figures to see what was actually discovered, then look at the methods to see how the experiment was set up.",
+   "step_by_step": [
+    "Step 1: Skim the abstract and look directly at the primary figures to see what physical or computational result was achieved.",
+    "Step 2: Read the 'Methods' section to understand who or what was tested, how many participants or trials were used, and what hardware was deployed.",
+    "Step 3: Examine how the raw neural data was filtered or converted into decodable features.",
+    "Step 4: Check the validation steps to see if the experiment used offline historical data or tested users in real time.",
+    "Step 5: Question whether the conclusions match the actual data presented in the charts and graphs."
+   ],
+   "technical_depth": "A rigorous BCI methods section must detail electrode placement coordinates, sampling frequencies, bandpass filter ranges, feature extraction mathematical windows, and decoding cross-validation strategies (such as k-fold or leave-one-out). Figures should transparently display variance, such as confidence intervals or standard error bars, rather than just single cherry-picked trials. Established evidence shows that standardized validation metrics are essential; open questions remain regarding how easily academic benchmarks generalize to unconstrained real-world home environments.",
+   "misconceptions": [
+    "Misconception: If a paper is published in a prestigious journal, every single figure and claim is flawless.",
+    "Correction: Even peer-reviewed papers can contain limitations in sample size or overly idealized testing conditions that do not match real-world daily use."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is a recommended first step when starting to read a technical BCI paper?",
+     "answer": "Looking directly at the main figures to see the primary results before reading every word of the text."
+    },
+    {
+     "question": "Why is it important to check the methods section for validation details?",
+     "answer": "To determine whether the system was tested in a live, real-time interactive loop or only on safe offline recorded data."
+    },
+    {
+     "question": "What should you look for in graphs to check data reliability?",
+     "answer": "Measures of variance like error bars or confidence intervals, rather than just a single cherry-picked successful trial."
+    }
+   ],
+   "exercise": "Find an open-access BCI or neuroscience abstract online. Without reading the full text yet, examine its primary figure and write down three questions about how the data in that figure was gathered or processed.",
+   "summary": "Reading BCI literature effectively means flipping the traditional reading order: inspect the figures first to find the core finding, then interrogate the methods to verify if the experimental design and data processing pipeline support that claim.",
+   "next_lesson": "Day 30: Introduction to replicating a basic BCI software pipeline from a protocol description.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Basic electronics calculations used in embedded interviews",
+   "explanation": "During embedded systems and robotics interviews, hiring managers frequently ask quick math questions to test your grasp of Ohm's Law and power dissipation. You do not need complex calculus, but you must instantly relate voltage, current, resistance, and power. For instance, calculating the correct current-limiting resistor for an LED prevents burning out your microcontroller pin.",
+   "practical_example": "Imagine you are wiring an indicator LED for a custom robot dashboard. The microcontroller supplies a 5V logic high signal, but the LED has a forward voltage drop of 2V and requires a safe operating current of 10mA. Using Ohm's Law (V = I * R), the voltage drop across the resistor is 5V - 2V = 3V. To find the resistance, divide 3V by 10mA (0.01A), which equals 300 ohms. You would pick a standard 330-ohm resistor.",
+   "exercise": "An analog sensor connected to your BCI hardware outputs a maximum voltage of 3.3V, and you need to limit the current through a protective resistor to 5mA. If the internal resistance of the sensor is negligible, what is the minimum resistance value you should choose?",
+   "model_answer": "Use Ohm's Law where resistance equals voltage divided by current: R = V / I. R = 3.3V / 0.005A = 660 ohms. You should select the next highest standard resistor value, such as 680 ohms, to ensure the current stays safely below 5mA.",
+   "why_it_works": "It demonstrates to an interviewer that you can safely bridge theoretical formulas with physical component choices, protecting hardware from accidental damage.",
+   "improvement_tip": "Practice converting milliamperes to amperes and milliwatts to watts mentally so you do not make simple unit-conversion mistakes under interview pressure.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Choose skills that can be demonstrated with projects or coursework",
+   "explanation": "Many engineering students list every single software or tool they have ever heard of in their LinkedIn skills section, from Python to advanced AI frameworks they only read about once. Recruiters looking for robotics, BCI, and embedded systems interns in India prefer a focused list of skills that you can actively prove through a tangible project or a graded university lab course.",
+   "practical_example": "Instead of listing thirty random tools like ROS, MATLAB, Verilog, Altium, Python, and C++, choose three or four core skills that match your actual work, such as C programming, Arduino-based sensor interfacing, and digital logic design, because you used them in your college microprocessors lab and your line-follower robot project.",
+   "exercise": "Look at the skills currently on your LinkedIn profile. Pick three technical skills related to robotics, BCI, or embedded systems that you can directly tie to a specific GitHub repository, a lab report, or a physical prototype you built. Remove any skill that you cannot back up with a concrete piece of work.",
+   "model_answer": "Skills kept on profile: Embedded C, Arduino, Circuit Debugging (Backed by my semester-long smart wheelchair prototype and microcontroller coursework). Skills removed: Advanced Neural Network Training, ROS2 (Since I have only watched tutorials and never built a project using them yet).",
+   "why_it_works": "When a recruiter or engineering manager sees a skill on your LinkedIn profile, they assume you can talk about it or use it on day one. By only listing skills tied to real projects or coursework, you prevent awkward interview questions and show that you are honest and practical.",
+   "improvement_tip": "As you finish your next semester project or build a new hardware module, add the new skill to your profile only after you push the code or documentation to your GitHub or portfolio.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
+   "focus": "Engineering methods, technical limits, and ethical considerations of using brain organoids for biological computing.",
+   "explanation": "Researchers build advanced 3D brain organoids using stem cells, combining them with microfluidic systems for nutrient flow and microelectrode arrays to record and stimulate electrical activity. This setup aims to train organoids like computers using stimulus and response.",
+   "limits": "Brain organoids are currently very simple compared to human brains. Scaling them up, keeping them alive long-term, and recording massive neural networks reliably are major technical hurdles.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.3389/fsci.2023.1017235",
+   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
+   "day": "4 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "A high-performance speech neuroprosthesis",
+   "focus": "Engineering, limits and ethics of a brain-computer interface that translates brain signals into text for people with paralysis.",
+   "explanation": "The study used brain implants to record nerve activity when a participant with paralysis tried to speak. Computer models then translated these signals into words, reaching speeds and vocabulary sizes much larger than previous attempts.",
+   "limits": "The research is based on a single participant with ALS, meaning it needs further testing on more people to ensure it works broadly and safely.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/s41586-023-06377-x",
+   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
+   "day": "4 of 5",
+   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+  },
+  "github": {
+   "project_name": "ros-navigation/navigation2",
+   "day": "2 of 3",
+   "theme": "How it works",
+   "explanation": "Based on the project metadata and README, Navigation2 (or Nav2) is a navigation framework and system built for ROS 2. Written primarily in C++, it helps robots move safely from point A to point B by handling mapping, planning, and movement. The README links out to extensive documentation covering core concepts, setup guides, plugins, and tutorials, showing that the system relies on a modular plugin architecture to configure how robots perceive their environment and plan paths.",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "small_challenge": "Explore the official documentation links provided in the README (such as the Concepts or Configuration Guide) to identify at least two core plugins used in the Nav2 stack.",
+   "knowledge_check": "What primary programming language is used for the Navigation2 repository according to the metadata?",
+   "verified_metadata": {
+    "full_name": "ros-navigation/navigation2",
+    "html_url": "https://github.com/ros-navigation/navigation2",
+    "description": "ROS 2 Navigation Framework and System",
+    "pushed_at": "2026-12-30T01:03:33Z",
+    "language": "C++",
+    "archived": false,
+    "license": "NOASSERTION"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Product",
+     "url": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
+     "what": "Intuitive's Ion robot navigates complex lung airways to locate and biopsy small tumors.",
+     "who": "Intuitive",
+     "how": "The robot utilizes fiber-optic shape-sensing technology to move through airways. Background (general knowledge): Fiber-optic shape sensing uses light pulses to determine the precise position and shape of a flexible tool inside a body.",
+     "why": "To assist medical professionals in identifying and testing tiny tumors within the lungs.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Finding tiny lung tumors is just the beginning for Intuitive\u2019s Ion robot",
+     "published": "2026-12-24",
+     "source": "The Robot Report"
+    },
+    {
+     "category": "Research",
+     "url": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+     "what": "Collaborative kitchen robots from France, Germany, and Portugal successfully cleared tables and loaded dishwashers.",
+     "who": "European Union teams",
+     "how": "The robots performed tasks in a coordinated manner during a showcase at the European Parliament. Background (general knowledge): Coordinated robotics involves multiple machines communicating and sharing tasks to achieve a common goal.",
+     "why": "To demonstrate a coordinated, multi-national robotics strategy for the European Union.",
+     "limits": "The robots moved slowly and deliberately.",
+     "learn": "Not stated in the source excerpt",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Robotics roadmaps from around the world spotlight of the month: European Union",
+     "published": "2026-12-28",
+     "source": "Robohub"
+    },
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+     "what": "Locus Robotics identified key factors needed to scale robot usage in the coming year.",
+     "who": "Locus Robotics",
+     "how": "Focusing on infrastructure beyond AI, specifically fleet reliability, operational efficiency, safety, and return on investment (ROI).",
+     "why": "To ensure that robotics deployments can be successfully expanded in 2027.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Why scaling robotics in 2027 requires more than AI",
+     "published": "2026-12-23",
+     "source": "The Robot Report"
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Robotics Research Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "London",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/arthur/robotics-research-engineer-london-375581",
+     "company": "Arthur"
+    },
+    {
+     "title": "Electronics Engineer - Embedded Hardware, Electronics Design",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/electronics-engineer-embedded-hardware-electronics-design-lausanne-94087",
+     "company": "Coprod"
+    },
+    {
+     "title": "Embedded Firmware Engineer \u2013 Robotics & Embedded Systems",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/embedded-firmware-engineer-robotics-embedded-systems-lausanne-29428",
+     "company": "Coprod"
+    },
+    {
+     "title": "IoT Embedded Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2026-12-27",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-202861",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "SPS-Programmierer / Steuerungstechniker (w/m/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Wangen im Allg\u00e4u",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598",
+     "company": "NOVAPAC Verpackungsmaschinen GmbH"
+    },
+    {
+     "title": "SPS Programmierer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bad Friedrichshall",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/ehatec-gmbh/sps-programmierer-bad-friedrichshall-437791",
+     "company": "EHATEC GmbH"
+    },
+    {
+     "title": "Software Engineer - EtherCAT & Real-Time Systems",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Lausanne",
+     "published": "2026-12-29",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/software-engineer-ethercat-real-time-systems-lausanne-381000",
+     "company": "Coprod"
+    },
+    {
+     "title": "Automation Engineer / SPS-Programmierer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Thun",
+     "published": "2026-12-28",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
+     "company": "Synovolt AG"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}
