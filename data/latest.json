@@ -1,207 +1,200 @@
 {
  "v": 2,
- "date": "2026-12-30",
- "generated_at": "2026-12-30T08:20:28.625685+05:30",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T06:46:12.022764+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "failed (kept previous): model returned no usable items",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "ok",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Master the fundamentals of setting up a structured organoid experiment by defining clear hypotheses, managing comparison groups, and choosing reliable measurement targets.",
-   "why_it_matters": "Without a structured plan, unexpected cellular changes can easily lead researchers to false conclusions. Clear experimental design ensures that discoveries about living brain tissue are genuinely caused by the testing conditions rather than random luck.",
-   "prerequisites": [
-    "Basic understanding of how lab-grown brain tissue reacts to electrical signals.",
-    "Familiarity with tracking cellular activity using multi-electrode grids."
-   ],
-   "simple_explanation": "Imagine baking a new type of bread and wanting to know if a special ingredient makes it rise higher. You wouldn't just bake one loaf; you would bake a normal loaf (your control) and a loaf with the ingredient (your test group) under the exact same oven conditions. In organoid science, an experimental design is your recipe. It starts with a clear guess (hypothesis), includes baseline comparison groups to rule out outside influences (controls), and picks exact numbers to track (outcome measures).",
+   "objective": "Learn how to break down and objectively evaluate a scientific abstract in organoid research.",
+   "why_it_matters": "Research summaries are your first window into new discoveries. Knowing how to read them critically keeps you from falling for hype and helps you spot weak claims before spending time on a full paper.",
+   "prerequisites": "Basic familiarity with how organoid experiments are structured and the difference between biological facts and hype.",
+   "simple_explanation": "An abstract is a short paragraph summarizing a scientific paper. Reading it critically means looking past exciting opening sentences to check if the actual methods and results support the main conclusion.",
    "step_by_step": [
-    "State your idea clearly as a testable prediction about how the brain tissue will respond to a specific chemical or electrical input.",
-    "Set up your groups by dividing similar tissue samples into a treatment group and a baseline group that receives no treatment.",
-    "Select your outcome measures by deciding ahead of time exactly which numbers you will record, such as the count of electrical spikes per minute.",
-    "Run the test under identical conditions, keeping temperature, nutrients, and recording equipment steady across all samples."
+    "Read the background sentence to understand the broad goal, but ignore any marketing-style hype.",
+    "Locate the method used to see if the researchers actually grew tissue, recorded electricity, or used imaging.",
+    "Examine the main result sentence to see what was actually measured numerically, rather than what it supposedly means.",
+    "Look at the final conclusion to check if it matches the actual evidence presented or if it overreaches."
    ],
-   "technical_depth": "In rigorous organoid research, formulating a hypothesis requires translating abstract ideas into measurable biological variables. A valid outcome measure must be quantitative\u2014such as firing frequency, burst duration, or amplitude changes\u2014rather than subjective visual observations. Controls must account for confounding variables like physical stress caused by liquid flow or natural cellular degradation over time, ensuring that any statistical shift in the outcome measure is directly tied to the independent variable.",
+   "technical_depth": "Scientific abstracts follow a structured layout: Background, Methods, Results, and Conclusions. In organoid intelligence papers, watch out for transition words like 'suggests' versus 'proves'. Authors frequently use strong verbs in conclusions that are not fully backed by the summary's brief statistical statements.",
    "misconceptions": [
-    {
-     "myth": "A good hypothesis can be adjusted to fit whatever data the tissue happens to show.",
-     "fact": "Hypotheses must be locked in before starting the experiment to prevent biased data interpretation."
-    },
-    {
-     "myth": "Outcome measures only need to track the single most exciting electrical signal.",
-     "fact": "Reliable experiments track predefined, objective metrics across all recording channels to avoid cherry-picking favorable data."
-    }
+    "Misconception: If an abstract claims a breakthrough, the entire paper must have solved a major computing problem. Reality: Abstracts highlight the most positive interpretation of pilot data.",
+    "Misconception: You can fully trust a study based solely on its abstract. Reality: Abstracts omit important limitations, error margins, and control groups that are hidden away in the full text."
    ],
    "knowledge_check": [
     {
-     "question": "What is the main purpose of an experimental control group in organoid studies?",
-     "answer": "To provide a baseline comparison that rules out random chance, background noise, or natural tissue changes."
+     "question": "What are the four standard sections usually found in a structured research abstract?",
+     "answer": "Background, Methods, Results, and Conclusions."
     },
     {
-     "question": "Why must outcome measures be chosen before running the test?",
-     "answer": "To prevent researchers from accidentally cherry-picking data that supports a desired outcome after seeing the results."
+     "question": "Why should you be cautious of dramatic claims in an abstract's conclusion?",
+     "answer": "Conclusions often overstate what the actual data and control groups prove."
     },
     {
-     "question": "Give an example of a quantitative outcome measure for a neural network.",
-     "answer": "The frequency of electrical spikes recorded over a specific time window."
+     "question": "What hidden details are typically missing from a short abstract?",
+     "answer": "Methodological limitations, precise error margins, and full control group comparisons."
     }
    ],
-   "exercise": "Draft a simple experimental plan for testing a new nutrient formula. Write down one clear hypothesis, describe your control group versus your treatment group, and pick two specific numerical outcome measures you would track.",
-   "summary": "Solid organoid experiments rely on a well-defined hypothesis, careful comparison groups to isolate variables, and strict, pre-chosen numerical outcome measures to guarantee objective results.",
-   "next_lesson": "Day 30: Troubleshooting unstable electrical recordings and signal drift in living neural cultures.",
+   "exercise": "Find a publicly available summary of a neural tissue study. Highlight the sentence describing the method, circle the sentence describing the result, and write down one question about missing details that the summary leaves unanswered.",
+   "summary": "Critical abstract reading protects you from hype by teaching you to separate broad claims from actual measured results.",
+   "next_lesson": "Day 31: Spotting logical gaps and overclaimed intelligence in neuroscience headlines.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Learn how to systematically read and break down a BCI research paper's methods and figures, turning complex technical literature into clear insights.",
-   "why_it_matters": "Research papers are the primary source of truth in BCI. Knowing how to parse them lets you separate solid engineering and real experimental breakthroughs from exaggerated claims or flawed study designs.",
+   "objective": "Understand the concept of data leakage in neural decoding experiments and learn how to properly isolate training data from testing data.",
+   "why_it_matters": "If information from your testing set accidentally leaks into your training set, your decoder will look artificially brilliant during evaluation, only to fail completely when tested on truly unseen brain signals.",
    "prerequisites": [
-    "Basic familiarity with general scientific terms (hypothesis, variables)",
-    "Awareness that brain data can be measured using different hardware modalities",
-    "Understanding that computer algorithms translate brain signals into digital actions"
+    "Basic familiarity with training machine learning models on neural data",
+    "Understanding of the difference between training sets and testing sets"
    ],
-   "simple_explanation": "Reading a BCI paper is like solving a mystery puzzle. Instead of reading it like a storybook from start to finish, you start with the figures to see what was actually discovered, then look at the methods to see how the experiment was set up.",
+   "simple_explanation": "Imagine studying for an exam using a practice test that contains the exact same questions as the final grading exam. You will get a perfect score, but that high grade does not mean you actually understand the subject. Data leakage happens when information from your test dataset sneaks into your training dataset before you build your decoder.",
    "step_by_step": [
-    "Step 1: Skim the abstract and look directly at the primary figures to see what physical or computational result was achieved.",
-    "Step 2: Read the 'Methods' section to understand who or what was tested, how many participants or trials were used, and what hardware was deployed.",
-    "Step 3: Examine how the raw neural data was filtered or converted into decodable features.",
-    "Step 4: Check the validation steps to see if the experiment used offline historical data or tested users in real time.",
-    "Step 5: Question whether the conclusions match the actual data presented in the charts and graphs."
+    "Step 1: Always split your recorded neural data into a training set and a testing set *before* you do any heavy mathematical processing, scaling, or feature selection.",
+    "Step 2: If you calculate the average firing rate of a neuron across the entire recording session and use that average to normalize your data, you have caused data leakage.",
+    "Step 3: Train your decoder using only the parameters derived from the training set.",
+    "Step 4: Apply those exact same parameters to transform your testing set without recalculating anything on the test data."
    ],
-   "technical_depth": "A rigorous BCI methods section must detail electrode placement coordinates, sampling frequencies, bandpass filter ranges, feature extraction mathematical windows, and decoding cross-validation strategies (such as k-fold or leave-one-out). Figures should transparently display variance, such as confidence intervals or standard error bars, rather than just single cherry-picked trials. Established evidence shows that standardized validation metrics are essential; open questions remain regarding how easily academic benchmarks generalize to unconstrained real-world home environments.",
+   "technical_depth": "Data leakage in neural decoding typically occurs during preprocessing steps like Z-score normalization, baseline correction, or feature selection (such as choosing the top ten most active channels). If these steps utilize statistics calculated from the entire dataset, future information from the test split contaminates the past training split. In time-series neural data, standard random k-fold cross-validation can also cause leakage because adjacent time bins share highly correlated brain signals; blocked cross-validation or chronological train-test splits must be used instead.",
    "misconceptions": [
-    "Misconception: If a paper is published in a prestigious journal, every single figure and claim is flawless.",
-    "Correction: Even peer-reviewed papers can contain limitations in sample size or overly idealized testing conditions that do not match real-world daily use."
+    {
+     "misconception": "If my cross-validation accuracy is high, my decoder is definitely ready for a real-time experiment.",
+     "correction": "High accuracy can simply be a symptom of severe data leakage, where the model is memorizing testing patterns rather than learning generalizable neural commands."
+    }
    ],
    "knowledge_check": [
     {
-     "question": "What is a recommended first step when starting to read a technical BCI paper?",
-     "answer": "Looking directly at the main figures to see the primary results before reading every word of the text."
+     "question": "What is data leakage in a BCI experiment?",
+     "answer": "When information from the testing dataset accidentally influences how the training dataset is processed or modeled."
     },
     {
-     "question": "Why is it important to check the methods section for validation details?",
-     "answer": "To determine whether the system was tested in a live, real-time interactive loop or only on safe offline recorded data."
+     "question": "Why is random k-fold cross-validation problematic for continuous neural time-series data?",
+     "answer": "Adjacent time samples in neural recordings are extremely similar, so random splitting lets training and testing sets share overlapping information."
     },
     {
-     "question": "What should you look for in graphs to check data reliability?",
-     "answer": "Measures of variance like error bars or confidence intervals, rather than just a single cherry-picked successful trial."
+     "question": "When should you compute normalization statistics like mean and standard deviation?",
+     "answer": "Only on the training set, and then apply those same values to the testing set."
     }
    ],
-   "exercise": "Find an open-access BCI or neuroscience abstract online. Without reading the full text yet, examine its primary figure and write down three questions about how the data in that figure was gathered or processed.",
-   "summary": "Reading BCI literature effectively means flipping the traditional reading order: inspect the figures first to find the core finding, then interrogate the methods to verify if the experimental design and data processing pipeline support that claim.",
-   "next_lesson": "Day 30: Introduction to replicating a basic BCI software pipeline from a protocol description.",
+   "exercise": "Review a past script where you processed neural data. Identify the exact line where data scaling or filtering happened, and check whether it occurred before or after you split your data into training and testing chunks.",
+   "summary": "Data leakage gives a false sense of security by artificially inflating decoder performance metrics, making proper data separation and chronological splitting essential for honest BCI evaluation.",
+   "next_lesson": "Day 31: Introduction to feature selection strategies for high-channel-count neural arrays.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Basic electronics calculations used in embedded interviews",
-   "explanation": "During embedded systems and robotics interviews, hiring managers frequently ask quick math questions to test your grasp of Ohm's Law and power dissipation. You do not need complex calculus, but you must instantly relate voltage, current, resistance, and power. For instance, calculating the correct current-limiting resistor for an LED prevents burning out your microcontroller pin.",
-   "practical_example": "Imagine you are wiring an indicator LED for a custom robot dashboard. The microcontroller supplies a 5V logic high signal, but the LED has a forward voltage drop of 2V and requires a safe operating current of 10mA. Using Ohm's Law (V = I * R), the voltage drop across the resistor is 5V - 2V = 3V. To find the resistance, divide 3V by 10mA (0.01A), which equals 300 ohms. You would pick a standard 330-ohm resistor.",
-   "exercise": "An analog sensor connected to your BCI hardware outputs a maximum voltage of 3.3V, and you need to limit the current through a protective resistor to 5mA. If the internal resistance of the sensor is negligible, what is the minimum resistance value you should choose?",
-   "model_answer": "Use Ohm's Law where resistance equals voltage divided by current: R = V / I. R = 3.3V / 0.005A = 660 ohms. You should select the next highest standard resistor value, such as 680 ohms, to ensure the current stays safely below 5mA.",
-   "why_it_works": "It demonstrates to an interviewer that you can safely bridge theoretical formulas with physical component choices, protecting hardware from accidental damage.",
-   "improvement_tip": "Practice converting milliamperes to amperes and milliwatts to watts mentally so you do not make simple unit-conversion mistakes under interview pressure.",
+   "topic": "C programming exercise: arrays, structs and bitwise operations",
+   "explanation": "In embedded systems, robotics, and BCI firmware, you often need to pack multiple small data flags into a single byte to save memory, organize related sensor readings using structs, and manage collections of sensor states using arrays. Bitwise operators (like AND, OR, and shifting) let you turn individual bits on or off without altering the rest of the byte, which is vital for configuring hardware registers.",
+   "practical_example": "Imagine configuring an EEG headset channel status register where an 8-bit byte represents 8 different diagnostic flags. Instead of using eight separate boolean variables, you pack them into one byte. You use a struct to group a sensor ID with its configuration byte, and an array to store data from multiple channels.",
+   "exercise": "Write a C struct named 'SensorChannel' containing an integer ID and an unsigned 8-bit integer for flags. Then, write a small code snippet using the bitwise OR operator to enable bit 3 (the error flag) on the flags field of a channel instance without changing the other bits.",
+   "model_answer": "struct SensorChannel { int id; unsigned char flags; }; struct SensorChannel ch1 = {1, 0x00}; ch1.flags |= (1 << 3);",
+   "why_it_works": "The expression `(1 << 3)` creates a mask where only the third bit is 1. Using the bitwise OR assignment operator (`|=`) ensures that any bit that is already 1 stays 1, and the third bit becomes 1, leaving all other bits untouched.",
+   "improvement_tip": "Always use `unsigned` types when doing bitwise operations in embedded C to avoid unexpected behavior with sign-extension during bit shifts.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Choose skills that can be demonstrated with projects or coursework",
-   "explanation": "Many engineering students list every single software or tool they have ever heard of in their LinkedIn skills section, from Python to advanced AI frameworks they only read about once. Recruiters looking for robotics, BCI, and embedded systems interns in India prefer a focused list of skills that you can actively prove through a tangible project or a graded university lab course.",
-   "practical_example": "Instead of listing thirty random tools like ROS, MATLAB, Verilog, Altium, Python, and C++, choose three or four core skills that match your actual work, such as C programming, Arduino-based sensor interfacing, and digital logic design, because you used them in your college microprocessors lab and your line-follower robot project.",
-   "exercise": "Look at the skills currently on your LinkedIn profile. Pick three technical skills related to robotics, BCI, or embedded systems that you can directly tie to a specific GitHub repository, a lab report, or a physical prototype you built. Remove any skill that you cannot back up with a concrete piece of work.",
-   "model_answer": "Skills kept on profile: Embedded C, Arduino, Circuit Debugging (Backed by my semester-long smart wheelchair prototype and microcontroller coursework). Skills removed: Advanced Neural Network Training, ROS2 (Since I have only watched tutorials and never built a project using them yet).",
-   "why_it_works": "When a recruiter or engineering manager sees a skill on your LinkedIn profile, they assume you can talk about it or use it on day one. By only listing skills tied to real projects or coursework, you prevent awkward interview questions and show that you are honest and practical.",
-   "improvement_tip": "As you finish your next semester project or build a new hardware module, add the new skill to your profile only after you push the code or documentation to your GitHub or portfolio.",
+   "topic": "Write a respectful networking message asking for advice",
+   "explanation": "When reaching out to engineers or researchers in robotics, BCI, or embedded systems on LinkedIn, asking for a job or internship right away rarely works. Professionals are busy and prefer helping students who genuinely want to learn about their career path or technical work. A good networking message is short, polite, mentions a specific detail about their work, and asks for guidance or advice rather than a favor.",
+   "practical_example": "Instead of messaging: 'Sir, I am looking for an embedded systems internship, please refer me,' you can write a message that mentions a specific project they shared, such as their work on low-power microcontroller firmware, and ask a brief question about how they started in that field.",
+   "exercise": "Find a professional on LinkedIn who works on a topic you like, such as wearable EEG headsets for BCI or ROS-based mobile robots in India. Draft a short message that references their work and asks for one piece of advice on how a student can build skills in that specific area.",
+   "model_answer": "Hi [Name], I've been following your posts about embedded firmware development for medical devices. As an engineering student in India trying to learn more about BCI hardware, I found your recent breakdown of SPI communication troubleshooting very helpful. If you have five minutes sometime, I would love to know what foundational skill you think students focus on too little when entering the embedded field. Thank you for your time!",
+   "why_it_works": "It shows you actually read their profile or posts instead of sending a copy-pasted spam message. By asking for advice instead of an internship, you lower the pressure and make it very easy for them to reply with a quick, helpful thought.",
+   "improvement_tip": "Keep your message under four sentences. Busy engineers will close long paragraphs immediately, but they can read and reply to a short, thoughtful question in seconds.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish (Smirnova 2023)",
-   "focus": "Engineering methods, technical limits, and ethical considerations of using brain organoids for biological computing.",
-   "explanation": "Researchers build advanced 3D brain organoids using stem cells, combining them with microfluidic systems for nutrient flow and microelectrode arrays to record and stimulate electrical activity. This setup aims to train organoids like computers using stimulus and response.",
-   "limits": "Brain organoids are currently very simple compared to human brains. Scaling them up, keeping them alive long-term, and recording massive neural networks reliably are major technical hurdles.",
-   "check": "high",
+   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
+   "focus": "Using tiny lab-grown human brain tissues, called brain organoids, to build a new type of biological computer capable of learning and memory.",
+   "explanation": "Researchers are combining stem cell science, advanced engineering, and brain organoids with computer interfaces. This setup allows them to send signals to the brain tissue, record its responses, and potentially use it to perform computing tasks.",
+   "limits": "The abstract mentions ongoing development of technologies like microfluidics and microelectrode arrays, but does not provide specific performance results or numbers regarding how well these computers actually work.",
+   "check": {
+    "question_1": "What is the main goal of organoid intelligence (OI)?",
+    "answer_1": "To harness lab-grown brain organoids for biological computing and study learning and memory.",
+    "question_2": "What technology is used to record signals from the brain organoids?",
+    "answer_2": "Novel 3D microelectrode arrays for high-resolution electrophysiological signaling.",
+    "question_3": "Are real-world devices part of the vision for OI?",
+    "answer_3": "Yes, connecting brain organoids with real-world sensors and output devices is part of the plan."
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.3389/fsci.2023.1017235",
    "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "4 of 5",
+   "day": "5 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "A high-performance speech neuroprosthesis",
-   "focus": "Engineering, limits and ethics of a brain-computer interface that translates brain signals into text for people with paralysis.",
-   "explanation": "The study used brain implants to record nerve activity when a participant with paralysis tried to speak. Computer models then translated these signals into words, reaching speeds and vocabulary sizes much larger than previous attempts.",
-   "limits": "The research is based on a single participant with ALS, meaning it needs further testing on more people to ensure it works broadly and safely.",
-   "check": "high",
+   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
+   "focus": "Decoding brain signals into text to help paralyzed people communicate quickly and accurately using a large vocabulary.",
+   "explanation": "This study tested a brain-computer interface that reads brain activity using tiny sensors placed inside the brain. When a participant with paralysis tried to speak, the system translated those brain signals into words on a screen at a much faster speed and with fewer errors than previous technology.",
+   "limits": "The research is based on a single participant and was tested on specific vocabulary sizes, meaning it needs further testing to see if it works as well for a broader group of people.",
+   "check": {
+    "question_1": "What is the main goal of this speech neuroprosthesis?",
+    "answer_1": "To restore fast communication for people with paralysis by turning attempted speech into written text.",
+    "question_2": "How was the brain activity recorded in this study?",
+    "answer_2": "Using tiny microelectrode arrays placed directly inside the brain's cortex.",
+    "question_3": "How does the decoding speed compare to natural conversation?",
+    "answer_3": "It achieved 62 words per minute, which is much faster than previous records and gets closer to the normal conversation speed of about 160 words per minute."
+   },
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/s41586-023-06377-x",
    "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "4 of 5",
+   "day": "5 of 5",
    "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
   },
   "github": {
    "project_name": "ros-navigation/navigation2",
-   "day": "2 of 3",
-   "theme": "How it works",
-   "explanation": "Based on the project metadata and README, Navigation2 (or Nav2) is a navigation framework and system built for ROS 2. Written primarily in C++, it helps robots move safely from point A to point B by handling mapping, planning, and movement. The README links out to extensive documentation covering core concepts, setup guides, plugins, and tutorials, showing that the system relies on a modular plugin architecture to configure how robots perceive their environment and plan paths.",
+   "investigation_day": "Day 3 of 3: Run it in simulation and engineering judgement",
+   "repository_summary": "Nav2 is a ROS 2 navigation framework written primarily in C++. It helps robots move safely and autonomously from point to point.",
+   "simulation_and_testing_notes": "While actual execution of code was not performed, the repository provides comprehensive links to configuration guides, tutorials, and Docker containers to help developers test and run the system safely in virtual environments.",
+   "engineering_judgement": "Based on active build statuses for multiple ROS 2 distributions (such as Humble and Jazzy) and strong corporate sponsorship, Nav2 appears to be a robust, actively maintained framework suitable for production-grade robotics navigation.",
+   "small_challenge": "Review the available setup guides and identify which ROS 2 distribution matches your current local operating system environment.",
+   "knowledge_check": "What primary programming language is used to build the Navigation2 framework according to the repository metadata?",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
-   "small_challenge": "Explore the official documentation links provided in the README (such as the Concepts or Configuration Guide) to identify at least two core plugins used in the Nav2 stack.",
-   "knowledge_check": "What primary programming language is used for the Navigation2 repository according to the metadata?",
    "verified_metadata": {
     "full_name": "ros-navigation/navigation2",
     "html_url": "https://github.com/ros-navigation/navigation2",
     "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-12-30T01:03:33Z",
+    "pushed_at": "2026-12-30T23:06:18Z",
     "language": "C++",
     "archived": false,
     "license": "NOASSERTION"
-   }
+   },
+   "day": "3 of 3"
   },
   "news": {
    "items": [
     {
-     "category": "Product",
-     "url": "https://www.therobotreport.com/finding-tiny-lung-tumors-just-the-beginning-for-intuitives-ion-robot/",
-     "what": "Intuitive's Ion robot navigates complex lung airways to locate and biopsy small tumors.",
-     "who": "Intuitive",
-     "how": "The robot utilizes fiber-optic shape-sensing technology to move through airways. Background (general knowledge): Fiber-optic shape sensing uses light pulses to determine the precise position and shape of a flexible tool inside a body.",
-     "why": "To assist medical professionals in identifying and testing tiny tumors within the lungs.",
-     "limits": "Not stated in the source excerpt",
-     "learn": "Not stated in the source excerpt",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Finding tiny lung tumors is just the beginning for Intuitive\u2019s Ion robot",
-     "published": "2026-12-24",
-     "source": "The Robot Report"
-    },
-    {
      "category": "Research",
-     "url": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
-     "what": "Collaborative kitchen robots from France, Germany, and Portugal successfully cleared tables and loaded dishwashers.",
-     "who": "European Union teams",
-     "how": "The robots performed tasks in a coordinated manner during a showcase at the European Parliament. Background (general knowledge): Coordinated robotics involves multiple machines communicating and sharing tasks to achieve a common goal.",
-     "why": "To demonstrate a coordinated, multi-national robotics strategy for the European Union.",
-     "limits": "The robots moved slowly and deliberately.",
-     "learn": "Not stated in the source excerpt",
+     "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+     "what": "An automated laboratory system capable of performing optics experiments.",
+     "who": "Not stated in the source excerpt",
+     "how": "The system runs experiments autonomously. Background (general knowledge): Autonomous labs use robotic arms and AI to manage experimental setups, reducing the need for constant manual intervention by scientists.",
+     "why": "To increase the testing speed of advanced materials used in areas like quantum tech, sensors, and solar cells.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Autonomous labs can accelerate material science development.",
      "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Robotics roadmaps from around the world spotlight of the month: European Union",
-     "published": "2026-12-28",
+     "title": "Robotic lab sets up and runs optics experiments on demand",
+     "published": "2026-12-30",
      "source": "Robohub"
     },
     {
-     "category": "Industry view",
-     "url": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
-     "what": "Locus Robotics identified key factors needed to scale robot usage in the coming year.",
-     "who": "Locus Robotics",
-     "how": "Focusing on infrastructure beyond AI, specifically fleet reliability, operational efficiency, safety, and return on investment (ROI).",
-     "why": "To ensure that robotics deployments can be successfully expanded in 2027.",
+     "category": "Business",
+     "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+     "what": "Ten major robotics companies secured funding rounds exceeding $1 billion each.",
+     "who": "Waymo, Zipline, Physical Intelligence, and NEURA Robotics.",
+     "how": "Securing massive capital investments to support company growth.",
+     "why": "To finance large-scale robotics development and operations.",
      "limits": "Not stated in the source excerpt",
-     "learn": "Not stated in the source excerpt",
+     "learn": "The robotics industry experienced significant capital investment in 2026.",
      "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Why scaling robotics in 2027 requires more than AI",
-     "published": "2026-12-23",
+     "title": "10 robotics funding deals worth more than $1B in 2026",
+     "published": "2026-12-30",
      "source": "The Robot Report"
     }
    ]
@@ -209,13 +202,31 @@
   "jobs": {
    "items": [
     {
-     "title": "Robotics Research Engineer",
+     "title": "Founding Robotics Engineer - Navigation and Safety",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "London",
-     "published": "2026-12-29",
+     "location": "Stuttgart",
+     "published": "2026-12-30",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/arthur/robotics-research-engineer-london-375581",
-     "company": "Arthur"
+     "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-420952",
+     "company": "Z3 Industries GmbH"
+    },
+    {
+     "title": "Founding Robotics Engineer - Manipulation",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Stuttgart",
+     "published": "2026-12-30",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-486773",
+     "company": "Z3 Industries GmbH"
+    },
+    {
+     "title": "Founding Robotics Engineer - Simulation / RL",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Stuttgart",
+     "published": "2026-12-30",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-333931",
+     "company": "Z3 Industries GmbH"
     },
     {
      "title": "Electronics Engineer - Embedded Hardware, Electronics Design",
@@ -236,31 +247,22 @@
      "company": "Coprod"
     },
     {
-     "title": "IoT Embedded Systems Engineer",
+     "title": "Production Quality Control Specialist (Software/Electronics)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Bern, Berne, Switzerland",
-     "published": "2026-12-27",
+     "location": "Z\u00fcrich",
+     "published": "2026-12-30",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-202861",
-     "company": "SwissPeak Partners GmbH"
+     "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/production-quality-control-specialist-software-electronics-zurich-216316",
+     "company": "Wingtra 2"
     },
     {
-     "title": "SPS-Programmierer / Steuerungstechniker (w/m/d)",
+     "title": "Product Manager \u2013 Optical Control System (D/F/M)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Wangen im Allg\u00e4u",
-     "published": "2026-12-29",
+     "location": "Delft",
+     "published": "2026-12-30",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598",
-     "company": "NOVAPAC Verpackungsmaschinen GmbH"
-    },
-    {
-     "title": "SPS Programmierer",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Bad Friedrichshall",
-     "published": "2026-12-29",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/ehatec-gmbh/sps-programmierer-bad-friedrichshall-437791",
-     "company": "EHATEC GmbH"
+     "url": "https://www.arbeitnow.nl/jobs/companies/qphox/product-manager-optical-control-system-delft-444803",
+     "company": "Qphox"
     },
     {
      "title": "Software Engineer - EtherCAT & Real-Time Systems",
@@ -270,15 +272,6 @@
      "source": "Arbeitnow",
      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/software-engineer-ethercat-real-time-systems-lausanne-381000",
      "company": "Coprod"
-    },
-    {
-     "title": "Automation Engineer / SPS-Programmierer",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Thun",
-     "published": "2026-12-28",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
-     "company": "Synovolt AG"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
