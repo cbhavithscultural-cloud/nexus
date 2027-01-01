@@ -1,0 +1,240 @@
+{
+ "v": 2,
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:04:15.545733+05:30",
+ "status": {
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): model returned no usable items",
+  "jobs": "ok"
+ },
+ "sections": {
+  "oi_lesson": {
+   "objective": "Understand how hidden variations in lab conditions, cell batches, and growth supplies create inconsistencies in brain organoid experiments, and learn how to recognize and reduce these batch effects.",
+   "why_it_matters": "If every batch of mini-brains grows slightly differently due to unseen factors, scientists cannot tell if a change in brain activity is caused by a new drug or just random lab variation. Managing consistency is vital for reliable biological computing.",
+   "prerequisites": [
+    "Basic knowledge of how brain organoids are grown in liquid nutrient broths.",
+    "Familiarity with the importance of having standard control groups in experiments."
+   ],
+   "simple_explanation": "Imagine baking dozens of bread loaves using the exact same recipe, but each batch rises differently because the kitchen temperature changes slightly or the flour brand varies. In organoid science, these invisible differences between groups of cell cultures are called batch effects. Because living cells react to tiny changes in their environment, keeping experiments consistent is one of the hardest challenges in the lab.",
+   "step_by_step": [
+    "Identify potential sources of variation, such as different incubator shelves, varying liquid media brands, or slight differences in pipetting technique by researchers.",
+    "Group organoids carefully so that test samples and control samples come from the exact same batch, rather than comparing a fresh batch to an old one.",
+    "Track environmental metrics like temperature, pH levels, and humidity logs for every culture incubator to spot shifts early.",
+    "Use statistical tools to compare the overall data patterns of different batches, revealing if one group is behaving unusually due to technical errors rather than biology."
+   ],
+   "technical_depth": "Batch effects arise from non-biological technical variations introduced during handling, reagent lot changes, or environmental micro-fluctuations. In multi-batch genomic or electrophysiological datasets, these technical factors often mask subtle biological differences. Standardizing protocols, using pooled tissue samples, and applying normalization algorithms (such as combat-seq or median-centering) help mathematically adjust for batch-to-batch discrepancies during data analysis.",
+   "misconceptions": [
+    "Misconception: All brain organoids grown in the same room naturally develop identical cellular networks.",
+    "Fact: Living cells are extremely sensitive; even two dishes sitting on different shelves of the same incubator can experience tiny temperature or gas gradients that change their growth.",
+    "Misconception: Advanced computers can always fix messy, inconsistent data later.",
+    "Fact: Mathematical corrections cannot completely restore data ruined by poor experimental design or poorly matched control groups."
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is a batch effect in cell culture?",
+     "answer": "Non-biological variations caused by differences in lab supplies, handling, or environment that make separate groups of cultures differ from one another."
+    },
+    {
+     "question": "Why is it risky to compare an experimental drug tested on a new batch of organoids against a control group from an older batch?",
+     "answer": "Differences in the batches might skew the results, making it unclear whether the drug or the batch variation caused the observed change."
+    },
+    {
+     "question": "What is one way researchers try to minimize batch effects?",
+     "answer": "By standardizing protocols, tracking environmental logs, and ensuring test and control groups come from the same cell batch."
+    }
+   ],
+   "exercise": "Review a past lab log or create a hypothetical schedule for growing two sets of organoids. List three specific variables (like reagent brand, incubator shelf, or feeding time) that could inadvertently create a batch effect, and write down one step to control each variable.",
+   "summary": "Reproducibility relies on recognizing and controlling batch effects\u2014the hidden technical variations that alter cell growth between different lab sessions. Careful tracking and smart experimental design ensure that biological measurements reflect true changes rather than random lab inconsistencies.",
+   "next_lesson": "Day 32: Quality control metrics for evaluating organoid health and structural integrity.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "bci_lesson": {
+   "objective": "Understand why laboratory BCI success often differs from real-world home performance and learn how to identify testing gaps.",
+   "why_it_matters": "A brain-computer interface that works well in a controlled laboratory setting may struggle in a noisy, unpredictable home environment. Recognizing these limitations helps developers build safer, more reliable devices for everyday users.",
+   "prerequisites": [
+    "Basic awareness of offline versus online BCI evaluation methods",
+    "Familiarity with how hardware noise and motion artifacts affect neural signals"
+   ],
+   "simple_explanation": "Imagine learning to drive a car on a flat, empty testing track with a mechanic sitting right next to you. That is a laboratory BCI test. Now imagine driving that same car on a busy, bumpy city street during rush hour while it rains. That is real-world clinical translation. Laboratory tests use pristine equipment, quiet rooms, and expert supervision. Real-world environments introduce unpredictable distractions, hardware shifting, and fatigue.",
+   "step_by_step": [
+    "Step 1: Review the controlled laboratory setup, noting ideal signal quality, stable electrode contact, and minimal user distractions.",
+    "Step 2: Identify environmental variables absent in the lab, such as household electrical interference, temperature changes, and sudden body movements.",
+    "Step 3: Compare user demographics; lab studies often test healthy volunteers or highly trained individuals, while real-world users have diverse health profiles and varying daily energy levels.",
+    "Step 4: Analyze upkeep requirements, contrasting daily engineering assistance in a lab with independent maintenance at home."
+   ],
+   "technical_depth": "Clinical translation requires bridging the gap between proof-of-concept accuracy and longitudinal reliability. In a lab, high signal-to-noise ratios are maintained through frequent recalibration by technical staff. In contrast, real-world deployment faces non-stationarity in neural signals caused by glial scarring around implanted arrays, slight hardware micro-movements, and physiological shifts like hydration or fatigue. Decoders must either adapt robustly to these changes or rely on automated feature stabilization to prevent performance degradation over weeks of unmonitored use.",
+   "misconceptions": [
+    {
+     "myth": "If a BCI achieves high accuracy in a research paper, it is ready for patients to use at home.",
+     "fact": "Research papers usually report performance under optimal, short-term conditions with dedicated technical support, which does not guarantee success in daily independent living."
+    }
+   ],
+   "knowledge_check": [
+    {
+     "question": "What is a major difference between a laboratory BCI test and home deployment?",
+     "answer": "Laboratories offer controlled environments with expert support, whereas homes involve unpredictable noise, distractions, and lack of technical assistance."
+    },
+    {
+     "question": "Why do neural signal patterns change over long periods outside the lab?",
+     "answer": "Factors like tissue response around implants, tiny shifts in hardware position, and daily physiological changes alter signal properties."
+    },
+    {
+     "question": "True or False: High laboratory decoding accuracy guarantees that a device requires zero maintenance at home.",
+     "answer": "False. Devices still require calibration, troubleshooting, and power management that users or caregivers must handle."
+    }
+   ],
+   "exercise": "Write a short list of three everyday household occurrences (such as a ringing doorbell, a sudden physical stretch, or Wi-Fi interference) and explain how each could temporarily disrupt a neural decoding algorithm tested only in a quiet lab.",
+   "summary": "Laboratory tests prove that a BCI concept is possible under ideal conditions, but translating it to the real world requires accounting for user fatigue, environmental noise, and the absence of technical experts.",
+   "next_lesson": "Day 32: Introduction to regulatory pathways and clinical trial phases for medical-grade BCI devices.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "internship": {
+   "topic": "Debug a motor-control problem systematically",
+   "explanation": "When a robot motor refuses to spin or twitches erratically, do not randomly swap wires or rewrite entire programs. Systematic motor debugging splits the system into logical layers: power supply, control signals from the microcontroller, driver hardware, and the motor itself. You isolate where the signal breaks by testing each layer independently.",
+   "practical_example": "Imagine your DC motor on a line-following robot does not turn on when you command it via code. Instead of guessing, you check the power rails with a multimeter to ensure the motor driver has enough voltage, verify that your PWM control pin outputs a switching signal using an oscilloscope or LED indicator, and test if the motor spins directly when connected safely to a bench power supply.",
+   "exercise": "List the four sequential checkpoints you would inspect if a stepper motor vibrates in place instead of rotating when executing your embedded C movement script.",
+   "model_answer": "1. Check phase wiring to ensure coils are not misconnected. 2. Verify power supply current capacity to rule out voltage drops. 3. Test control step and direction pins from the microcontroller using a logic analyzer. 4. Inspect driver current-limit potentiometer settings.",
+   "why_it_works": "Breaking a complex hardware-software interaction into clear sequential domains prevents panic, saves lab time, and demonstrates professional engineering methodology during interviews.",
+   "improvement_tip": "Always prioritize safety by turning off power before unplugging motor terminals, and verify your ground connections are shared between logic and motor power sources.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "linkedin": {
+   "topic": "Turn a project task into a measurable resume bullet without inventing numbers",
+   "explanation": "When writing bullet points for your LinkedIn profile or resume, recruiters prefer facts over vague tasks. Beginners often make the mistake of guessing or inventing numbers to sound impressive, like claiming an arbitrary accuracy rate. Instead, you can show measurable impact by describing the scope, constraints, or frequency of your work without fabricating false metrics.",
+   "practical_example": "Instead of writing 'Worked on an Arduino line-follower robot and made it fast', or falsely claiming 'Achieved 100 percent obstacle avoidance accuracy', focus on verifiable facts. Write about the physical constraints or the tuning process, such as 'Calibrated PID constants for dual DC motors to stabilize line-tracking on a custom acrylic chassis.'",
+   "exercise": "Look at one project task in your notes for an embedded systems, robotics, or BCI project. Write a draft bullet point that explains what you built, which tools you used, and a real constraint or scope detail, without making up fake percentages or performance numbers.",
+   "model_answer": "Programmed an ESP32 microcontroller in C++ to read raw sensor data from an MPU6050 accelerometer over I2C, reducing loop latency during real-time tilt orientation logging.",
+   "why_it_works": "This approach highlights the exact hardware, communication protocol, and programming language used. It tells a recruiter precisely what you did and the technical challenge you solved, keeping your profile completely honest while still looking professional.",
+   "improvement_tip": "If you are unsure of your exact quantitative results, focus on scale and scope instead\u2014such as the number of pins configured, the communication protocol used, or the frequency of data logging.",
+   "confidence": "Unverified: AI-written from model knowledge, no live sources"
+  },
+  "oi_paper": {
+   "paper": "Cerebral organoids model human brain development and microcephaly (Lancaster 2013)",
+   "focus": "Growing tiny, three-dimensional brain-like structures in the lab using human stem cells to study early brain growth and disorders.",
+   "explanation": "Standard lab models like mice do not always match how the human brain develops. Researchers created these miniature brain tissues to better understand human brain formation and conditions like microcephaly, a disorder where the head and brain are significantly smaller than usual.",
+   "limits": "Since the Crossref abstract was empty, this explanation relies on general scientific knowledge about what this landmark 2013 Nature paper achieved.",
+   "check": {
+    "abstract_available": false,
+    "confidence": "medium"
+   },
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "bci_paper": {
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
+   "focus": "Introducing and defining brain-computer interfaces (BCIs) as a way for people to send messages or command devices using brain signals instead of muscles.",
+   "explanation": "Because the original abstract is empty, general knowledge of this paper indicates it was written to help scientists and medical professionals understand how BCIs bypass normal nerve and muscle pathways. It exists to provide a shared starting point and framework for a brand new field of technology aimed at helping people with severe physical disabilities.",
+   "limits": "The official abstract text was missing from the provided metadata, so this explanation relies on general knowledge of the paper's widely known historical impact rather than the specific text of the abstract.",
+   "check": "high",
+   "confidence": "Preliminary: AI explanation of a verified record",
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
+  },
+  "github": {
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "description": "A collection of software packages built for the TurtleBot3 robot, primarily written in C++ and made available under the Apache-2.0 license.",
+   "key_components": [
+    "Core robot packages",
+    "Simulation tools",
+    "Machine learning and application add-ons",
+    "Hardware drivers for sensors and control boards"
+   ],
+   "learning_resources": [
+    "Official manuals for the robot and related software development kits",
+    "Video playlists covering setup and operation",
+    "Community spaces like the ROS forum and Discord channel"
+   ],
+   "beginner_challenge": "Explore the official documentation link provided in the README to find the hardware and software prerequisites for setting up a TurtleBot3.",
+   "knowledge_check": "What is the primary programming language identified for this repository?",
+   "knowledge_check_answer": "C++",
+   "confidence": "Based on verified repo metadata and README excerpt; code was not run",
+   "verified_metadata": {
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-18T07:39:02Z",
+    "language": "C++",
+    "archived": false,
+    "license": "Apache-2.0"
+   }
+  },
+  "news": {
+   "items": [
+    {
+     "category": "Research",
+     "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+     "what": "An automated laboratory system capable of performing optics experiments.",
+     "who": "Not stated in the source excerpt",
+     "how": "The system runs experiments autonomously. Background (general knowledge): Autonomous labs use robotic arms and AI to manage experimental setups, reducing the need for constant manual intervention by scientists.",
+     "why": "To increase the testing speed of advanced materials used in areas like quantum tech, sensors, and solar cells.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Autonomous labs can accelerate material science development.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "Robotic lab sets up and runs optics experiments on demand",
+     "published": "2026-12-30",
+     "source": "Robohub"
+    },
+    {
+     "category": "Business",
+     "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+     "what": "Ten major robotics companies secured funding rounds exceeding $1 billion each.",
+     "who": "Waymo, Zipline, Physical Intelligence, and NEURA Robotics.",
+     "how": "Securing massive capital investments to support company growth.",
+     "why": "To finance large-scale robotics development and operations.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "The robotics industry experienced significant capital investment in 2026.",
+     "confidence": "Single-source report (feed excerpt only). Open the original source.",
+     "title": "10 robotics funding deals worth more than $1B in 2026",
+     "published": "2026-12-30",
+     "source": "The Robot Report"
+    }
+   ]
+  },
+  "jobs": {
+   "items": [
+    {
+     "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Delft",
+     "published": "2026-12-31",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
+     "company": "Fiducial"
+    },
+    {
+     "title": "Embedded Linux Engineer (Yocto Specialist)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Paris",
+     "published": "2026-12-31",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/genesis/embedded-linux-engineer-yocto-specialist-paris-371539",
+     "company": "Genesis"
+    },
+    {
+     "title": "Lead Product Engineer - Electronic Control Systems",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Toomebridge, Northern Ireland, United Kingdom",
+     "published": "2026-12-31",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/lead-product-engineer-electronic-control-systems-toomebridge-71404",
+     "company": "OnTarget Communications"
+    }
+   ],
+   "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
+   "note": "Includes relevant internships, graduate/fresher roles, and non-senior experienced roles. India and remote roles are prioritized when available; international roles may also appear. Listings are not guaranteed to remain open."
+  }
+ }
+}

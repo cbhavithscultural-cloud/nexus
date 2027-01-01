@@ -1,171 +1,175 @@
 {
  "v": 2,
- "date": "2026-12-31",
- "generated_at": "2026-12-31T08:21:01.412401+05:30",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:04:15.545733+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
-  "news": "ok (reused from today's successful run)",
-  "jobs": "ok (reused from today's successful run)"
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
+  "news": "failed (kept previous): model returned no usable items",
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Learn how to break down and objectively evaluate a scientific abstract in organoid research.",
-   "why_it_matters": "Research summaries are your first window into new discoveries. Knowing how to read them critically keeps you from falling for hype and helps you spot weak claims before spending time on a full paper.",
-   "prerequisites": "Basic familiarity with how organoid experiments are structured and the difference between biological facts and hype.",
-   "simple_explanation": "An abstract is a short paragraph summarizing a scientific paper. Reading it critically means looking past exciting opening sentences to check if the actual methods and results support the main conclusion.",
-   "step_by_step": [
-    "Read the background sentence to understand the broad goal, but ignore any marketing-style hype.",
-    "Locate the method used to see if the researchers actually grew tissue, recorded electricity, or used imaging.",
-    "Examine the main result sentence to see what was actually measured numerically, rather than what it supposedly means.",
-    "Look at the final conclusion to check if it matches the actual evidence presented or if it overreaches."
+   "objective": "Understand how hidden variations in lab conditions, cell batches, and growth supplies create inconsistencies in brain organoid experiments, and learn how to recognize and reduce these batch effects.",
+   "why_it_matters": "If every batch of mini-brains grows slightly differently due to unseen factors, scientists cannot tell if a change in brain activity is caused by a new drug or just random lab variation. Managing consistency is vital for reliable biological computing.",
+   "prerequisites": [
+    "Basic knowledge of how brain organoids are grown in liquid nutrient broths.",
+    "Familiarity with the importance of having standard control groups in experiments."
    ],
-   "technical_depth": "Scientific abstracts follow a structured layout: Background, Methods, Results, and Conclusions. In organoid intelligence papers, watch out for transition words like 'suggests' versus 'proves'. Authors frequently use strong verbs in conclusions that are not fully backed by the summary's brief statistical statements.",
+   "simple_explanation": "Imagine baking dozens of bread loaves using the exact same recipe, but each batch rises differently because the kitchen temperature changes slightly or the flour brand varies. In organoid science, these invisible differences between groups of cell cultures are called batch effects. Because living cells react to tiny changes in their environment, keeping experiments consistent is one of the hardest challenges in the lab.",
+   "step_by_step": [
+    "Identify potential sources of variation, such as different incubator shelves, varying liquid media brands, or slight differences in pipetting technique by researchers.",
+    "Group organoids carefully so that test samples and control samples come from the exact same batch, rather than comparing a fresh batch to an old one.",
+    "Track environmental metrics like temperature, pH levels, and humidity logs for every culture incubator to spot shifts early.",
+    "Use statistical tools to compare the overall data patterns of different batches, revealing if one group is behaving unusually due to technical errors rather than biology."
+   ],
+   "technical_depth": "Batch effects arise from non-biological technical variations introduced during handling, reagent lot changes, or environmental micro-fluctuations. In multi-batch genomic or electrophysiological datasets, these technical factors often mask subtle biological differences. Standardizing protocols, using pooled tissue samples, and applying normalization algorithms (such as combat-seq or median-centering) help mathematically adjust for batch-to-batch discrepancies during data analysis.",
    "misconceptions": [
-    "Misconception: If an abstract claims a breakthrough, the entire paper must have solved a major computing problem. Reality: Abstracts highlight the most positive interpretation of pilot data.",
-    "Misconception: You can fully trust a study based solely on its abstract. Reality: Abstracts omit important limitations, error margins, and control groups that are hidden away in the full text."
+    "Misconception: All brain organoids grown in the same room naturally develop identical cellular networks.",
+    "Fact: Living cells are extremely sensitive; even two dishes sitting on different shelves of the same incubator can experience tiny temperature or gas gradients that change their growth.",
+    "Misconception: Advanced computers can always fix messy, inconsistent data later.",
+    "Fact: Mathematical corrections cannot completely restore data ruined by poor experimental design or poorly matched control groups."
    ],
    "knowledge_check": [
     {
-     "question": "What are the four standard sections usually found in a structured research abstract?",
-     "answer": "Background, Methods, Results, and Conclusions."
+     "question": "What is a batch effect in cell culture?",
+     "answer": "Non-biological variations caused by differences in lab supplies, handling, or environment that make separate groups of cultures differ from one another."
     },
     {
-     "question": "Why should you be cautious of dramatic claims in an abstract's conclusion?",
-     "answer": "Conclusions often overstate what the actual data and control groups prove."
+     "question": "Why is it risky to compare an experimental drug tested on a new batch of organoids against a control group from an older batch?",
+     "answer": "Differences in the batches might skew the results, making it unclear whether the drug or the batch variation caused the observed change."
     },
     {
-     "question": "What hidden details are typically missing from a short abstract?",
-     "answer": "Methodological limitations, precise error margins, and full control group comparisons."
+     "question": "What is one way researchers try to minimize batch effects?",
+     "answer": "By standardizing protocols, tracking environmental logs, and ensuring test and control groups come from the same cell batch."
     }
    ],
-   "exercise": "Find a publicly available summary of a neural tissue study. Highlight the sentence describing the method, circle the sentence describing the result, and write down one question about missing details that the summary leaves unanswered.",
-   "summary": "Critical abstract reading protects you from hype by teaching you to separate broad claims from actual measured results.",
-   "next_lesson": "Day 31: Spotting logical gaps and overclaimed intelligence in neuroscience headlines.",
+   "exercise": "Review a past lab log or create a hypothetical schedule for growing two sets of organoids. List three specific variables (like reagent brand, incubator shelf, or feeding time) that could inadvertently create a batch effect, and write down one step to control each variable.",
+   "summary": "Reproducibility relies on recognizing and controlling batch effects\u2014the hidden technical variations that alter cell growth between different lab sessions. Careful tracking and smart experimental design ensure that biological measurements reflect true changes rather than random lab inconsistencies.",
+   "next_lesson": "Day 32: Quality control metrics for evaluating organoid health and structural integrity.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand the concept of data leakage in neural decoding experiments and learn how to properly isolate training data from testing data.",
-   "why_it_matters": "If information from your testing set accidentally leaks into your training set, your decoder will look artificially brilliant during evaluation, only to fail completely when tested on truly unseen brain signals.",
+   "objective": "Understand why laboratory BCI success often differs from real-world home performance and learn how to identify testing gaps.",
+   "why_it_matters": "A brain-computer interface that works well in a controlled laboratory setting may struggle in a noisy, unpredictable home environment. Recognizing these limitations helps developers build safer, more reliable devices for everyday users.",
    "prerequisites": [
-    "Basic familiarity with training machine learning models on neural data",
-    "Understanding of the difference between training sets and testing sets"
+    "Basic awareness of offline versus online BCI evaluation methods",
+    "Familiarity with how hardware noise and motion artifacts affect neural signals"
    ],
-   "simple_explanation": "Imagine studying for an exam using a practice test that contains the exact same questions as the final grading exam. You will get a perfect score, but that high grade does not mean you actually understand the subject. Data leakage happens when information from your test dataset sneaks into your training dataset before you build your decoder.",
+   "simple_explanation": "Imagine learning to drive a car on a flat, empty testing track with a mechanic sitting right next to you. That is a laboratory BCI test. Now imagine driving that same car on a busy, bumpy city street during rush hour while it rains. That is real-world clinical translation. Laboratory tests use pristine equipment, quiet rooms, and expert supervision. Real-world environments introduce unpredictable distractions, hardware shifting, and fatigue.",
    "step_by_step": [
-    "Step 1: Always split your recorded neural data into a training set and a testing set *before* you do any heavy mathematical processing, scaling, or feature selection.",
-    "Step 2: If you calculate the average firing rate of a neuron across the entire recording session and use that average to normalize your data, you have caused data leakage.",
-    "Step 3: Train your decoder using only the parameters derived from the training set.",
-    "Step 4: Apply those exact same parameters to transform your testing set without recalculating anything on the test data."
+    "Step 1: Review the controlled laboratory setup, noting ideal signal quality, stable electrode contact, and minimal user distractions.",
+    "Step 2: Identify environmental variables absent in the lab, such as household electrical interference, temperature changes, and sudden body movements.",
+    "Step 3: Compare user demographics; lab studies often test healthy volunteers or highly trained individuals, while real-world users have diverse health profiles and varying daily energy levels.",
+    "Step 4: Analyze upkeep requirements, contrasting daily engineering assistance in a lab with independent maintenance at home."
    ],
-   "technical_depth": "Data leakage in neural decoding typically occurs during preprocessing steps like Z-score normalization, baseline correction, or feature selection (such as choosing the top ten most active channels). If these steps utilize statistics calculated from the entire dataset, future information from the test split contaminates the past training split. In time-series neural data, standard random k-fold cross-validation can also cause leakage because adjacent time bins share highly correlated brain signals; blocked cross-validation or chronological train-test splits must be used instead.",
+   "technical_depth": "Clinical translation requires bridging the gap between proof-of-concept accuracy and longitudinal reliability. In a lab, high signal-to-noise ratios are maintained through frequent recalibration by technical staff. In contrast, real-world deployment faces non-stationarity in neural signals caused by glial scarring around implanted arrays, slight hardware micro-movements, and physiological shifts like hydration or fatigue. Decoders must either adapt robustly to these changes or rely on automated feature stabilization to prevent performance degradation over weeks of unmonitored use.",
    "misconceptions": [
     {
-     "misconception": "If my cross-validation accuracy is high, my decoder is definitely ready for a real-time experiment.",
-     "correction": "High accuracy can simply be a symptom of severe data leakage, where the model is memorizing testing patterns rather than learning generalizable neural commands."
+     "myth": "If a BCI achieves high accuracy in a research paper, it is ready for patients to use at home.",
+     "fact": "Research papers usually report performance under optimal, short-term conditions with dedicated technical support, which does not guarantee success in daily independent living."
     }
    ],
    "knowledge_check": [
     {
-     "question": "What is data leakage in a BCI experiment?",
-     "answer": "When information from the testing dataset accidentally influences how the training dataset is processed or modeled."
+     "question": "What is a major difference between a laboratory BCI test and home deployment?",
+     "answer": "Laboratories offer controlled environments with expert support, whereas homes involve unpredictable noise, distractions, and lack of technical assistance."
     },
     {
-     "question": "Why is random k-fold cross-validation problematic for continuous neural time-series data?",
-     "answer": "Adjacent time samples in neural recordings are extremely similar, so random splitting lets training and testing sets share overlapping information."
+     "question": "Why do neural signal patterns change over long periods outside the lab?",
+     "answer": "Factors like tissue response around implants, tiny shifts in hardware position, and daily physiological changes alter signal properties."
     },
     {
-     "question": "When should you compute normalization statistics like mean and standard deviation?",
-     "answer": "Only on the training set, and then apply those same values to the testing set."
+     "question": "True or False: High laboratory decoding accuracy guarantees that a device requires zero maintenance at home.",
+     "answer": "False. Devices still require calibration, troubleshooting, and power management that users or caregivers must handle."
     }
    ],
-   "exercise": "Review a past script where you processed neural data. Identify the exact line where data scaling or filtering happened, and check whether it occurred before or after you split your data into training and testing chunks.",
-   "summary": "Data leakage gives a false sense of security by artificially inflating decoder performance metrics, making proper data separation and chronological splitting essential for honest BCI evaluation.",
-   "next_lesson": "Day 31: Introduction to feature selection strategies for high-channel-count neural arrays.",
+   "exercise": "Write a short list of three everyday household occurrences (such as a ringing doorbell, a sudden physical stretch, or Wi-Fi interference) and explain how each could temporarily disrupt a neural decoding algorithm tested only in a quiet lab.",
+   "summary": "Laboratory tests prove that a BCI concept is possible under ideal conditions, but translating it to the real world requires accounting for user fatigue, environmental noise, and the absence of technical experts.",
+   "next_lesson": "Day 32: Introduction to regulatory pathways and clinical trial phases for medical-grade BCI devices.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "C programming exercise: arrays, structs and bitwise operations",
-   "explanation": "In embedded systems, robotics, and BCI firmware, you often need to pack multiple small data flags into a single byte to save memory, organize related sensor readings using structs, and manage collections of sensor states using arrays. Bitwise operators (like AND, OR, and shifting) let you turn individual bits on or off without altering the rest of the byte, which is vital for configuring hardware registers.",
-   "practical_example": "Imagine configuring an EEG headset channel status register where an 8-bit byte represents 8 different diagnostic flags. Instead of using eight separate boolean variables, you pack them into one byte. You use a struct to group a sensor ID with its configuration byte, and an array to store data from multiple channels.",
-   "exercise": "Write a C struct named 'SensorChannel' containing an integer ID and an unsigned 8-bit integer for flags. Then, write a small code snippet using the bitwise OR operator to enable bit 3 (the error flag) on the flags field of a channel instance without changing the other bits.",
-   "model_answer": "struct SensorChannel { int id; unsigned char flags; }; struct SensorChannel ch1 = {1, 0x00}; ch1.flags |= (1 << 3);",
-   "why_it_works": "The expression `(1 << 3)` creates a mask where only the third bit is 1. Using the bitwise OR assignment operator (`|=`) ensures that any bit that is already 1 stays 1, and the third bit becomes 1, leaving all other bits untouched.",
-   "improvement_tip": "Always use `unsigned` types when doing bitwise operations in embedded C to avoid unexpected behavior with sign-extension during bit shifts.",
+   "topic": "Debug a motor-control problem systematically",
+   "explanation": "When a robot motor refuses to spin or twitches erratically, do not randomly swap wires or rewrite entire programs. Systematic motor debugging splits the system into logical layers: power supply, control signals from the microcontroller, driver hardware, and the motor itself. You isolate where the signal breaks by testing each layer independently.",
+   "practical_example": "Imagine your DC motor on a line-following robot does not turn on when you command it via code. Instead of guessing, you check the power rails with a multimeter to ensure the motor driver has enough voltage, verify that your PWM control pin outputs a switching signal using an oscilloscope or LED indicator, and test if the motor spins directly when connected safely to a bench power supply.",
+   "exercise": "List the four sequential checkpoints you would inspect if a stepper motor vibrates in place instead of rotating when executing your embedded C movement script.",
+   "model_answer": "1. Check phase wiring to ensure coils are not misconnected. 2. Verify power supply current capacity to rule out voltage drops. 3. Test control step and direction pins from the microcontroller using a logic analyzer. 4. Inspect driver current-limit potentiometer settings.",
+   "why_it_works": "Breaking a complex hardware-software interaction into clear sequential domains prevents panic, saves lab time, and demonstrates professional engineering methodology during interviews.",
+   "improvement_tip": "Always prioritize safety by turning off power before unplugging motor terminals, and verify your ground connections are shared between logic and motor power sources.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Write a respectful networking message asking for advice",
-   "explanation": "When reaching out to engineers or researchers in robotics, BCI, or embedded systems on LinkedIn, asking for a job or internship right away rarely works. Professionals are busy and prefer helping students who genuinely want to learn about their career path or technical work. A good networking message is short, polite, mentions a specific detail about their work, and asks for guidance or advice rather than a favor.",
-   "practical_example": "Instead of messaging: 'Sir, I am looking for an embedded systems internship, please refer me,' you can write a message that mentions a specific project they shared, such as their work on low-power microcontroller firmware, and ask a brief question about how they started in that field.",
-   "exercise": "Find a professional on LinkedIn who works on a topic you like, such as wearable EEG headsets for BCI or ROS-based mobile robots in India. Draft a short message that references their work and asks for one piece of advice on how a student can build skills in that specific area.",
-   "model_answer": "Hi [Name], I've been following your posts about embedded firmware development for medical devices. As an engineering student in India trying to learn more about BCI hardware, I found your recent breakdown of SPI communication troubleshooting very helpful. If you have five minutes sometime, I would love to know what foundational skill you think students focus on too little when entering the embedded field. Thank you for your time!",
-   "why_it_works": "It shows you actually read their profile or posts instead of sending a copy-pasted spam message. By asking for advice instead of an internship, you lower the pressure and make it very easy for them to reply with a quick, helpful thought.",
-   "improvement_tip": "Keep your message under four sentences. Busy engineers will close long paragraphs immediately, but they can read and reply to a short, thoughtful question in seconds.",
+   "topic": "Turn a project task into a measurable resume bullet without inventing numbers",
+   "explanation": "When writing bullet points for your LinkedIn profile or resume, recruiters prefer facts over vague tasks. Beginners often make the mistake of guessing or inventing numbers to sound impressive, like claiming an arbitrary accuracy rate. Instead, you can show measurable impact by describing the scope, constraints, or frequency of your work without fabricating false metrics.",
+   "practical_example": "Instead of writing 'Worked on an Arduino line-follower robot and made it fast', or falsely claiming 'Achieved 100 percent obstacle avoidance accuracy', focus on verifiable facts. Write about the physical constraints or the tuning process, such as 'Calibrated PID constants for dual DC motors to stabilize line-tracking on a custom acrylic chassis.'",
+   "exercise": "Look at one project task in your notes for an embedded systems, robotics, or BCI project. Write a draft bullet point that explains what you built, which tools you used, and a real constraint or scope detail, without making up fake percentages or performance numbers.",
+   "model_answer": "Programmed an ESP32 microcontroller in C++ to read raw sensor data from an MPU6050 accelerometer over I2C, reducing loop latency during real-time tilt orientation logging.",
+   "why_it_works": "This approach highlights the exact hardware, communication protocol, and programming language used. It tells a recruiter precisely what you did and the technical challenge you solved, keeping your profile completely honest while still looking professional.",
+   "improvement_tip": "If you are unsure of your exact quantitative results, focus on scale and scope instead\u2014such as the number of pins configured, the communication protocol used, or the frequency of data logging.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
-   "paper": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish",
-   "focus": "Using tiny lab-grown human brain tissues, called brain organoids, to build a new type of biological computer capable of learning and memory.",
-   "explanation": "Researchers are combining stem cell science, advanced engineering, and brain organoids with computer interfaces. This setup allows them to send signals to the brain tissue, record its responses, and potentially use it to perform computing tasks.",
-   "limits": "The abstract mentions ongoing development of technologies like microfluidics and microelectrode arrays, but does not provide specific performance results or numbers regarding how well these computers actually work.",
+   "paper": "Cerebral organoids model human brain development and microcephaly (Lancaster 2013)",
+   "focus": "Growing tiny, three-dimensional brain-like structures in the lab using human stem cells to study early brain growth and disorders.",
+   "explanation": "Standard lab models like mice do not always match how the human brain develops. Researchers created these miniature brain tissues to better understand human brain formation and conditions like microcephaly, a disorder where the head and brain are significantly smaller than usual.",
+   "limits": "Since the Crossref abstract was empty, this explanation relies on general scientific knowledge about what this landmark 2013 Nature paper achieved.",
    "check": {
-    "question_1": "What is the main goal of organoid intelligence (OI)?",
-    "answer_1": "To harness lab-grown brain organoids for biological computing and study learning and memory.",
-    "question_2": "What technology is used to record signals from the brain organoids?",
-    "answer_2": "Novel 3D microelectrode arrays for high-resolution electrophysiological signaling.",
-    "question_3": "Are real-world devices part of the vision for OI?",
-    "answer_3": "Yes, connecting brain organoids with real-world sensors and output devices is part of the plan."
+    "abstract_available": false,
+    "confidence": "medium"
    },
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.3389/fsci.2023.1017235",
-   "doi_link": "https://doi.org/10.3389/fsci.2023.1017235",
-   "day": "5 of 5",
-   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+   "doi": "10.1038/nature12517",
+   "doi_link": "https://doi.org/10.1038/nature12517",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "A high-performance speech neuroprosthesis (Willett 2023)",
-   "focus": "Decoding brain signals into text to help paralyzed people communicate quickly and accurately using a large vocabulary.",
-   "explanation": "This study tested a brain-computer interface that reads brain activity using tiny sensors placed inside the brain. When a participant with paralysis tried to speak, the system translated those brain signals into words on a screen at a much faster speed and with fewer errors than previous technology.",
-   "limits": "The research is based on a single participant and was tested on specific vocabulary sizes, meaning it needs further testing to see if it works as well for a broader group of people.",
-   "check": {
-    "question_1": "What is the main goal of this speech neuroprosthesis?",
-    "answer_1": "To restore fast communication for people with paralysis by turning attempted speech into written text.",
-    "question_2": "How was the brain activity recorded in this study?",
-    "answer_2": "Using tiny microelectrode arrays placed directly inside the brain's cortex.",
-    "question_3": "How does the decoding speed compare to natural conversation?",
-    "answer_3": "It achieved 62 words per minute, which is much faster than previous records and gets closer to the normal conversation speed of about 160 words per minute."
-   },
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
+   "focus": "Introducing and defining brain-computer interfaces (BCIs) as a way for people to send messages or command devices using brain signals instead of muscles.",
+   "explanation": "Because the original abstract is empty, general knowledge of this paper indicates it was written to help scientists and medical professionals understand how BCIs bypass normal nerve and muscle pathways. It exists to provide a shared starting point and framework for a brand new field of technology aimed at helping people with severe physical disabilities.",
+   "limits": "The official abstract text was missing from the provided metadata, so this explanation relies on general knowledge of the paper's widely known historical impact rather than the specific text of the abstract.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
-   "doi": "10.1038/s41586-023-06377-x",
-   "doi_link": "https://doi.org/10.1038/s41586-023-06377-x",
-   "day": "5 of 5",
-   "access_level": "Abstract and metadata from Crossref; full text not read. Verify against the DOI link."
+   "doi": "10.1016/S1388-2457(02)00057-3",
+   "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+   "day": "1 of 5",
+   "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "project_name": "ros-navigation/navigation2",
-   "investigation_day": "Day 3 of 3: Run it in simulation and engineering judgement",
-   "repository_summary": "Nav2 is a ROS 2 navigation framework written primarily in C++. It helps robots move safely and autonomously from point to point.",
-   "simulation_and_testing_notes": "While actual execution of code was not performed, the repository provides comprehensive links to configuration guides, tutorials, and Docker containers to help developers test and run the system safely in virtual environments.",
-   "engineering_judgement": "Based on active build statuses for multiple ROS 2 distributions (such as Humble and Jazzy) and strong corporate sponsorship, Nav2 appears to be a robust, actively maintained framework suitable for production-grade robotics navigation.",
-   "small_challenge": "Review the available setup guides and identify which ROS 2 distribution matches your current local operating system environment.",
-   "knowledge_check": "What primary programming language is used to build the Navigation2 framework according to the repository metadata?",
+   "day": "1 of 3",
+   "phase": "Understand the project",
+   "project_name": "ROBOTIS-GIT/turtlebot3",
+   "description": "A collection of software packages built for the TurtleBot3 robot, primarily written in C++ and made available under the Apache-2.0 license.",
+   "key_components": [
+    "Core robot packages",
+    "Simulation tools",
+    "Machine learning and application add-ons",
+    "Hardware drivers for sensors and control boards"
+   ],
+   "learning_resources": [
+    "Official manuals for the robot and related software development kits",
+    "Video playlists covering setup and operation",
+    "Community spaces like the ROS forum and Discord channel"
+   ],
+   "beginner_challenge": "Explore the official documentation link provided in the README to find the hardware and software prerequisites for setting up a TurtleBot3.",
+   "knowledge_check": "What is the primary programming language identified for this repository?",
+   "knowledge_check_answer": "C++",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
-    "full_name": "ros-navigation/navigation2",
-    "html_url": "https://github.com/ros-navigation/navigation2",
-    "description": "ROS 2 Navigation Framework and System",
-    "pushed_at": "2026-12-30T23:06:18Z",
+    "full_name": "ROBOTIS-GIT/turtlebot3",
+    "html_url": "https://github.com/ROBOTIS-GIT/turtlebot3",
+    "description": "ROS packages for Turtlebot3",
+    "pushed_at": "2026-12-18T07:39:02Z",
     "language": "C++",
     "archived": false,
-    "license": "NOASSERTION"
-   },
-   "day": "3 of 3"
+    "license": "Apache-2.0"
+   }
   },
   "news": {
    "items": [
@@ -202,76 +206,31 @@
   "jobs": {
    "items": [
     {
-     "title": "Founding Robotics Engineer - Navigation and Safety",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Stuttgart",
-     "published": "2026-12-30",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-420952",
-     "company": "Z3 Industries GmbH"
-    },
-    {
-     "title": "Founding Robotics Engineer - Manipulation",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Stuttgart",
-     "published": "2026-12-30",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-486773",
-     "company": "Z3 Industries GmbH"
-    },
-    {
-     "title": "Founding Robotics Engineer - Simulation / RL",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Stuttgart",
-     "published": "2026-12-30",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-333931",
-     "company": "Z3 Industries GmbH"
-    },
-    {
-     "title": "Electronics Engineer - Embedded Hardware, Electronics Design",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Lausanne",
-     "published": "2026-12-29",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/electronics-engineer-embedded-hardware-electronics-design-lausanne-94087",
-     "company": "Coprod"
-    },
-    {
-     "title": "Embedded Firmware Engineer \u2013 Robotics & Embedded Systems",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Lausanne",
-     "published": "2026-12-29",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/embedded-firmware-engineer-robotics-embedded-systems-lausanne-29428",
-     "company": "Coprod"
-    },
-    {
-     "title": "Production Quality Control Specialist (Software/Electronics)",
-     "type": "vacancy listing (availability not independently verified)",
-     "location": "Z\u00fcrich",
-     "published": "2026-12-30",
-     "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/production-quality-control-specialist-software-electronics-zurich-216316",
-     "company": "Wingtra 2"
-    },
-    {
-     "title": "Product Manager \u2013 Optical Control System (D/F/M)",
+     "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
      "type": "vacancy listing (availability not independently verified)",
      "location": "Delft",
-     "published": "2026-12-30",
+     "published": "2026-12-31",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.nl/jobs/companies/qphox/product-manager-optical-control-system-delft-444803",
-     "company": "Qphox"
+     "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
+     "company": "Fiducial"
     },
     {
-     "title": "Software Engineer - EtherCAT & Real-Time Systems",
+     "title": "Embedded Linux Engineer (Yocto Specialist)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Lausanne",
-     "published": "2026-12-29",
+     "location": "Paris",
+     "published": "2026-12-31",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.ch/jobs/companies/coprod/software-engineer-ethercat-real-time-systems-lausanne-381000",
-     "company": "Coprod"
+     "url": "https://www.arbeitnow.fr/jobs/companies/genesis/embedded-linux-engineer-yocto-specialist-paris-371539",
+     "company": "Genesis"
+    },
+    {
+     "title": "Lead Product Engineer - Electronic Control Systems",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Toomebridge, Northern Ireland, United Kingdom",
+     "published": "2026-12-31",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/lead-product-engineer-electronic-control-systems-toomebridge-71404",
+     "company": "OnTarget Communications"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
