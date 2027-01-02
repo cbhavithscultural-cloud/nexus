@@ -1,17 +1,17 @@
 {
  "v": 2,
  "date": "2027-01-02",
- "generated_at": "2027-01-02T06:59:34.594638+05:30",
+ "generated_at": "2027-01-02T08:16:09.139114+05:30",
  "status": {
-  "oi_lesson": "ok",
-  "bci_lesson": "ok",
-  "internship": "ok",
-  "linkedin": "ok",
-  "oi_paper": "ok",
-  "bci_paper": "ok",
-  "github": "ok",
-  "news": "failed (kept previous): model returned no usable items",
-  "jobs": "ok"
+  "oi_lesson": "ok (reused from today's successful run)",
+  "bci_lesson": "ok (reused from today's successful run)",
+  "internship": "ok (reused from today's successful run)",
+  "linkedin": "ok (reused from today's successful run)",
+  "oi_paper": "ok (reused from today's successful run)",
+  "bci_paper": "ok (reused from today's successful run)",
+  "github": "ok (reused from today's successful run)",
+  "news": "ok",
+  "jobs": "ok (reused from today's successful run)"
  },
  "sections": {
   "oi_lesson": {
@@ -178,32 +178,46 @@
   "news": {
    "items": [
     {
-     "category": "Research",
-     "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
-     "what": "An automated laboratory system capable of performing optics experiments.",
-     "who": "Not stated in the source excerpt",
-     "how": "The system runs experiments autonomously. Background (general knowledge): Autonomous labs use robotic arms and AI to manage experimental setups, reducing the need for constant manual intervention by scientists.",
-     "why": "To increase the testing speed of advanced materials used in areas like quantum tech, sensors, and solar cells.",
+     "category": "Deployment",
+     "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+     "what": "Anyware Robotics developed a system to transition AI demonstrations into reliable industrial labor.",
+     "who": "Anyware Robotics",
+     "how": "They combine foundation models with their Instinct memory technology and Pixmo robots. Background (general knowledge): Foundation models are large AI systems trained on vast data that can be adapted for various tasks.",
+     "why": "To improve the reliability of robotic tasks from demonstration prototypes to consistent industrial performance, aiming for a 99.9% success rate.",
      "limits": "Not stated in the source excerpt",
-     "learn": "Autonomous labs can accelerate material science development.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "Robotic lab sets up and runs optics experiments on demand",
-     "published": "2026-12-30",
-     "source": "Robohub"
+     "learn": "Not stated in the source excerpt",
+     "title": "Why demos don\u2019t ship: Inside Anyware Robotics\u2019 deployment engine for physical AI",
+     "published": "2026-12-31",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
+    },
+    {
+     "category": "Industry view",
+     "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+     "what": "A report detailing the gap between an organization's current state and its readiness to adopt robotics.",
+     "who": "Intel and John Healy",
+     "how": "Intel conducted research to produce the Robotics Readiness Gap report.",
+     "why": "To help organizations assess if they are prepared to integrate robotics into their operations.",
+     "limits": "Not stated in the source excerpt",
+     "learn": "Not stated in the source excerpt",
+     "title": "Is your organization ready for robots?",
+     "published": "2027-01-01",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     },
     {
      "category": "Business",
-     "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
-     "what": "Ten major robotics companies secured funding rounds exceeding $1 billion each.",
-     "who": "Waymo, Zipline, Physical Intelligence, and NEURA Robotics.",
-     "how": "Securing massive capital investments to support company growth.",
-     "why": "To finance large-scale robotics development and operations.",
+     "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+     "what": "A summary of the most impactful industry events during 2026.",
+     "who": "The Robot Report",
+     "how": "The publication tracked and ranked reader interest in topics like humanoid robot advancements and corporate acquisitions.",
+     "why": "To highlight the major trends and developments that defined the robotics industry in 2026.",
      "limits": "Not stated in the source excerpt",
-     "learn": "The robotics industry experienced significant capital investment in 2026.",
-     "confidence": "Single-source report (feed excerpt only). Open the original source.",
-     "title": "10 robotics funding deals worth more than $1B in 2026",
-     "published": "2026-12-30",
-     "source": "The Robot Report"
+     "learn": "Not stated in the source excerpt",
+     "title": "10 most popular robotics stories of 2026",
+     "published": "2026-12-29",
+     "source": "The Robot Report",
+     "confidence": "Single-source report (feed excerpt only). Open the original source."
     }
    ]
   },
