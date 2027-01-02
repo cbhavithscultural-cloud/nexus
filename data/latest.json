@@ -1,165 +1,168 @@
 {
  "v": 2,
- "date": "2027-01-01",
- "generated_at": "2027-01-01T08:25:48.119733+05:30",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:59:34.594638+05:30",
  "status": {
-  "oi_lesson": "ok (reused from today's successful run)",
-  "bci_lesson": "ok (reused from today's successful run)",
-  "internship": "ok (reused from today's successful run)",
-  "linkedin": "ok (reused from today's successful run)",
-  "oi_paper": "ok (reused from today's successful run)",
-  "bci_paper": "ok (reused from today's successful run)",
-  "github": "ok (reused from today's successful run)",
+  "oi_lesson": "ok",
+  "bci_lesson": "ok",
+  "internship": "ok",
+  "linkedin": "ok",
+  "oi_paper": "ok",
+  "bci_paper": "ok",
+  "github": "ok",
   "news": "failed (kept previous): model returned no usable items",
-  "jobs": "ok (reused from today's successful run)"
+  "jobs": "ok"
  },
  "sections": {
   "oi_lesson": {
-   "objective": "Understand how hidden variations in lab conditions, cell batches, and growth supplies create inconsistencies in brain organoid experiments, and learn how to recognize and reduce these batch effects.",
-   "why_it_matters": "If every batch of mini-brains grows slightly differently due to unseen factors, scientists cannot tell if a change in brain activity is caused by a new drug or just random lab variation. Managing consistency is vital for reliable biological computing.",
+   "objective": "Understand how brain organoids generate electrical activity patterns and how basic information theory measures help us quantify that activity.",
+   "why_it_matters": "To know if an organoid is processing information, we must move beyond simply seeing that neurons are firing. We need mathematical tools to measure the complexity and structure of those signals.",
    "prerequisites": [
-    "Basic knowledge of how brain organoids are grown in liquid nutrient broths.",
-    "Familiarity with the importance of having standard control groups in experiments."
+    "Basic familiarity with multi-electrode arrays (MEAs) recording electrical spikes from cells",
+    "Understanding that neurons communicate via electrical impulses"
    ],
-   "simple_explanation": "Imagine baking dozens of bread loaves using the exact same recipe, but each batch rises differently because the kitchen temperature changes slightly or the flour brand varies. In organoid science, these invisible differences between groups of cell cultures are called batch effects. Because living cells react to tiny changes in their environment, keeping experiments consistent is one of the hardest challenges in the lab.",
+   "simple_explanation": "When neurons fire, they create patterns of electrical activity, much like a crowd murmuring, cheering, or clapping in rhythm. Information theory gives us math tools\u2014like counting how unpredictable or diverse those signals are\u2014to tell if the tissue is generating structured data or just random noise.",
    "step_by_step": [
-    "Identify potential sources of variation, such as different incubator shelves, varying liquid media brands, or slight differences in pipetting technique by researchers.",
-    "Group organoids carefully so that test samples and control samples come from the exact same batch, rather than comparing a fresh batch to an old one.",
-    "Track environmental metrics like temperature, pH levels, and humidity logs for every culture incubator to spot shifts early.",
-    "Use statistical tools to compare the overall data patterns of different batches, revealing if one group is behaving unusually due to technical errors rather than biology."
+    "Step 1: Record raw voltage traces from an organoid sitting on a multi-electrode array over a set time window.",
+    "Step 2: Convert the continuous voltage waves into discrete events, marking down the exact timestamps when a neuron fires a spike.",
+    "Step 3: Apply a basic probability calculation to see how often specific firing sequences happen versus random chance.",
+    "Step 4: Use a simple information measure, such as calculating the variety of firing rates, to summarize the network's activity level into a single metric."
    ],
-   "technical_depth": "Batch effects arise from non-biological technical variations introduced during handling, reagent lot changes, or environmental micro-fluctuations. In multi-batch genomic or electrophysiological datasets, these technical factors often mask subtle biological differences. Standardizing protocols, using pooled tissue samples, and applying normalization algorithms (such as combat-seq or median-centering) help mathematically adjust for batch-to-batch discrepancies during data analysis.",
+   "technical_depth": "In neural data analysis, researchers often look at spike trains. Simple information measures include firing rate distributions, burst frequencies, and basic entropy estimates. Entropy calculates the unpredictability of a system's state. While high entropy can mean rich information flow, it can also just mean high-frequency noise. Distinguishing between structured computation and random firing remains a core challenge in organoid intelligence.",
    "misconceptions": [
-    "Misconception: All brain organoids grown in the same room naturally develop identical cellular networks.",
-    "Fact: Living cells are extremely sensitive; even two dishes sitting on different shelves of the same incubator can experience tiny temperature or gas gradients that change their growth.",
-    "Misconception: Advanced computers can always fix messy, inconsistent data later.",
-    "Fact: Mathematical corrections cannot completely restore data ruined by poor experimental design or poorly matched control groups."
+    {
+     "misconception": "Any random electrical spike pattern means the organoid is thinking or learning.",
+     "correction": "Random firing or synchronized bursting can happen simply due to spontaneous chemical activity or dying cells, which does not equal meaningful data processing."
+    }
    ],
    "knowledge_check": [
     {
-     "question": "What is a batch effect in cell culture?",
-     "answer": "Non-biological variations caused by differences in lab supplies, handling, or environment that make separate groups of cultures differ from one another."
+     "question": "What is a spike train?",
+     "answer": "A chronological sequence of electrical impulses or spikes fired by a neuron."
     },
     {
-     "question": "Why is it risky to compare an experimental drug tested on a new batch of organoids against a control group from an older batch?",
-     "answer": "Differences in the batches might skew the results, making it unclear whether the drug or the batch variation caused the observed change."
+     "question": "What does a basic information measure like entropy help us evaluate?",
+     "answer": "It helps quantify the unpredictability or diversity of neural firing patterns."
     },
     {
-     "question": "What is one way researchers try to minimize batch effects?",
-     "answer": "By standardizing protocols, tracking environmental logs, and ensuring test and control groups come from the same cell batch."
+     "question": "Does high-frequency random electrical noise indicate advanced computing?",
+     "answer": "No, random noise lacks the structured patterns required for genuine information processing."
     }
    ],
-   "exercise": "Review a past lab log or create a hypothetical schedule for growing two sets of organoids. List three specific variables (like reagent brand, incubator shelf, or feeding time) that could inadvertently create a batch effect, and write down one step to control each variable.",
-   "summary": "Reproducibility relies on recognizing and controlling batch effects\u2014the hidden technical variations that alter cell growth between different lab sessions. Careful tracking and smart experimental design ensure that biological measurements reflect true changes rather than random lab inconsistencies.",
-   "next_lesson": "Day 32: Quality control metrics for evaluating organoid health and structural integrity.",
+   "exercise": "Imagine you have two sets of recorded timestamps from an organoid: Dataset A shows neurons firing at completely unpredictable, erratic intervals, while Dataset B shows repeating clusters of coordinated bursts. Based on today's lesson, write a short paragraph explaining which dataset looks more promising for information processing and why.",
+   "summary": "Translating raw organoid electrical recordings into meaningful information requires moving past simple visual checks to use basic mathematical measures like event probabilities and diversity metrics, helping scientists separate true network dynamics from random cellular noise.",
+   "next_lesson": "Day 33: Introduction to functional connectivity and neural network graphs.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "bci_lesson": {
-   "objective": "Understand why laboratory BCI success often differs from real-world home performance and learn how to identify testing gaps.",
-   "why_it_matters": "A brain-computer interface that works well in a controlled laboratory setting may struggle in a noisy, unpredictable home environment. Recognizing these limitations helps developers build safer, more reliable devices for everyday users.",
+   "objective": "Understand how to protect user privacy, enforce valid consent, and ensure accessibility when handling sensitive neural data in BCI applications.",
+   "why_it_matters": "Neural data is deeply personal, reflecting physical movements, emotional states, and cognitive intents. Establishing strong safeguards and clear consent models is vital to prevent unauthorized surveillance and build user trust.",
    "prerequisites": [
-    "Basic awareness of offline versus online BCI evaluation methods",
-    "Familiarity with how hardware noise and motion artifacts affect neural signals"
+    "Basic awareness of how brain signals are recorded and processed",
+    "General familiarity with data privacy concepts in software systems"
    ],
-   "simple_explanation": "Imagine learning to drive a car on a flat, empty testing track with a mechanic sitting right next to you. That is a laboratory BCI test. Now imagine driving that same car on a busy, bumpy city street during rush hour while it rains. That is real-world clinical translation. Laboratory tests use pristine equipment, quiet rooms, and expert supervision. Real-world environments introduce unpredictable distractions, hardware shifting, and fatigue.",
+   "simple_explanation": "Just like medical records or online search history, brain data needs strict protection. Because neural signals can reveal private thoughts or health details, users must clearly understand what data is collected, agree to its use, and be able to control who accesses it.",
    "step_by_step": [
-    "Step 1: Review the controlled laboratory setup, noting ideal signal quality, stable electrode contact, and minimal user distractions.",
-    "Step 2: Identify environmental variables absent in the lab, such as household electrical interference, temperature changes, and sudden body movements.",
-    "Step 3: Compare user demographics; lab studies often test healthy volunteers or highly trained individuals, while real-world users have diverse health profiles and varying daily energy levels.",
-    "Step 4: Analyze upkeep requirements, contrasting daily engineering assistance in a lab with independent maintenance at home."
+    "Define what constitutes neural data: raw electrical signals, decoded intent vectors, and derived cognitive state metrics.",
+    "Examine consent frameworks: ensuring users understand the permanence and implications of sharing brain activity.",
+    "Review data security basics: encryption in transit and at rest to prevent malicious interception of neural streams.",
+    "Explore accessibility principles: ensuring security protocols do not create unfair hurdles for users with severe motor impairments."
    ],
-   "technical_depth": "Clinical translation requires bridging the gap between proof-of-concept accuracy and longitudinal reliability. In a lab, high signal-to-noise ratios are maintained through frequent recalibration by technical staff. In contrast, real-world deployment faces non-stationarity in neural signals caused by glial scarring around implanted arrays, slight hardware micro-movements, and physiological shifts like hydration or fatigue. Decoders must either adapt robustly to these changes or rely on automated feature stabilization to prevent performance degradation over weeks of unmonitored use.",
+   "technical_depth": "Neural signals carry fine-grained biometric signatures that can theoretically be linked back to individual identities or hidden medical conditions. Engineering secure BCI pipelines requires end-to-end encryption, local-first decryption where decoders run on user-owned hardware instead of the cloud, and anonymization layers that strip identifying timing or spatial metadata before export.",
    "misconceptions": [
     {
-     "myth": "If a BCI achieves high accuracy in a research paper, it is ready for patients to use at home.",
-     "fact": "Research papers usually report performance under optimal, short-term conditions with dedicated technical support, which does not guarantee success in daily independent living."
+     "myth": "BCIs can read complete, unedited thoughts like a movie script.",
+     "fact": "Current technology reads specific, targeted motor or speech intent, not abstract inner monologues or complex narratives."
+    },
+    {
+     "myth": "Standard smartphone data privacy laws automatically cover neural implants.",
+     "fact": "Many consumer and medical neural devices fall into regulatory gray zones where explicit neural data protections are still being established."
     }
    ],
    "knowledge_check": [
     {
-     "question": "What is a major difference between a laboratory BCI test and home deployment?",
-     "answer": "Laboratories offer controlled environments with expert support, whereas homes involve unpredictable noise, distractions, and lack of technical assistance."
+     "question": "Why is neural data considered more sensitive than standard browsing history?",
+     "answer": "It can reveal underlying neurological health status, fine-grained motor intents, and cognitive states without explicit user narration."
     },
     {
-     "question": "Why do neural signal patterns change over long periods outside the lab?",
-     "answer": "Factors like tissue response around implants, tiny shifts in hardware position, and daily physiological changes alter signal properties."
+     "question": "What is a major benefit of local-first decoding architectures for privacy?",
+     "answer": "Processing neural data on the user's local device prevents raw brain signals from being transmitted over the internet to third-party cloud servers."
     },
     {
-     "question": "True or False: High laboratory decoding accuracy guarantees that a device requires zero maintenance at home.",
-     "answer": "False. Devices still require calibration, troubleshooting, and power management that users or caregivers must handle."
+     "question": "What must accompany any data collection in a clinical or consumer BCI setting?",
+     "answer": "Informed consent detailing exactly how the neural data will be stored, processed, and shared."
     }
    ],
-   "exercise": "Write a short list of three everyday household occurrences (such as a ringing doorbell, a sudden physical stretch, or Wi-Fi interference) and explain how each could temporarily disrupt a neural decoding algorithm tested only in a quiet lab.",
-   "summary": "Laboratory tests prove that a BCI concept is possible under ideal conditions, but translating it to the real world requires accounting for user fatigue, environmental noise, and the absence of technical experts.",
-   "next_lesson": "Day 32: Introduction to regulatory pathways and clinical trial phases for medical-grade BCI devices.",
+   "exercise": "Draft a simple three-point data privacy policy for a hypothetical consumer BCI application, focusing on where raw signals are processed, who owns the decoder model weights, and how a user can permanently delete their recorded sessions.",
+   "summary": "Protecting BCI users requires combining robust digital encryption, local data processing, and transparent consent models to ensure safety and autonomy over sensitive brain information.",
+   "next_lesson": "Day 33: Introduction to advanced decoding models and deep learning architectures for high-dimensional neural datasets.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "internship": {
-   "topic": "Debug a motor-control problem systematically",
-   "explanation": "When a robot motor refuses to spin or twitches erratically, do not randomly swap wires or rewrite entire programs. Systematic motor debugging splits the system into logical layers: power supply, control signals from the microcontroller, driver hardware, and the motor itself. You isolate where the signal breaks by testing each layer independently.",
-   "practical_example": "Imagine your DC motor on a line-following robot does not turn on when you command it via code. Instead of guessing, you check the power rails with a multimeter to ensure the motor driver has enough voltage, verify that your PWM control pin outputs a switching signal using an oscilloscope or LED indicator, and test if the motor spins directly when connected safely to a bench power supply.",
-   "exercise": "List the four sequential checkpoints you would inspect if a stepper motor vibrates in place instead of rotating when executing your embedded C movement script.",
-   "model_answer": "1. Check phase wiring to ensure coils are not misconnected. 2. Verify power supply current capacity to rule out voltage drops. 3. Test control step and direction pins from the microcontroller using a logic analyzer. 4. Inspect driver current-limit potentiometer settings.",
-   "why_it_works": "Breaking a complex hardware-software interaction into clear sequential domains prevents panic, saves lab time, and demonstrates professional engineering methodology during interviews.",
-   "improvement_tip": "Always prioritize safety by turning off power before unplugging motor terminals, and verify your ground connections are shared between logic and motor power sources.",
+   "topic": "Explain PID control with a practical robotics example",
+   "explanation": "PID stands for Proportional, Integral, and Derivative control. It is a feedback loop algorithm widely used in robotics to keep a system at a desired target value, called the setpoint. The Proportional term looks at the current error and applies a correction proportional to it. The Integral term looks at past accumulated errors to fix steady-state offsets. The Derivative term predicts future errors based on the rate of change, helping to dampen oscillations and smooth out movement.",
+   "practical_example": "Imagine building a line-following robot for an engineering college competition in India. Your robot has an infrared sensor tracking a black line on a white floor. If the robot drifts slightly to the left, the sensor measures an error. A simple proportional controller might jerk the steering hard right, causing the robot to weave back and forth wildly. A PID controller calculates smooth steering corrections by combining immediate error adjustment, historical drift correction, and dampening speed to keep the robot centered on the line smoothly.",
+   "exercise": "Describe in plain words what happens to a robot motor's behavior if the Proportional (P) gain is set way too high during a position-holding task.",
+   "model_answer": "If the P gain is too high, the motor will react too aggressively to tiny errors. It will overshoot the target position, turn back sharply, overshoot again in the opposite direction, and continuously oscillate or vibrate violently instead of settling down.",
+   "why_it_works": "It connects abstract control theory to a physical mechanism beginners encounter often in labs, avoiding overly complex math while emphasizing real-world stability issues like oscillation.",
+   "improvement_tip": "When tuning a PID loop in practice, always tune the Proportional term first until the system reacts decently, add Derivative next to stop shaking, and adjust Integral last if a small steady error remains.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "linkedin": {
-   "topic": "Turn a project task into a measurable resume bullet without inventing numbers",
-   "explanation": "When writing bullet points for your LinkedIn profile or resume, recruiters prefer facts over vague tasks. Beginners often make the mistake of guessing or inventing numbers to sound impressive, like claiming an arbitrary accuracy rate. Instead, you can show measurable impact by describing the scope, constraints, or frequency of your work without fabricating false metrics.",
-   "practical_example": "Instead of writing 'Worked on an Arduino line-follower robot and made it fast', or falsely claiming 'Achieved 100 percent obstacle avoidance accuracy', focus on verifiable facts. Write about the physical constraints or the tuning process, such as 'Calibrated PID constants for dual DC motors to stabilize line-tracking on a custom acrylic chassis.'",
-   "exercise": "Look at one project task in your notes for an embedded systems, robotics, or BCI project. Write a draft bullet point that explains what you built, which tools you used, and a real constraint or scope detail, without making up fake percentages or performance numbers.",
-   "model_answer": "Programmed an ESP32 microcontroller in C++ to read raw sensor data from an MPU6050 accelerometer over I2C, reducing loop latency during real-time tilt orientation logging.",
-   "why_it_works": "This approach highlights the exact hardware, communication protocol, and programming language used. It tells a recruiter precisely what you did and the technical challenge you solved, keeping your profile completely honest while still looking professional.",
-   "improvement_tip": "If you are unsure of your exact quantitative results, focus on scale and scope instead\u2014such as the number of pins configured, the communication protocol used, or the frequency of data logging.",
+   "topic": "Explain a technical challenge and how you debugged it",
+   "explanation": "When recruiters review your LinkedIn profile or ask you about a project, they care just as much about how you solved a difficult problem as they do about the final working build. In robotics and embedded systems, things frequently break or misbehave due to hardware wiring issues, timing bugs, or noisy sensor data. Describing your step-by-step debugging journey shows you can think logically when things fail, rather than just guessing or giving up.",
+   "practical_example": "Imagine your microcontroller-based robot was moving erratically because of motor noise interfering with your sensor readings. Instead of saying 'I fixed the robot,' you describe your detective work: 'Noticed erratic sensor readings during motor movement. Tested the power lines with an oscilloscope and found voltage drops, then added a separate battery circuit to isolate the noise and stabilize the sensor data.'",
+   "exercise": "Write a short three-sentence paragraph for your LinkedIn featured section or post about a real debugging moment you faced in an embedded or robotics project. Follow this structure: state the unexpected symptom, explain how you investigated it, and describe the fix.",
+   "model_answer": "While building a line-following robot, the microcontroller kept resetting randomly whenever the DC motors spun up. I checked the schematic and suspected voltage sagging, then used a multimeter to confirm the voltage drop at the input pin. I resolved the issue by placing a decoupling capacitor across the motor driver power lines to smooth out the electrical noise.",
+   "why_it_works": "This answer avoids vague claims and focuses on a real engineering troubleshooting process. It highlights specific diagnostic steps like checking schematics and using a multimeter, proving to internship recruiters that you have hands-on debugging patience and technical problem-solving skills.",
+   "improvement_tip": "Never claim you solved a bug instantly or guessed the answer; recruiters value honesty about the trial-and-error process because real engineering always involves troubleshooting.",
    "confidence": "Unverified: AI-written from model knowledge, no live sources"
   },
   "oi_paper": {
    "paper": "Cerebral organoids model human brain development and microcephaly (Lancaster 2013)",
-   "focus": "Growing tiny, three-dimensional brain-like structures in the lab using human stem cells to study early brain growth and disorders.",
-   "explanation": "Standard lab models like mice do not always match how the human brain develops. Researchers created these miniature brain tissues to better understand human brain formation and conditions like microcephaly, a disorder where the head and brain are significantly smaller than usual.",
-   "limits": "Since the Crossref abstract was empty, this explanation relies on general scientific knowledge about what this landmark 2013 Nature paper achieved.",
-   "check": {
-    "abstract_available": false,
-    "confidence": "medium"
-   },
+   "focus": "Research design and methods used to grow three-dimensional brain tissue from stem cells.",
+   "explanation": "The researchers used human stem cells and placed them in a gel-like substance to support 3D growth. They put these cultures inside a spinning bioreactor, which helps nutrients and oxygen reach the growing tissue evenly, allowing different brain regions to form.",
+   "limits": "Since the Crossref abstract was empty, this explanation relies on general scientific knowledge of this study's published methods.",
+   "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1038/nature12517",
    "doi_link": "https://doi.org/10.1038/nature12517",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "bci_paper": {
-   "paper": "Brain-computer interfaces for communication and control (Wolpaw et al., 2002)",
-   "focus": "Introducing and defining brain-computer interfaces (BCIs) as a way for people to send messages or command devices using brain signals instead of muscles.",
-   "explanation": "Because the original abstract is empty, general knowledge of this paper indicates it was written to help scientists and medical professionals understand how BCIs bypass normal nerve and muscle pathways. It exists to provide a shared starting point and framework for a brand new field of technology aimed at helping people with severe physical disabilities.",
-   "limits": "The official abstract text was missing from the provided metadata, so this explanation relies on general knowledge of the paper's widely known historical impact rather than the specific text of the abstract.",
+   "paper": "Brain-computer interfaces for communication and control (Wolpaw 2002)",
+   "focus": "How researchers set up and test brain-computer interface experiments.",
+   "explanation": "Since the official summary was missing, general knowledge shows that studies like this look at how people generate brain signals, how computers measure those signals, and how quickly and accurately the system translates them into actions.",
+   "limits": "Specific details about the exact setup or methods used in this paper are missing because the summary was not provided.",
    "check": "high",
    "confidence": "Preliminary: AI explanation of a verified record",
    "doi": "10.1016/S1388-2457(02)00057-3",
    "doi_link": "https://doi.org/10.1016/S1388-2457(02)00057-3",
-   "day": "1 of 5",
+   "day": "2 of 5",
    "access_level": "Metadata only Verify against the DOI link."
   },
   "github": {
-   "day": "1 of 3",
-   "phase": "Understand the project",
    "project_name": "ROBOTIS-GIT/turtlebot3",
-   "description": "A collection of software packages built for the TurtleBot3 robot, primarily written in C++ and made available under the Apache-2.0 license.",
-   "key_components": [
-    "Core robot packages",
-    "Simulation tools",
-    "Machine learning and application add-ons",
-    "Hardware drivers for sensors and control boards"
+   "investigation_day": "Day 2 of 3: How it works",
+   "summary": "TurtleBot3 relies on a collection of related software packages, simulation tools, and hardware drivers rather than a single standalone program. It uses the Robot Operating System (ROS) and connects with other repositories for managing sensors, motor controls, robot arms, and machine learning tasks.",
+   "how_it_works_breakdown": [
+    {
+     "component": "Core ROS Packages",
+     "description": "The main repository holds the primary ROS code needed to operate the robot."
+    },
+    {
+     "component": "Simulations and Add-ons",
+     "description": "Separate packages handle virtual simulations, robotic arms, racing challenges, and home service tasks."
+    },
+    {
+     "component": "Hardware Drivers",
+     "description": "Specific drivers are used to communicate with hardware components like laser distance sensors and motor controllers."
+    }
    ],
-   "learning_resources": [
-    "Official manuals for the robot and related software development kits",
-    "Video playlists covering setup and operation",
-    "Community spaces like the ROS forum and Discord channel"
-   ],
-   "beginner_challenge": "Explore the official documentation link provided in the README to find the hardware and software prerequisites for setting up a TurtleBot3.",
-   "knowledge_check": "What is the primary programming language identified for this repository?",
-   "knowledge_check_answer": "C++",
+   "mini_challenge": "Explore the list of related open-source projects in the project documentation and identify which repository name is associated with controlling robot arms.",
+   "knowledge_check": "True or False: TurtleBot3 works entirely as a single isolated file without any external helper packages or drivers.",
+   "knowledge_check_answer": "False. It depends on a large ecosystem of supporting packages, simulation tools, and hardware drivers listed in its documentation.",
    "confidence": "Based on verified repo metadata and README excerpt; code was not run",
    "verified_metadata": {
     "full_name": "ROBOTIS-GIT/turtlebot3",
@@ -169,7 +172,8 @@
     "language": "C++",
     "archived": false,
     "license": "Apache-2.0"
-   }
+   },
+   "day": "2 of 3"
   },
   "news": {
    "items": [
@@ -206,31 +210,94 @@
   "jobs": {
    "items": [
     {
-     "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
+     "title": "Image Processing Intern: AI-Assisted Tools for CalVal",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Delft",
-     "published": "2026-12-31",
+     "location": "Toulouse, Occitanie",
+     "published": "2027-01-01",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
-     "company": "Fiducial"
+     "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/image-processing-intern-ai-assisted-tools-for-calval-toulouse-occitanie-474174",
+     "company": "Loftorbital"
     },
     {
-     "title": "Embedded Linux Engineer (Yocto Specialist)",
+     "title": "Software Test Engineer",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Paris",
-     "published": "2026-12-31",
+     "location": "Remote job",
+     "published": "2027-01-01",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.fr/jobs/companies/genesis/embedded-linux-engineer-yocto-specialist-paris-371539",
-     "company": "Genesis"
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-281286",
+     "company": "SwissPeak Partners GmbH"
     },
     {
-     "title": "Lead Product Engineer - Electronic Control Systems",
+     "title": "Softwareentwickler Embedded Systems (m/w/d)",
      "type": "vacancy listing (availability not independently verified)",
-     "location": "Toomebridge, Northern Ireland, United Kingdom",
-     "published": "2026-12-31",
+     "location": "Dresden",
+     "published": "2027-01-01",
      "source": "Arbeitnow",
-     "url": "https://www.arbeitnow.co.uk/jobs/companies/ontarget-communications/lead-product-engineer-electronic-control-systems-toomebridge-71404",
-     "company": "OnTarget Communications"
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-embedded-systems-dresden-63811",
+     "company": "MY Humancapital GmbH"
+    },
+    {
+     "title": "Robotics Software Engineer \u2013 Perception & Autonomy",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "F\u00fcllinsdorf",
+     "published": "2027-01-01",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/kestling/robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
+     "company": "Kestling"
+    },
+    {
+     "title": "IoT Embedded Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Bern, Berne, Switzerland",
+     "published": "2027-01-01",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/iot-embedded-systems-engineer-bern-149134",
+     "company": "SwissPeak Partners GmbH"
+    },
+    {
+     "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Munich",
+     "published": "2027-01-01",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-79835",
+     "company": "MY Humancapital GmbH"
+    },
+    {
+     "title": "Automation Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "London",
+     "published": "2027-01-01",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/automation-engineer-london-178282",
+     "company": "Isembard"
+    },
+    {
+     "title": "Marketing Automation Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "London",
+     "published": "2027-01-01",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-329101",
+     "company": "Hrtechx"
+    },
+    {
+     "title": "RF Systems Engineer",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Toulouse, Occitanie",
+     "published": "2027-01-01",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.fr/jobs/companies/loftorbital/rf-systems-engineer-toulouse-occitanie-406148",
+     "company": "Loftorbital"
+    },
+    {
+     "title": "Hardware Electronics Engineer (UAV)",
+     "type": "vacancy listing (availability not independently verified)",
+     "location": "Leerdam, NL",
+     "published": "2027-01-01",
+     "source": "Arbeitnow",
+     "url": "https://www.arbeitnow.nl/jobs/companies/rnrssolutions/hardware-electronics-engineer-uav-leerdam-324410",
+     "company": "Rnrs.solutions"
     }
    ],
    "action": "Open a listing and verify eligibility, location, application deadline, and required skills on the employer's official page.",
